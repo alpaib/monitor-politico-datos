@@ -11,13 +11,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 /* AUDIENCIA gente que no sigue la política: entender qué pasa hoy en un minuto, también en el móvil
-   IDEA portada de un medio explicativo: «Hoy» es la portada; el resto vive en menús desplegables
+   IDEA portada de un medio explicativo: arriba, en una banda de color, el resumen del día (titular y «En pocas
+        palabras»); debajo, en blanco, todas las noticias en apartados plegados. El resto, en «Más secciones»
    COLOR dos colores análogos fríos, turquesa #13a89e y añil #4c4acf, elegidos porque no se asocian a
          ningún partido (rojo, azul, verde, morado, naranja y amarillo sí). Turquesa para explicaciones y
          estados; añil para lo que se toca (enlaces, menús). Tinta #17191f sobre blanco.
          Colores de partido solo en el hemiciclo.
    TIPO  Atkinson Hyperlegible Next, una sola familia, por legibilidad. 46/34/22/18/17/15
-   IMAGEN ilustración plana a dos tintas en la portada, pictogramas por tema en cada noticia y un mapa real
+   IMAGEN pictogramas por tema en cada noticia y un mapa real
           de España (IGN) para elegir comunidad y ver los presupuestos */
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0f1116);--panel:light-dark(#f3f4f7,#181b23);--ink:light-dark(#17191f,#eceef3);
@@ -60,10 +61,12 @@ p{margin:0}
 .marca{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--ink);text-decoration:none;letter-spacing:-.01em;margin-right:auto}
 .marca svg{width:34px;height:22px}
 .dd{position:relative}
-.dd>summary,.dd-movil>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:99px;font-weight:700;font-size:16px;color:var(--ink)}
-.dd>summary::-webkit-details-marker,.dd-movil>summary::-webkit-details-marker{display:none}
+.dd>summary,.btn-menu{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:99px;font-weight:700;font-size:16px;color:var(--ink)}
+.dd>summary::-webkit-details-marker{display:none}
 .dd>summary:hover,.dd[open]>summary{background:var(--anw);color:var(--an)}
-.dd>summary.activo{color:var(--an)}
+.dd>summary.activo,.nav-hoy[aria-current=page]{color:var(--an)}
+.nav-hoy{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:99px;font-weight:700;font-size:16px;color:var(--ink);text-decoration:none}
+.nav-hoy:hover{background:var(--anw);color:var(--an)}
 .dd>summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-4px 0 0 2px}
 .dd[open]>summary::after{transform:rotate(-135deg);margin:4px 0 0 2px}
 .dd-panel{position:absolute;right:0;top:calc(100% + 8px);width:min(560px,90vw);background:var(--bg);border:1px solid var(--rule);border-radius:16px;box-shadow:0 18px 40px -18px rgb(23 25 31/.35);padding:16px}
@@ -79,30 +82,50 @@ p{margin:0}
 .secs-lista .tlink span{display:block}
 .secs-lista .tlink small{margin:0;display:block}
 .dd-panel.secs{width:min(400px,90vw)}
-.dd-movil{display:none}
-.panel-movil{position:fixed;left:0;right:0;top:67px;bottom:0;overflow:auto;overscroll-behavior:contain;background:var(--bg);padding:18px max(4vw,16px) 40px}
+.btn-menu{display:none;font:inherit;font-weight:700;font-size:16px;background:var(--bg)}
+.panel-movil{position:fixed;z-index:30;left:0;right:0;top:67px;bottom:0;overflow:auto;overscroll-behavior:contain;background:var(--bg);padding:18px max(4vw,16px) 40px}
 .panel-movil h3{font-size:15px;color:var(--mute);font-weight:600;margin:18px 4px 8px}
 .panel-movil h3:first-child{margin-top:0}
-.dd-movil>summary{border:2px solid var(--an);color:var(--an)}
-.dd-movil[open]>summary{background:var(--an);color:var(--bg)}
+.btn-menu{border:2px solid var(--an);color:var(--an)}
+.btn-menu[aria-expanded=true]{background:var(--an);color:var(--bg)}
 .hamb{width:18px;height:12px;display:grid;align-content:space-between}
 .hamb i{height:2px;background:currentColor;border-radius:2px}
 
 /* portada */
 .portada{background:linear-gradient(115deg,var(--tqw),var(--anw));border-bottom:1px solid var(--rule)}
-.portada-in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:12px 40px;align-items:center;padding-block:30px 26px}
+.portada-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:22px 48px;align-items:start;padding-block:30px 34px}
 .fecha{font-size:16px;font-weight:700;color:var(--tq)}
 .titular{font-size:clamp(30px,4.4vw,46px);line-height:1.08;letter-spacing:-.02em;margin-top:8px;font-weight:800}
-.ilus{width:100%;max-width:420px;justify-self:end;height:auto}
-.pista{font-size:15px;color:var(--mute);margin-top:14px}
-.pista span{text-decoration:underline dotted var(--tq);text-decoration-thickness:2px;text-underline-offset:4px;color:var(--ink)}
-.hoy{display:grid;grid-template-columns:minmax(0,720px) minmax(0,330px);justify-content:space-between;gap:24px 56px;grid-template-areas:"cabeza rail" "lista rail";padding-top:26px}
-.h-cabeza{grid-area:cabeza}.h-lista{grid-area:lista}
+.hoy{display:grid;grid-template-columns:minmax(0,720px) minmax(0,330px);justify-content:space-between;gap:24px 56px;grid-template-areas:"lista rail";padding-top:8px}
+.h-lista{grid-area:lista}
 .rail{grid-area:rail;align-self:start;position:sticky;top:84px;display:grid;gap:18px}
-.pocas{background:var(--panel);border-radius:16px;padding:18px 20px 20px;border-left:6px solid var(--tqv)}
+.pocas{background:var(--bg);border-radius:18px;padding:18px 20px 20px;box-shadow:0 1px 0 var(--rule),0 12px 30px -20px rgb(23 25 31/.35)}
 .pocas h2{font-size:18px}
 .pocas ul{margin:10px 0 0;padding:0 0 0 20px;display:grid;gap:8px}
 .pocas li::marker{color:var(--tq)}
+.general-cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 18px;padding-top:30px}
+.general-cab h2{font-size:26px}
+.general-cab p{color:var(--mute);font-size:16px;margin-top:4px}
+.acciones{display:flex;flex-wrap:wrap;gap:8px}
+.btn.sec{border-color:var(--rule);color:var(--ink)}
+.btn.sec:hover{border-color:var(--an);background:var(--bg)}
+.btn[aria-expanded=true]{background:var(--an);color:var(--bg);border-color:var(--an)}
+.panel-temas{margin-top:12px;border:1px solid var(--rule);border-radius:16px;padding:12px;background:var(--bg)}
+.apartado{border:1px solid var(--rule);border-radius:16px;margin-top:12px;background:var(--bg);overflow:hidden}
+.apartado>summary{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:2px 14px;align-items:center;padding:14px 16px;cursor:pointer;list-style:none}
+.apartado>summary::-webkit-details-marker{display:none}
+.apartado>summary:hover{background:var(--panel)}
+.apartado>summary svg{width:44px;height:44px;padding:6px;border-radius:12px;background:var(--anw);grid-row:span 2}
+.apartado>summary h3{font-size:19px;font-weight:800}
+.apartado>summary .vista-previa{grid-column:2;font-size:15px;color:var(--mute);overflow:hidden;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical}
+.apartado>summary .num{grid-column:3;grid-row:1 / span 2;display:flex;align-items:center;gap:10px;font-size:15px;color:var(--mute);white-space:nowrap}
+.apartado>summary .num::after{content:"";width:9px;height:9px;border-right:2px solid var(--an);border-bottom:2px solid var(--an);transform:rotate(45deg);margin:-4px 4px 0 0}
+.apartado[open]>summary .num::after{transform:rotate(-135deg);margin:4px 4px 0 0}
+.apartado[open]>summary{border-bottom:1px solid var(--rule)}
+.apartado[open]>summary .vista-previa{display:none}
+.apartado .dentro{padding:0 18px 4px}
+.n-m{display:none;font-weight:600;color:var(--ink)}
+.apartado .tuya{grid-column:2;justify-self:start;margin-top:4px}
 .filtro-act{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-top:30px;padding:12px 14px 12px 18px;border-radius:14px;background:var(--anw)}
 .filtro-act p{font-size:16px}
 .filtro-act b{color:var(--an)}
@@ -276,18 +299,24 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 
 @media(max-width:900px){
 .menu-escr{display:none}
-.dd-movil{display:block}
+.btn-menu{display:flex}
 .portada-in{grid-template-columns:minmax(0,1fr)}
-.ilus{order:-1;max-width:300px;justify-self:start;margin:-6px 0 -4px}
-.hoy{grid-template-columns:minmax(0,1fr);grid-template-areas:"cabeza" "mia" "lista" "prox"}
+.hoy{grid-template-columns:minmax(0,1fr);grid-template-areas:"lista" "mia" "prox";gap:28px}
 .rail{display:contents}.h-mia{grid-area:mia}.h-prox{grid-area:prox}
 .dos,.hc-zona,.metodo,.gcols,.pres-zona{grid-template-columns:minmax(0,1fr)}
 .cards{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:560px){
 .marca{font-size:19px}
-.portada-in{padding-block:20px 20px}
-.ilus{max-width:230px}
+.portada-in{padding-block:20px 24px}
+.apartado>summary{grid-template-columns:38px minmax(0,1fr) auto;padding:12px 12px;gap:2px 10px}
+.apartado>summary svg{width:38px;height:38px}
+.apartado>summary h3{font-size:17px}
+.apartado .dentro{padding:0 12px 4px}
+.apartado>summary .num>span{display:none}
+.n-m{display:inline}
+.apartado>summary .vista-previa{-webkit-line-clamp:2}
+.general-cab h2{font-size:22px}
 #mapa-mia .mapa{max-width:270px;margin-inline:auto}
 .nota{grid-template-columns:40px minmax(0,1fr);gap:12px}
 .pict{width:40px;height:40px;border-radius:12px}
@@ -308,39 +337,22 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <a class="marca" href="#hoy" aria-label="Monitor político, ir a hoy"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="var(--tqv)" stroke-width="4" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="var(--anv)" stroke-width="4" stroke-linecap="round"/><circle cx="17" cy="19" r="2.6" fill="var(--ink)"/></svg>Monitor político</a>
 <nav class="menu-escr" aria-label="Menú">
 <div style="display:flex;gap:6px">
-<details class="dd" id="dd-hoy"><summary id="sum-hoy">Hoy</summary><div class="dd-panel"><h3>Lo de hoy, por temas</h3><div class="temas-grid" id="menu-temas"></div></div></details>
+<a class="nav-hoy" id="nav-hoy" href="#hoy">Hoy</a>
 <details class="dd" id="dd-mas"><summary id="sum-mas">Más secciones</summary><div class="dd-panel secs"><div class="secs-lista" id="menu-secs"></div></div></details>
 </div>
 </nav>
-<details class="dd-movil" id="dd-movil"><summary><span class="hamb" aria-hidden="true"><i></i><i></i><i></i></span>Menú</summary>
-<div class="panel-movil"><h3>Hoy, por temas</h3><div class="temas-grid" id="menu-temas-m"></div><h3>Más secciones</h3><div class="secs-lista" id="menu-secs-m"></div></div>
-</details>
+<button type="button" class="btn-menu" id="btn-menu" aria-expanded="false" aria-controls="panel-movil"><span class="hamb" aria-hidden="true"><i></i><i></i><i></i></span>Menú</button>
 </div>
 </header>
+<nav class="panel-movil" id="panel-movil" aria-label="Menú" hidden><div class="secs-lista" id="menu-secs-m"></div></nav>
 
 <section class="vista" id="v-hoy" data-titulo="Hoy">
 <div class="portada pad"><div class="wrap portada-in">
 <div id="pcab"></div>
-<svg class="ilus" viewBox="0 0 420 250" role="img" aria-label="Ilustración: la fachada del Congreso y documentos oficiales">
-<defs><linearGradient id="gsol" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--tqv)"/><stop offset="1" style="stop-color:var(--anv)"/></linearGradient></defs>
-<circle cx="280" cy="118" r="104" fill="url(#gsol)"/>
-<g fill="var(--papel)" stroke="var(--trazo)" stroke-width="4" stroke-linejoin="round">
-<path d="M196 92h168l-84-44z"/><circle cx="280" cy="77" r="9" fill="var(--tqv)"/>
-<rect x="190" y="92" width="180" height="16" rx="2"/>
-<rect x="202" y="108" width="15" height="80"/><rect x="231" y="108" width="15" height="80"/><rect x="260" y="108" width="15" height="80"/><rect x="289" y="108" width="15" height="80"/><rect x="318" y="108" width="15" height="80"/><rect x="343" y="108" width="15" height="80"/>
-<rect x="184" y="188" width="192" height="11" rx="2"/><rect x="172" y="199" width="216" height="11" rx="2"/><rect x="160" y="210" width="240" height="11" rx="2"/>
-</g>
-<g transform="rotate(8 92 136)"><rect x="52" y="78" width="88" height="114" rx="10" fill="var(--anw)" stroke="var(--trazo)" stroke-width="4"/></g>
-<g transform="rotate(-7 80 128)"><rect x="38" y="70" width="88" height="114" rx="10" fill="var(--papel)" stroke="var(--trazo)" stroke-width="4"/>
-<path d="M54 96h54M54 112h54M54 128h40M54 144h48" stroke="var(--anv)" stroke-width="5" stroke-linecap="round"/><circle cx="104" cy="164" r="10" fill="var(--tqv)"/></g>
-<g><path d="M114 20h62a14 14 0 0 1 14 14v22a14 14 0 0 1-14 14h-36l-16 14v-14h-10a14 14 0 0 1-14-14V34a14 14 0 0 1 14-14z" fill="var(--papel)" stroke="var(--trazo)" stroke-width="4" stroke-linejoin="round"/>
-<path d="M128 45h48M128 56h30" stroke="var(--tqv)" stroke-width="5" stroke-linecap="round"/></g>
-<path d="M392 34l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="var(--anv)"/><path d="M178 226l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="var(--tqv)"/>
-</svg>
+<div id="hcab"></div>
 </div></div>
 <main class="pad">
 <div class="wrap hoy">
-<div class="h-cabeza" id="hcab"></div>
 <div class="rail">
 <div class="h-mia caja mia">
 <h2>Tu comunidad</h2>
@@ -450,7 +462,7 @@ let BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO,PENDIENTES,CONGRESO,MAPA;
 try{
 [BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO]=await Promise.all(["barridos","presupuestos","fechas","glosario"].map(n=>get(n)));
 [PENDIENTES,CONGRESO,MAPA]=await Promise.all([get("pendientes").catch(()=>null),get("congreso").catch(()=>null),get("mapa","mapa-ccaa.json").catch(()=>null)]);
-}catch(e){document.getElementById("pcab").innerHTML='<h1 class="titular">No se han podido cargar los datos</h1><p class="pista">Comprueba la conexión y recarga la página.</p>';return}
+}catch(e){document.getElementById("pcab").innerHTML='<h1 class="titular">No se han podido cargar los datos</h1><p class="intro">Comprueba la conexión y recarga la página.</p>';return}
 PENDIENTES=Array.isArray(PENDIENTES)?PENDIENTES:[];CONGRESO=CONGRESO||{};
 
 const TEMAS={vivienda:"Vivienda",trabajo:"Trabajo y salarios",impuestos:"Impuestos",pensiones:"Pensiones",salud:"Salud y consumo",educacion:"Educación",cultura:"Cultura y deporte",igualdad:"Igualdad y derechos",medioambiente:"Medio ambiente",energia:"Energía",transporte:"Transporte",justicia:"Justicia y seguridad",dinero:"Dinero público",instituciones:"Elecciones e instituciones"};
@@ -524,30 +536,34 @@ const cuentaT={};todas.forEach(x=>temasDe(x.it).forEach(t=>cuentaT[t]=(cuentaT[t
 const nota=(it,u,fecha)=>{const esT=mia&&ccaaDe(it).includes(mia);const ts=temasDe(it);
 return `<article class="nota blk${esT?" es-tuya":""}"><div class="pict">${icono(ts[0]||"documento")}</div><div><p class="etq">${esT?'<span class="tuya">Tu comunidad</span>':""}${ts.map(t=>`<a class="tema" href="#tema-${t}">${esc(TEMAS[t])}</a>`).join("")}</p><p class="que">${fecha?`<span class="dia-it">${esc(cap(corto(fecha)))}.</span> `:""}${L(it.txt,u)}</p>${it.claro?`<p class="claro"><b>Qué significa:</b> ${L(it.claro,u)}</p>`:""}${fuente(it)}</div></article>`};
 const grupo=(titulo,ic,n,cuerpo,extra="")=>`<section class="grupo"><header>${icono(ic)}<h2>${esc(titulo)}</h2><span>${extra||`${n} ${n===1?"noticia":"noticias"}`}</span></header>${cuerpo}</section>`;
-const grupos=b=>(b.secciones||[]).map(s=>{const u=new Set(),its=s.items||[];return grupo(s.t,SECCION_IC[s.t]||"documento",its.length,its.map(it=>nota(it,u)).join(""))}).join("");
+const previa=t=>{const s=String(t||"").replace(/\s+/g," ");return s.length>110?s.slice(0,108).replace(/\s\S*$/,"")+"…":s};
+const grupos=(b,abierto=false)=>(b.secciones||[]).map(s=>{const u=new Set(),its=s.items||[],n=its.length;const tuya=mia&&its.some(it=>ccaaDe(it).includes(mia));
+return `<details class="apartado"${abierto?" open":""}><summary>${icono(SECCION_IC[s.t]||"documento")}<h3>${esc(s.t)}</h3><span class="num"><span>${n} ${n===1?"noticia":"noticias"}</span></span><span class="vista-previa"><b class="n-m">${n} ${n===1?"noticia":"noticias"}. </b>${esc(previa(its[0]&&its[0].txt))}</span>${tuya?'<span class="tuya">Tu comunidad</span>':""}</summary><div class="dentro">${its.map(it=>nota(it,u)).join("")}</div></details>`}).join("");
 const pocas=b=>{if(!(b.resumen&&b.resumen.length))return "";const u=new Set();return `<div class="pocas"><h2>En pocas palabras</h2><ul>${b.resumen.map(r=>`<li class="blk">${L(r,u)}</li>`).join("")}</ul></div>`};
 const semanaActual=()=>sorted.find(b=>b.semana&&b.semana.puntos&&b.semana.puntos.length&&(Date.parse(hoy)-Date.parse(b.fecha))/864e5<=7);
 const semanaHTML=b=>{const s=b.semana,u=new Set();return `<div class="semana"><p class="fecha">Semana del ${esc(medio(s.desde||b.fecha))} al ${esc(medio(s.hasta||b.fecha))}</p><h2 style="margin-top:4px">La semana en cinco minutos</h2>${s.titular?`<p class="blk" style="margin-top:8px;font-weight:700">${L(s.titular,u)}</p>`:""}<ol>${s.puntos.map(p=>`<li class="blk">${L(p,u)}</li>`).join("")}</ol></div>`};
 
 function pintaPortada(){
 const el=document.getElementById("pcab");
-if(!last){el.innerHTML=`<h1 class="titular">Todavía no hay noticias</h1><p class="pista">El primer resumen aparecerá aquí por la mañana.</p>`;return}
-el.innerHTML=`<p class="fecha">${esc(cap(largo(last.fecha)))}</p><div class="blk"><h1 class="titular">${L(last.titular,new Set())}</h1></div>`;
-document.getElementById("hcab").innerHTML=`${pocas(last)}<p class="pista">Toca las palabras <span>subrayadas</span> para ver qué significan.</p>`;
+if(!last){el.innerHTML=`<h1 class="titular">Todavía no hay noticias</h1><p class="intro">El primer resumen aparecerá aquí por la mañana.</p>`;return}
+el.innerHTML=`<p class="fecha">Resumen del ${esc(largo(last.fecha))}</p><div class="blk"><h1 class="titular">${L(last.titular,new Set())}</h1></div>`;
+document.getElementById("hcab").innerHTML=pocas(last);
 }
 function pintaLista(){
 const el=document.getElementById("hlista");if(!last){el.innerHTML="";return}
 const total=(last.secciones||[]).reduce((a,s)=>a+(s.items||[]).length,0);
-const abrir=`<button type="button" class="btn" data-abrir-temas>${tema?"Otro tema":"Ver por temas"}</button>`;
+const abrir=`<button type="button" class="btn" data-abrir-temas aria-expanded="false" aria-controls="panel-temas">${tema?"Otro tema":"Ver por temas"}</button>`;
+const panel=`<div class="panel-temas" id="panel-temas" hidden><div class="temas-grid"><a class="tlink" href="#hoy" data-menu-t=""${!tema?' aria-current="page"':""}>${icono("documento")}<span>Todas las noticias de hoy</span></a>${Object.keys(TEMAS).map(t=>`<a class="tlink${cuentaT[t]?"":" cero"}" href="#tema-${t}" data-menu-t="${t}"${tema===t?' aria-current="page"':""}>${icono(t)}<span>${esc(TEMAS[t])}</span><small>${cuentaT[t]||0}</small></a>`).join("")}</div></div>`;
+const nSec=(last.secciones||[]).length;
 let cuerpo;
 if(tema){
 const h=todas.filter(x=>temasDe(x.it).includes(tema));const deHoy=h.filter(x=>x.b===last),antes=h.filter(x=>x.b!==last);
 const u=new Set();
-cuerpo=`<div class="filtro-act"><p>Estás viendo: <b>${esc(TEMAS[tema])}</b></p><div style="display:flex;gap:8px;flex-wrap:wrap">${abrir}<a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="#hoy">Todo lo de hoy</a></div></div>`
+cuerpo=`<div class="general-cab"><div><h2>${esc(TEMAS[tema])}</h2><p>Noticias de este tema, de hoy y de días anteriores.</p></div><div class="acciones">${abrir}<a class="btn sec" style="display:inline-flex;align-items:center;text-decoration:none" href="#hoy">Volver a todo</a></div></div>${panel}`
 +(h.length?(deHoy.length?grupo(`${TEMAS[tema]}, hoy`,tema,deHoy.length,deHoy.map(x=>nota(x.it,u)).join("")):"")+(antes.length?grupo(`${TEMAS[tema]}, días anteriores`,"archivo",antes.length,antes.map(x=>nota(x.it,u,x.b.fecha)).join("")):"")
 :`<p class="vacio">Todavía no hay noticias de ${esc(TEMAS[tema].toLocaleLowerCase("es"))}. Aparecerán aquí en cuanto las haya.</p>`);
 }else{
-cuerpo=`<div class="filtro-act"><p>Todo lo de hoy: <b>${total} ${total===1?"noticia":"noticias"}</b></p>${abrir}</div>`+grupos(last);
+cuerpo=`<div class="general-cab"><div><h2>Todas las noticias de hoy</h2><p>${total} ${total===1?"noticia":"noticias"} en ${nSec} ${nSec===1?"apartado":"apartados"}. Ábrelos para leerlas.</p></div><div class="acciones">${abrir}<button type="button" class="btn sec" data-abrir-todo>Abrir todo</button></div></div>${panel}`+grupos(last);
 }
 const sem=semanaActual();
 el.innerHTML=cuerpo+(sem&&!tema?semanaHTML(sem):"");
@@ -555,10 +571,9 @@ el.innerHTML=cuerpo+(sem&&!tema?semanaHTML(sem):"");
 
 /* menús */
 function pintaMenus(){
-const temasHTML=`<a class="tlink" href="#hoy" data-menu-t="">${icono("documento")}<span>Todo lo de hoy</span></a>`+Object.keys(TEMAS).map(t=>`<a class="tlink${cuentaT[t]?"":" cero"}" href="#tema-${t}" data-menu-t="${t}">${icono(t)}<span>${esc(TEMAS[t])}</span><small>${cuentaT[t]||0}</small></a>`).join("");
 const secsHTML=SECCIONES.map(([id,t,txt,ic])=>`<a class="tlink" href="#${id}" data-menu-s="${id}">${icono(ic)}<span>${esc(t)}<small>${esc(txt)}</small></span></a>`).join("");
-document.getElementById("menu-temas").innerHTML=temasHTML;document.getElementById("menu-temas-m").innerHTML=temasHTML;
-document.getElementById("menu-secs").innerHTML=secsHTML;document.getElementById("menu-secs-m").innerHTML=secsHTML;
+document.getElementById("menu-secs").innerHTML=secsHTML;
+document.getElementById("menu-secs-m").innerHTML=`<a class="tlink" href="#hoy" data-menu-s="hoy">${icono("documento")}<span>Hoy<small>Resumen y noticias del día</small></span></a>`+secsHTML;
 }
 const cabezaSec=(id,ic,titulo)=>{document.getElementById(id).innerHTML=`${icono(ic)}<h1>${esc(titulo)}</h1>`};
 
@@ -696,7 +711,7 @@ document.querySelectorAll(".auto").forEach(el=>{const u=new Set();el.querySelect
 
 /* navegación */
 const VISTAS=["hoy","en-marcha","congreso","presupuestos","aprende","archivo"];
-const cierraMenus=()=>document.querySelectorAll("details.dd[open],details.dd-movil[open]").forEach(x=>x.open=false);
+const cierraMenus=()=>{document.querySelectorAll("details.dd[open]").forEach(x=>x.open=false);const pm=document.getElementById("panel-movil");if(!pm.hidden){pm.hidden=true;document.getElementById("btn-menu").setAttribute("aria-expanded","false")}};
 function ir(){
 let h=decodeURIComponent(location.hash.slice(1));if(h==="dias-anteriores")h="archivo";
 let v=VISTAS.includes(h)?h:"hoy",destino=null,t="";
@@ -706,8 +721,7 @@ else if(h.startsWith("p-")){v="presupuestos";destino=h}
 if(v==="hoy"&&t!==tema){tema=t;pintaLista()}
 VISTAS.forEach(x=>{document.getElementById("v-"+x).hidden=x!==v});
 document.querySelector("main.otras").hidden=v==="hoy";
-document.getElementById("sum-hoy").classList.toggle("activo",v==="hoy");document.getElementById("sum-mas").classList.toggle("activo",v!=="hoy");
-document.querySelectorAll("[data-menu-t]").forEach(a=>{if(v==="hoy"&&a.dataset.menuT===tema)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+const nh=document.getElementById("nav-hoy");if(v==="hoy")nh.setAttribute("aria-current","page");else nh.removeAttribute("aria-current");document.getElementById("sum-mas").classList.toggle("activo",v!=="hoy");
 document.querySelectorAll("[data-menu-s]").forEach(a=>{if(a.dataset.menuS===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
 document.title=v==="hoy"?(tema?`${TEMAS[tema]}: Monitor político`:"Monitor político"):`${document.getElementById("v-"+v).dataset.titulo}: Monitor político`;
 document.querySelectorAll(".gterm.marcado").forEach(x=>x.classList.remove("marcado"));
@@ -725,7 +739,9 @@ window.addEventListener("hashchange",ir);
 document.addEventListener("keydown",e=>{if(e.key===" "&&e.target.matches&&e.target.matches("a.term")){e.preventDefault();e.target.click()}if(e.key==="Escape")cierraMenus()});
 document.addEventListener("toggle",e=>{if(e.target.matches&&e.target.matches("details.dd")&&e.target.open)document.querySelectorAll("details.dd[open]").forEach(x=>{if(x!==e.target)x.open=false})},true);
 document.addEventListener("click",e=>{
-if(!e.target.closest("details.dd,details.dd-movil"))cierraMenus();
+const bm=e.target.closest("#btn-menu");
+if(bm){const pm=document.getElementById("panel-movil");const abre=pm.hidden;if(abre){pm.style.top=Math.round(document.querySelector(".cab").getBoundingClientRect().bottom)+"px"}pm.hidden=!abre;bm.setAttribute("aria-expanded",abre);return}
+if(!e.target.closest("details.dd,#panel-movil"))cierraMenus();
 const b=e.target.closest("a.term");
 if(b){const g=GBY[b.dataset.g],host=b.closest(".blk");if(!g||!host)return;e.preventDefault();
 const open=b.getAttribute("aria-expanded")==="true";
@@ -735,7 +751,10 @@ if(open)return;
 const box=document.createElement("div");box.className="def";box.setAttribute("role","note");
 box.innerHTML=`<b>${esc(cap(g.t))}.</b> ${esc(g.def)} <a href="#g-${esc(g.id)}">Ver en el glosario</a>`;
 host.appendChild(box);b.setAttribute("aria-expanded","true");return}
-if(e.target.closest("[data-abrir-temas]")){e.stopPropagation();const movil=matchMedia("(max-width:900px)").matches;window.scrollTo({top:0});const dd=document.getElementById(movil?"dd-movil":"dd-hoy");setTimeout(()=>{dd.open=true},0);return}
+const bt=e.target.closest("[data-abrir-temas]");
+if(bt){const pt=document.getElementById("panel-temas");const abre=pt.hidden;pt.hidden=!abre;bt.setAttribute("aria-expanded",abre);return}
+const bo=e.target.closest("[data-abrir-todo]");
+if(bo){const ds=[...document.querySelectorAll("#hlista details.apartado")];const abrir=ds.some(x=>!x.open);ds.forEach(x=>x.open=abrir);bo.textContent=abrir?"Plegar todo":"Abrir todo";return}
 const reg=e.target.closest(".mapa path.r");
 if(reg){const k=reg.dataset.cc;if(reg.closest(".mapa-mia"))eligeMia(k===mia?"":k);else{location.hash="p-"+k}return}
 if(e.target.closest("[data-limpiar]")){sel.clear();marcaSel();return}
