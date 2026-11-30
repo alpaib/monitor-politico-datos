@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T19:00:19+00:00",
+ "generado": "2026-11-30T19:07:19+00:00",
  "ccaa": {
   "andalucia": {
    "portadas": [
@@ -110,22 +110,6 @@
      }
     },
     {
-     "url": "https://www.juntadeandalucia.es/servicios/procedimientos.xml",
-     "estado": 200,
-     "tipo_contenido": "application/rss+xml; charset=utf-8",
-     "fuente": {
-      "formato": "feed",
-      "titulo": "Catálogo de Procedimientos y Servicios - Junta de Andalucía.",
-      "items": 10,
-      "muestra": [
-       "Ayudas al desarrollo de proyectos acogidos a las Estrategias de Desarrollo Local Participativo de los Grupos de Acción Local del Sector Pesq",
-       "Subvenciones públicas para el desarrollo de oferta del sistema de formación profesional o del sistema de formación en el trabajo dirigida a ",
-       "Solicitud de certificado de embargo de sueldos y salarios",
-       "Incentivos de transición justa para el impulso de ecosistemas industriales sostenibles en la provincia de Almería. Innovación y sostenibilid"
-      ]
-     }
-    },
-    {
      "url": "https://www.juntadeandalucia.es/servicios/normativas.xml",
      "estado": 200,
      "tipo_contenido": "application/rss+xml; charset=utf-8",
@@ -138,6 +122,22 @@
        "Decreto 543/2026, de 18 de noviembre, por el que se aprueban el Plan de Ordenación de los Recursos Naturales y el Plan Rector de Uso y Gesti",
        "Orden de 11 de noviembre de 2026, por la que se modifica la Orden de 17 de febrero de 2016, por la que se aprueba el Reglamento Específico d",
        "Orden de 29 de octubre de 2026, por la que se modifica la Orden de 2 de junio de 2023, por la que se aprueban las bases reguladoras para la "
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/servicios/procedimientos.xml",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "Catálogo de Procedimientos y Servicios - Junta de Andalucía.",
+      "items": 10,
+      "muestra": [
+       "Ayudas al desarrollo de proyectos acogidos a las Estrategias de Desarrollo Local Participativo de los Grupos de Acción Local del Sector Pesq",
+       "Subvenciones públicas para el desarrollo de oferta del sistema de formación profesional o del sistema de formación en el trabajo dirigida a ",
+       "Solicitud de certificado de embargo de sueldos y salarios",
+       "Incentivos de transición justa para el impulso de ecosistemas industriales sostenibles en la provincia de Almería. Innovación y sostenibilid"
       ]
      }
     },
@@ -158,6 +158,22 @@
      }
     },
     {
+     "url": "http://www.juntadeandalucia.es/boja/distribucion/boja.xml",
+     "estado": 200,
+     "tipo_contenido": "text/xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "Boletín completo - BOJA",
+      "items": 5,
+      "muestra": [
+       "Boletín número 231 de 30 de noviembre de 2026",
+       "Boletín Extraordinario número 222501 de 27 de noviembre de 2026",
+       "Boletín número 230 de 27 de noviembre de 2026",
+       "Boletín Extraordinario número 222401 de 26 de noviembre de 2026"
+      ]
+     }
+    },
+    {
      "url": "https://www.juntadeandalucia.es/boja/distribucion/boja.xml",
      "estado": 200,
      "tipo_contenido": "text/xml; charset=utf-8",
@@ -170,6 +186,38 @@
        "Boletín Extraordinario número 222501 de 27 de noviembre de 2026",
        "Boletín número 230 de 27 de noviembre de 2026",
        "Boletín Extraordinario número 222401 de 26 de noviembre de 2026"
+      ]
+     }
+    },
+    {
+     "url": "http://www.juntadeandalucia.es/boja/distribucion/s51.xml",
+     "estado": 200,
+     "tipo_contenido": "text/xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "1. Disposiciones generales - BOJA",
+      "items": 4,
+      "muestra": [
+       "Orden de 24 de noviembre de 2026, por la que se establece el procedimiento para la autorización de organizaciones caritativas y centros bené",
+       "Acuerdo de 25 de noviembre de 2026, del Consejo de Gobierno, por el que se aprueba la I Estrategia Andaluza de Divulgación Educativa de la C",
+       "Corrección de errores de la Modificación del Extracto de la Resolución de 5 de agosto de 2025, de la Dirección General de Trabajo Autónomo y",
+       "Acuerdo de 25 de noviembre de 2026, del Consejo de Gobierno, por el que se ratifica la Adenda al Acuerdo de la Mesa General de Negociación c"
+      ]
+     }
+    },
+    {
+     "url": "https://juntadeandalucia.es/boja/distribucion/s51.xml",
+     "estado": 200,
+     "tipo_contenido": "text/xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "1. Disposiciones generales - BOJA",
+      "items": 4,
+      "muestra": [
+       "Orden de 24 de noviembre de 2026, por la que se establece el procedimiento para la autorización de organizaciones caritativas y centros bené",
+       "Acuerdo de 25 de noviembre de 2026, del Consejo de Gobierno, por el que se aprueba la I Estrategia Andaluza de Divulgación Educativa de la C",
+       "Corrección de errores de la Modificación del Extracto de la Resolución de 5 de agosto de 2025, de la Dirección General de Trabajo Autónomo y",
+       "Acuerdo de 25 de noviembre de 2026, del Consejo de Gobierno, por el que se ratifica la Adenda al Acuerdo de la Mesa General de Negociación c"
       ]
      }
     },
@@ -229,6 +277,43 @@
        "Resolución de 9 de noviembre de 2026, de la Universidad de Almería, por la que se aprueba el expediente de contratación número 1110, para la"
       ]
      }
+    },
+    {
+     "url": "http://purl.org/rss/1.0/modules/content/",
+     "estado": 200,
+     "tipo_contenido": "text/html",
+     "inicio": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" >\n <head>\n  <title>RDF Site Summary 1.0 Modules: Content</title>\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"../../style.css\" "
+    },
+    {
+     "url": "https://es.wikipedia.org/wiki/RSS",
+     "error": "HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bd"
+    }
+   ],
+   "puentes": [
+    {
+     "url": "https://www.juntadeandalucia.es/BOJA",
+     "estado": 200,
+     "enlaces": 2
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/datosabiertos/portal/",
+     "estado": 200,
+     "enlaces": 0
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/eboja/preguntas-frecuentes/faq4.html",
+     "estado": 200,
+     "enlaces": 3
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/feed/rssPublicadas",
+     "estado": 200,
+     "enlaces": 0
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/informacion/lista.html",
+     "estado": 200,
+     "enlaces": 1
     }
    ]
   },
@@ -239,7 +324,21 @@
      "estado": 200
     }
    ],
-   "candidatas": []
+   "candidatas": [
+    {
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERLST&BASE=BOLE&DOCS=1-100&SEC=OPENDATABOAJSON&OUTPUTMODE=JSON&SEPARADOR=&PUBL-C=20261130",
+     "estado": 200,
+     "tipo_contenido": "text/html; charset=ISO-8859-1",
+     "inicio": "[\n{\n\"NOrden\" : \"1 de 26\",\n\"DOCN\" : \"007962848\",\n\"FechaPublicacion\" : \"20261130\",\n\"Numeroboletin\" : \"231\",\n\"Seccion\" : \"II. Autoridades y Personal\",\n\"Subseccion\" : \"a) Nombramientos, situaciones e incidencias\",\n\"Fechadisposicion\" : \"20261113\",\n\"Rango\" : \"ORDEN\",\n\"Emisor\" : \"DEPARTAMENTO DE HACIENDA, "
+    },
+    {
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERLST&BASE=BOLE&DOCS=1-100&SEC=OPENDATABOAXML&OUTPUTMODE=XML&SEPARADOR=&PUBL-C=20261130",
+     "estado": 200,
+     "tipo_contenido": "text/html; charset=ISO-8859-1",
+     "inicio": "<?xml version=\"1.0\" encoding=\"ISO-8859-1\" standalone=\"yes\" ?>  \n<documento>\n<registro>\n<docn>007962848</docn>\n<id-NTI></id-NTI>\n<fecha>20261130</fecha>\n<rango>ORDEN</rango>\n<seccion>II. Autoridades y Personal</seccion>\n<subseccion>a) Nombramientos, situaciones e incidencias</subseccion>\n<emisor>DEPA"
+    }
+   ],
+   "puentes": []
   },
   "asturias": {
    "portadas": [
@@ -252,7 +351,8 @@
      "error": "<urlopen error timed out>"
     }
    ],
-   "candidatas": []
+   "candidatas": [],
+   "puentes": []
   },
   "baleares": {
    "portadas": [
@@ -266,22 +366,6 @@
     }
    ],
    "candidatas": [
-    {
-     "url": "https://www.caib.es/eboibfront/indexrss.do?lang=es",
-     "estado": 200,
-     "tipo_contenido": "application/rss+xml; charset=UTF-8",
-     "fuente": {
-      "formato": "rss",
-      "titulo": "BOIB",
-      "items": 14,
-      "muestra": [
-       "BOIB Núm 153/2026",
-       "BOIB Núm 152/2026",
-       "BOIB Núm 151/2026",
-       "BOIB Núm 150/2026"
-      ]
-     }
-    },
     {
      "url": "https://www.caib.es/eboibfront/indexrss.do?lang=ca",
      "estado": 200,
@@ -299,24 +383,91 @@
      }
     },
     {
-     "url": "https://www.caib.es/govern/rss.do?lang=ca",
+     "url": "https://www.caib.es/eboibfront/indexrss.do?lang=es",
      "estado": 200,
-     "tipo_contenido": "text/html;charset=UTF-8"
+     "tipo_contenido": "application/rss+xml; charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "BOIB",
+      "items": 14,
+      "muestra": [
+       "BOIB Núm 153/2026",
+       "BOIB Núm 152/2026",
+       "BOIB Núm 151/2026",
+       "BOIB Núm 150/2026"
+      ]
+     }
     },
     {
-     "url": "https://www.caib.es/root/rss.do?path=/eboibfront/indexrss.do?lang=ca",
+     "url": "http://purl.org/rss/1.0/modules/content/",
      "estado": 200,
-     "tipo_contenido": "text/html;charset=UTF-8"
+     "tipo_contenido": "text/html",
+     "inicio": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" >\n <head>\n  <title>RDF Site Summary 1.0 Modules: Content</title>\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"../../style.css\" "
+    },
+    {
+     "url": "http://purl.org/rss/1.0/modules/taxonomy/",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "url": "https://www.caib.es/govern/rss.do?lang=ca",
+     "estado": 200,
+     "tipo_contenido": "text/html;charset=UTF-8",
+     "inicio": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\t\n\t\t\t<!DOCTYPE html>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<html class=\"ltr\" dir=\"ltr\" lang=\"ca-ES\">\n\n<head>\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElement"
     },
     {
      "url": "https://www.caib.es/govern/rss.do?lang=es",
      "estado": 200,
-     "tipo_contenido": "text/html;charset=UTF-8"
+     "tipo_contenido": "text/html;charset=UTF-8",
+     "inicio": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\t\n\t\t\t<!DOCTYPE html>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<html class=\"ltr\" dir=\"ltr\" lang=\"ca-ES\">\n\n<head>\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElement"
+    },
+    {
+     "url": "https://www.caib.es/root/rss.do?path=/eboibfront/indexrss.do?lang=ca",
+     "estado": 200,
+     "tipo_contenido": "text/html;charset=UTF-8",
+     "inicio": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\t\n\t\t\t<!DOCTYPE html>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<html class=\"ltr\" dir=\"ltr\" lang=\"ca-ES\">\n\n<head>\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElement"
     },
     {
      "url": "https://www.caib.es/root/rss.do?path=/eboibfront/indexrss.do?lang=es",
      "estado": 200,
-     "tipo_contenido": "text/html;charset=UTF-8"
+     "tipo_contenido": "text/html;charset=UTF-8",
+     "inicio": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\t\n\t\t\t<!DOCTYPE html>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<html class=\"ltr\" dir=\"ltr\" lang=\"ca-ES\">\n\n<head>\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElement"
+    }
+   ],
+   "puentes": [
+    {
+     "url": "https://www.caib.es/eboibfront/es/2026/12367/?lang=es",
+     "estado": 200,
+     "enlaces": 2
+    },
+    {
+     "url": "https://www.caib.es/eboibfront/indexrss.do?lang=ca",
+     "estado": 200,
+     "enlaces": 2
+    },
+    {
+     "url": "https://www.caib.es/eboibfront/indexrss.do?lang=es",
+     "estado": 200,
+     "enlaces": 2
+    },
+    {
+     "url": "https://www.caib.es/govern/rss.do?lang=ca",
+     "estado": 200,
+     "enlaces": 0
+    },
+    {
+     "url": "https://www.caib.es/govern/rss.do?lang=es",
+     "estado": 200,
+     "enlaces": 0
+    },
+    {
+     "url": "https://www.caib.es/root/rss.do?path=/eboibfront/indexrss.do?lang=ca",
+     "estado": 200,
+     "enlaces": 0
+    },
+    {
+     "url": "https://www.caib.es/root/rss.do?path=/eboibfront/indexrss.do?lang=es",
+     "estado": 200,
+     "enlaces": 0
     }
    ]
   },
@@ -333,9 +484,403 @@
    ],
    "candidatas": [
     {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/capitulo/otras_resoluciones.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS III. Otras Resoluciones",
+      "items": 241,
+      "muestra": [
+       "Secretaría General.- Resolución de 23 de noviembre de 2026, por la que se dispone la publicación del Acuerdo por el que se aprueba la Estrat",
+       "Viceconsejería de Igualdad y Diversidad.- Resolución de 4 de noviembre de 2026, por la que se determina, con carácter provisional, el result",
+       "Viceconsejería de Planificación Territorial y Reto Demográfico.- Resolución de 18 de noviembre de 2026, por la que se ordena la publicación ",
+       "DECRETO 186/2026, de 23 de noviembre, por el que se modifica puntualmente la relación de puestos de trabajo de la Consejería de Universidade"
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/capitulo/otros_anuncios.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS V. Anuncios - Otros anuncios",
+      "items": 185,
+      "muestra": [
+       "Dirección General de Costas y Gestión del espacio marítimo canario.- Anuncio de 30 de octubre de 2026, por el que se somete a información pú",
+       "Instituto Canario de la Vivienda.- Anuncio de 17 de noviembre de 2026, del Secretario, por el que se hace pública la relación de ayudas y su",
+       "Viceconsejería de recuperación económica y social de La Palma.- Anuncio por el que se hace pública la Resolución de 5 de noviembre de 2026, ",
+       "Consejo Insular de Aguas de Tenerife.- Anuncio de 11 de noviembre de 2026, por el que se somete a información pública la solicitud de rehabi"
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/capitulo/autoridades_personal_oposiciones.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS II. Autoridades y Personal - Oposiciones y concursos",
+      "items": 111,
+      "muestra": [
+       "Secretaría General Técnica.- Resolución de 13 de noviembre de 2026, por la que se convoca, por el procedimiento de libre designación, la pro",
+       "Dirección General de la Función Pública.- Resolución de 17 de noviembre de 2026, por la que se hace pública la relación de personas aspirant",
+       "Dirección General de la Función Pública.- Resolución de 19 de noviembre de 2026, por la que se hace pública la relación de personas aspirant",
+       "Secretaría General Técnica.- Resolución de 22 de octubre de 2026, por la que se convoca, por el procedimiento de libre designación, la provi"
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/capitulo/autoridades_personal_nombramientos.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS II. Autoridades y Personal - Nombramientos, situaciones e incidencias",
+      "items": 74,
+      "muestra": [
+       "Dirección General de Estudios, Formación e Investigación en Seguridad Pública.- Resolución de 16 de noviembre de 2026, por la que se nombra ",
+       "Dirección General de la Función Pública.- Resolución parcial de 17 de noviembre de 2026, por la que se nombra personal funcionario de carrer",
+       "Dirección General de la Función Pública.- Resolución de 17 de noviembre de 2026, por la que se nombra personal funcionario de carrera a dete",
+       "Dirección General de la Función Pública.- Resolución parcial de 17 de noviembre de 2026, por la que se acuerda la formalización de contrato "
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/consejeria/presidencia_del_gobierno.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Presidencia del Gobierno",
+      "items": 33,
+      "muestra": [
+       "Secretaría General.- Resolución de 23 de noviembre de 2026, por la que se dispone la publicación del Acuerdo por el que se aprueba la Estrat",
+       "Secretaría General.- Resolución de 5 de noviembre de 2026, por la que se da publicidad al Acuerdo de la Comisión Bilateral de Cooperación Ad",
+       "Secretaría General.- Resolución de 5 de noviembre de 2026, por la que se da publicidad al Acuerdo de la Comisión Bilateral de Cooperación Ad",
+       "DECRETO ley 11/2026, de 16 de noviembre, de modificación de la Ley 2/2025, de 26 de junio, de medidas urgentes para la reducción de la tempo"
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/universidad/la_laguna.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Universidad de La Laguna",
+      "items": 25,
+      "muestra": [
+       "RESOLUCIÓN de 17 de noviembre de 2026, por la que se nombran, en virtud de concurso, Profesoras y Profesores Titulares de Universidad.",
+       "RESOLUCIÓN de 16 de noviembre de 2026, por la que se nombran, en virtud de concurso, Profesoras y Profesores Titulares de Universidad.",
+       "RESOLUCIÓN de 16 de noviembre de 2026, por la que se nombra, en virtud de concurso, Profesora Titular de Universidad.",
+       "RESOLUCIÓN de 12 de noviembre de 2026, por la que se nombra, en virtud de concurso, Profesora Titular de Universidad."
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/cabildo/tenerife.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Cabildo de Tenerife",
+      "items": 20,
+      "muestra": [
+       "Consejo Insular de Aguas de Tenerife.- Anuncio de 11 de noviembre de 2026, por el que se somete a información pública la solicitud de rehabi",
+       "Consejo Insular de Aguas de Tenerife.- Anuncio de 6 de noviembre de 2026, por el que se somete a información pública la solicitud de autoriz",
+       "ANUNCIO por el que se hace público el Acuerdo de 11 de noviembre de 2026, que aprueba las bases y la convocatoria de subvenciones para la pr",
+       "EXTRACTO del Anuncio por el que se hace público el Acuerdo de 11 de noviembre de 2026, que aprueba las bases y la convocatoria de subvencion"
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/universidad/las_palmas.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Universidad de Las Palmas de Gran Canaria",
+      "items": 16,
+      "muestra": [
+       "RESOLUCIÓN de 11 de noviembre de 2026, por la que se aprueba la convocatoria 2026 de contratos de Personal Técnico de Apoyo y Gestores de la",
+       "RESOLUCIÓN de 13 de noviembre de 2026, por la que se convoca proceso selectivo, por el sistema de concurso público, para la contratación de ",
+       "RESOLUCIÓN de 10 de noviembre de 2026, por la que se corrige error en la Resolución de 29 de septiembre de 2026, que convoca concurso públic",
+       "RESOLUCIÓN de 9 de noviembre de 2026, por la que se corrige error en la Resolución de 27 de octubre de 2026, que convoca concurso público pa"
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/capitulo/disposiciones_generales.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS I. Disposiciones generales",
+      "items": 15,
+      "muestra": [
+       "DECRETO ley 11/2026, de 16 de noviembre, de modificación de la Ley 2/2025, de 26 de junio, de medidas urgentes para la reducción de la tempo",
+       "LEY 8/2026, de 30 de octubre, de reconocimiento de la autoridad y apoyo al profesorado de la Comunidad Autónoma de Canarias.",
+       "DECRETO ley 8/2026, de 9 de noviembre, por el que se aprueban normas para dar cumplimiento a los Acuerdos de la Comisión Bilateral de Cooper",
+       "DECRETO ley 9/2026, de 9 de noviembre, de medidas urgentes complementarias para el impulso de la recuperación económica y social de La Palma"
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/consejeria/presidencia_justicia_igualdad.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Consejería de Administraciones Públicas, Justicia y Seguridad",
+      "items": 7,
+      "muestra": [
+       "Dirección General de la Función Pública.- Resolución de 17 de diciembre de 2019, por la que se modifica la clasificación del puesto de traba",
+       "Secretaría General Técnica.- Resolución de 18 de diciembre de 2019, por la que se aprueba la actualización de la Carta de Servicios correspo",
+       "Secretaría General Técnica.- Resolución de 18 de diciembre de 2019, por la que se aprueba la actualización de la Carta de Servicios correspo",
+       "Secretaría General Técnica.- Resolución de 19 de diciembre de 2019, por la que se crean sellos electrónicos de la Consejería de Administraci"
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/cabildo/la_palma.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Cabildo de La Palma",
+      "items": 4,
+      "muestra": [
+       "Consejo Insular de Aguas de La Palma - Extracto de 12 de noviembre de 2026, relativo a la convocatoria de concurso público para concesión de",
+       "Consejo Insular de Aguas de La Palma.- Anuncio de 21 de octubre de 2026, relativo a la aprobación de las bases que han de regir la convocato",
+       "Consejo Insular de Aguas de La Palma.- Anuncio de 14 de octubre de 2026, por el que se somete a información pública la solicitud de autoriza",
+       "Consejo Insular de Aguas de La Palma.- Anuncio de 15 de octubre de 2026, relativo a la solicitud de constitución de la Comunidad de Regantes"
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/capitulo/anuncios.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS V. Anuncios - Anuncios de licitaciones y adjudicación de contratos",
+      "items": 3,
+      "muestra": [
+       "Dirección General de Patrimonio y Contratación.- Anuncio de 21 de octubre de 2026, relativo a la Orden de 20 de octubre de 2026, por la que ",
+       "Servicio Canario de la Salud. Dirección Gerencia del Hospital Universitario de Gran Canaria Dr. Negrín.- Anuncio de 22 de octubre de 2026, p",
+       "Servicio Canario de la Salud. Dirección Gerencia del Hospital Universitario de Gran Canaria Dr. Negrín.- Anuncio de 15 de octubre de 2026, p"
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/cabildo/fuerteventura.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Cabildo de Fuerteventura",
+      "items": 1,
+      "muestra": [
+       "Consejo Insular de Aguas de Fuerteventura.- Anuncio de 26 de octubre de 2026, relativo a la solicitud del Ayuntamiento de La Oliva de autori"
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/cabildo/lanzarote.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Cabildo de Lanzarote",
+      "items": 1,
+      "muestra": [
+       "ANUNCIO de 6 de noviembre de 2026, relativo a la toma de conocimiento del Documento de Avance y Estudio Ambiental Estratégico del Plan Recto"
+      ]
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/cabildo/el_hierro.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Cabildo de El Hierro",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/cabildo/gran_canaria.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Cabildo de Gran Canaria",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/cabildo/la_gomera.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Cabildo de La Gomera",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/capitulo/administracion_justicia.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS IV. Administración de Justicia",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/consejeria/Industria.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Economía, Conocimiento y Empleo",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/consejeria/Politica_territorial.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Consejería de Transición Ecológica, Lucha contra el Cambio Climático y Planificación Territorial",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/consejeria/agricultura.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Consejería de Agricultura, Ganadería y Pesca",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/consejeria/deportes.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Educación, Universidades, Cultura y Deportes",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/consejeria/educacion.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Educación, Universidades, Cultura y Deportes",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/consejeria/empleo.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Consejería de Derechos Sociales, Igualdad, Diversidad y Juventud",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/consejeria/hacienda.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Consejería de Hacienda, Presupuestos y Asuntos Europeos",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/consejeria/obras_publicas.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Consejería de Obras Públicas, Transportes y Vivienda",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/consejeria/sanidad.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "RSS Consejería de Sanidad",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://www.gobcan.es/boc/feeds/RSS1.html",
+     "estado": 200,
+     "tipo_contenido": "text/html",
+     "inicio": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<HTML lang=\"es-ES\">\n<HEAD>\n  <TITLE>BOC</TITLE>\n  <meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\">\n  \n  \n\n  \n    <script type=\"text/javascript\" src=\"https://ww"
+    },
+    {
      "url": "https://www.gobiernodecanarias.org/boc/feeds/",
      "estado": 200,
-     "tipo_contenido": "text/html"
+     "tipo_contenido": "text/html",
+     "inicio": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<HTML lang=\"es-ES\">\n<HEAD>\n  <TITLE>BOC</TITLE>\n  <meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\">\n  \n  \n\n  \n    <script type=\"text/javascript\" src=\"https://ww"
+    }
+   ],
+   "puentes": [
+    {
+     "url": "http://www.gobiernodecanarias.net/boc/ayuda/suscripcioneselectronicas.html",
+     "estado": 200,
+     "enlaces": 0
+    },
+    {
+     "url": "http://www.gobiernodecanarias.net/boc/ayuda/suscripcionespapel.html",
+     "estado": 200,
+     "enlaces": 0
+    },
+    {
+     "url": "http://www.gobiernodecanarias.net/boc/ayuda/suscripcionesrss.html",
+     "estado": 200,
+     "enlaces": 0
+    },
+    {
+     "url": "http://www.gobiernodecanarias.net/boc/suscripcionesrss.html",
+     "estado": 200,
+     "enlaces": 0
+    },
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/",
+     "estado": 200,
+     "enlaces": 28
     }
    ]
   },
@@ -346,7 +891,8 @@
      "error": "<urlopen error timed out>"
     }
    ],
-   "candidatas": []
+   "candidatas": [],
+   "puentes": []
   },
   "castillalamancha": {
    "portadas": [
@@ -355,7 +901,28 @@
      "estado": 200
     }
    ],
-   "candidatas": []
+   "candidatas": [
+    {
+     "url": "https://docm.jccm.es/docm/rss",
+     "error": "HTTP Error 404: 404"
+    },
+    {
+     "url": "https://docm.jccm.es/docm/rss.do",
+     "error": "HTTP Error 500: 500"
+    }
+   ],
+   "puentes": [
+    {
+     "url": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=aviso_suscriptores.pdf&amp;tipo=rutaDescargables",
+     "estado": 200,
+     "enlaces": 0
+    },
+    {
+     "url": "https://docm.jccm.es/docm/sumario.do",
+     "estado": 200,
+     "enlaces": 0
+    }
+   ]
   },
   "castillayleon": {
    "portadas": [
@@ -366,9 +933,110 @@
    ],
    "candidatas": [
     {
+     "url": "https://bocyl.jcyl.es/rss.do",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "BOCYL",
+      "items": 1,
+      "muestra": [
+       "Boletín del día 30/11/2026 edición 231"
+      ]
+     }
+    },
+    {
+     "url": "https://bocyl.jcyl.es/rss.do?seccion=I",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "BOCYL: I. COMUNIDAD DE CASTILLA Y LEÓN",
+      "items": 1,
+      "muestra": [
+       "Boletín del día 30/11/2026 edición 231"
+      ]
+     }
+    },
+    {
+     "url": "https://bocyl.jcyl.es/rss.do?seccion=II",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "BOCYL",
+      "items": 1,
+      "muestra": [
+       "Boletín del día 30/11/2026 edición 231"
+      ]
+     }
+    },
+    {
+     "url": "https://bocyl.jcyl.es/rss.do?seccion=III",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "BOCYL: III. ADMINISTRACIÓN LOCAL",
+      "items": 1,
+      "muestra": [
+       "Boletín del día 30/11/2026 edición 231"
+      ]
+     }
+    },
+    {
+     "url": "https://bocyl.jcyl.es/rss.do?seccion=IV",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "BOCYL",
+      "items": 1,
+      "muestra": [
+       "Boletín del día 30/11/2026 edición 231"
+      ]
+     }
+    },
+    {
+     "url": "https://bocyl.jcyl.es/rss.do?seccion=V",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "BOCYL",
+      "items": 1,
+      "muestra": [
+       "Boletín del día 30/11/2026 edición 231"
+      ]
+     }
+    },
+    {
      "url": "https://bocyl.jcyl.es/indiceRss.do",
      "estado": 200,
-     "tipo_contenido": "text/html;charset=UTF-8"
+     "tipo_contenido": "text/html;charset=UTF-8",
+     "inicio": "\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"es\" xml:lang=\"es\">\r\n\r\n<head>\r\n<title>RSS | BOLETÍN OFICIAL DE CASTILLA Y LEÓN</title>\r\n<meta http-equiv=\"C"
+    }
+   ],
+   "puentes": [
+    {
+     "url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=30/11/2026",
+     "estado": 200,
+     "enlaces": 1
+    },
+    {
+     "url": "https://bocyl.jcyl.es/indiceRss.do",
+     "estado": 200,
+     "enlaces": 7
+    },
+    {
+     "url": "https://bocyl.jcyl.es/menuSuscripcion.do",
+     "estado": 200,
+     "enlaces": 1
+    },
+    {
+     "url": "https://datosabiertos.jcyl.es/web/jcyl/set/es/sector-publico/bocyl/1284948181134",
+     "estado": 200,
+     "enlaces": 0
     }
    ]
   },
@@ -380,10 +1048,46 @@
     },
     {
      "url": "https://portaldogc.gencat.cat/",
-     "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+     "error": "HTTP Error 403: Forbidden"
     }
    ],
-   "candidatas": []
+   "candidatas": [
+    {
+     "url": "https://analisi.transparenciacatalunya.cat/api/v3/views/n6hn-rmy7/query.xml",
+     "estado": 200,
+     "tipo_contenido": "application/xml; charset=utf-8",
+     "inicio": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><response><rows><row _id=\"row-pvbm~jztn_fwkd\" _uuid=\"00000000-0000-0000-45B0-3E85812A96B9\" _position=\"0\" _address=\"https://analisi.transparenciacatalunya.cat/api/v3/views/n6hn-rmy7/query.xml?query=select+*+where+%3Aid+%3D+%22row-pvbm%7Ejztn_fwkd%22\"><any>2026</a"
+    },
+    {
+     "url": "https://dogc.gencat.cat/ca/rss/",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://dogc.gencat.cat/es/rss/",
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://portaldogc.gencat.cat/utilsEADOP/PDF/rss.xml",
+     "error": "HTTP Error 404: Not Found"
+    }
+   ],
+   "puentes": [
+    {
+     "url": "https://analisi.transparenciacatalunya.cat/es/Legislaci-just-cia/Normativa-de-Catalunya-publicada-al-DOGC/n6hn-rmy7",
+     "estado": 200,
+     "enlaces": 1
+    },
+    {
+     "url": "https://dogc.gencat.cat/es/serveis/Dades_obertes/",
+     "estado": 200,
+     "enlaces": 0
+    },
+    {
+     "url": "https://dogc.gencat.cat/es/serveis/subscripcions/",
+     "estado": 200,
+     "enlaces": 0
+    }
+   ]
   },
   "valenciana": {
    "portadas": [
@@ -396,7 +1100,33 @@
      "estado": 200
     }
    ],
-   "candidatas": []
+   "candidatas": [
+    {
+     "url": "https://dogv.gva.es/es/rss",
+     "estado": 200,
+     "tipo_contenido": "text/html;charset=UTF-8",
+     "inicio": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\t\n\t\t\t<!DOCTYPE html>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<html class=\"ltr\" dir=\"ltr\" lang=\"es-ES\">\n\t\n<head>\r\n\r\n\t<title>Inicio - Diari Oficial de la Generalitat Valenciana (DOGV) - Generalitat Valenciana</title>\r\n    <link rel=\"stylesheet\" h"
+    },
+    {
+     "url": "https://dogv.gva.es/es/web/dogv/rss",
+     "estado": 200,
+     "tipo_contenido": "text/html;charset=UTF-8",
+     "inicio": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\t\n\t\t\t<!DOCTYPE html>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<html class=\"ltr\" dir=\"ltr\" lang=\"es-ES\">\n\t\n<head>\r\n\r\n\t<title>Inicio - Diari Oficial de la Generalitat Valenciana (DOGV) - Generalitat Valenciana</title>\r\n    <link rel=\"stylesheet\" h"
+    },
+    {
+     "url": "https://dogv.gva.es/rss",
+     "estado": 200,
+     "tipo_contenido": "text/html;charset=UTF-8",
+     "inicio": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\n\t\t\n\t\t\t<!DOCTYPE html>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<html class=\"ltr\" dir=\"ltr\" lang=\"ca-ES\">\n\t\n<head>\r\n\r\n\t<title>Inici - Diari Oficial de la Generalitat Valenciana (DOGV) - Generalitat Valenciana</title>\r\n    <link rel=\"stylesheet\" hr"
+    }
+   ],
+   "puentes": [
+    {
+     "url": "https://dogv.gva.es/es/alertas-del-diari-oficial",
+     "estado": 200,
+     "enlaces": 0
+    }
+   ]
   },
   "extremadura": {
    "portadas": [
@@ -408,6 +1138,22 @@
    "candidatas": [
     {
      "url": "https://doe.juntaex.es/rss/rss.php?seccion=5",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": ". Diario Oficial de Extremadura",
+      "items": 38,
+      "muestra": [
+       "ModificaciÃ³n del Extracto y Anuncio del reajuste de anualidades del crÃ©dito de la primera convocatoria, ejercicio 2026, de las subvencione",
+       "Decreto 185/2026, de 24 de noviembre, por el que se modifica el Decreto 79/2024, de 23 de julio, por el que se establecen las bases regulado",
+       "Decreto 186/2026, de 24 de noviembre, por el que se declara Bien de InterÃ©s Cultural el &#34;Convento de San Francisco&#34;, de la localida",
+       "CorrecciÃ³n de errores de la ResoluciÃ³n de 16 de noviembre de 2026, de la DirecciÃ³n General de InnovaciÃ³n e InclusiÃ³n Educativa, por la "
+      ]
+     }
+    },
+    {
+     "url": "https://doe.juntaex.es/rss/rss.php?seccion=6",
      "estado": 200,
      "tipo_contenido": "text/xml;charset=UTF-8",
      "fuente": {
@@ -496,7 +1242,70 @@
     {
      "url": "https://doe.juntaex.es/rss/index.php",
      "estado": 200,
-     "tipo_contenido": "text/html; charset=UTF-8"
+     "tipo_contenido": "text/html; charset=UTF-8",
+     "inicio": "<!DOCTYPE html>\r\n<html lang=\"es\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title>Diario Oficial de Extremadura-\r\nRSS</title>\r\n\r\n<link href=\"/css/doe_default.css\" rel=\"stylesheet\" type=\"text/css\" /> \r\n<link href=\"/css/sumari"
+    }
+   ],
+   "puentes": [
+    {
+     "url": "https://doe.juntaex.es/rss/index.php",
+     "estado": 200,
+     "enlaces": 7
+    },
+    {
+     "url": "https://doe.juntaex.es/suscripciones/index.php",
+     "estado": 200,
+     "enlaces": 6
+    },
+    {
+     "url": "https://doe.juntaex.es/ultimosdoe/mostrardoe.php?fecha=20261103&t=o",
+     "estado": 200,
+     "enlaces": 6
+    },
+    {
+     "url": "https://doe.juntaex.es/ultimosdoe/mostrardoe.php?fecha=20261104&t=o",
+     "estado": 200,
+     "enlaces": 6
+    },
+    {
+     "url": "https://doe.juntaex.es/ultimosdoe/mostrardoe.php?fecha=20261105&t=o",
+     "estado": 200,
+     "enlaces": 6
+    },
+    {
+     "url": "https://doe.juntaex.es/ultimosdoe/mostrardoe.php?fecha=20261106&t=o",
+     "estado": 200,
+     "enlaces": 6
+    },
+    {
+     "url": "https://doe.juntaex.es/ultimosdoe/mostrardoe.php?fecha=20261109&t=o",
+     "estado": 200,
+     "enlaces": 6
+    },
+    {
+     "url": "https://doe.juntaex.es/ultimosdoe/mostrardoe.php?fecha=20261110&t=o",
+     "estado": 200,
+     "enlaces": 6
+    },
+    {
+     "url": "https://doe.juntaex.es/ultimosdoe/mostrardoe.php?fecha=20261111&t=o",
+     "estado": 200,
+     "enlaces": 6
+    },
+    {
+     "url": "https://doe.juntaex.es/ultimosdoe/mostrardoe.php?fecha=20261112&t=o",
+     "estado": 200,
+     "enlaces": 6
+    },
+    {
+     "url": "https://doe.juntaex.es/ultimosdoe/mostrardoe.php?fecha=20261113&t=o",
+     "estado": 200,
+     "enlaces": 6
+    },
+    {
+     "url": "https://doe.juntaex.es/ultimosdoe/mostrardoe.php?fecha=20261116&t=o",
+     "estado": 200,
+     "enlaces": 6
     }
    ]
   },
@@ -513,14 +1322,869 @@
    ],
    "candidatas": [
     {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Sumario_es.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Sumario - DOG - Diario Oficial de Galicia",
+      "items": 53,
+      "muestra": [
+       "ORDEN de 20 de noviembre de 2026 por la que se reconocen las personas deportistas de alto nivel, alto rendimiento, rendimiento deportivo de ",
+       "RESOLUCIÓN de 12 de noviembre de 2026, de la Dirección General de Inclusión Social, por la que se procede a la publicación de la Resolución ",
+       "CORRECCIÓN DE ERRORES. Resolución de 24 de agosto de 2026 por la que se adjudican las ayudas de la Orden de 19 de diciembre de 2025 por la q",
+       "RESOLUCIÓN de 23 de noviembre de 2026, de la Secretaría General de Empleo y Relaciones Laborales, por la que se realiza una redistribución e"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Sumario_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Sumario - DOG - Diario Oficial de Galicia",
+      "items": 53,
+      "muestra": [
+       "ORDE de 20 de novembro de 2026 pola que se recoñecen as persoas deportistas de alto nivel, alto rendemento, rendemento deportivo de base e v",
+       "RESOLUCIÓN do 12 de novembro de 2026, da Dirección Xeral de Inclusión Social, pola que se procede á publicación da Resolución do 5 de novemb",
+       "CORRECCIÓN DE ERROS. Resolución do 24 de agosto de 2026 pola que se adxudican as axudas da Orde do 19 de decembro de 2025 pola que se establ",
+       "RESOLUCIÓN do 23 de novembro de 2026, da Secretaría Xeral de Emprego e Relacións Laborais, pola que se realiza unha redistribución entre cré"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Seccion9_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "VI. Anuncios - DOG - Diario Oficial de Galicia",
+      "items": 39,
+      "muestra": [
+       "Sumario",
+       "ACORDO do 3 de novembro de 2026, do Departamento Territorial de Ourense, polo que se someten a información pública o proxecto de explotación",
+       "ACORDO do 6 de novembro de 2026, do Departamento Territorial de Ourense, polo que se somete a información pública a solicitude de declaració",
+       "RESOLUCIÓN do 5 de novembro de 2026, do Departamento Territorial de Lugo, pola que se concede a autorización administrativa previa e de cons"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Seccion10_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "a) Administración autonómica - DOG - Diario Oficial de Galicia",
+      "items": 31,
+      "muestra": [
+       "Sumario",
+       "ACORDO do 3 de novembro de 2026, do Departamento Territorial de Ourense, polo que se someten a información pública o proxecto de explotación",
+       "ACORDO do 6 de novembro de 2026, do Departamento Territorial de Ourense, polo que se somete a información pública a solicitude de declaració",
+       "RESOLUCIÓN do 5 de novembro de 2026, do Departamento Territorial de Lugo, pola que se concede a autorización administrativa previa e de cons"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango2_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Anuncio - DOG - Diario Oficial de Galicia",
+      "items": 26,
+      "muestra": [
+       "Sumario",
+       "ANUNCIO do 19 de novembro de 2026, da Xerencia da Área Sanitaria da Coruña e Cee, polo que se dá publicidade á resolución da mesma data pola",
+       "ANUNCIO do 19 de novembro de 2026 da Xerencia da Área Sanitaria da Coruña e Cee, polo que se dá publicidade á resolución da mesma data para ",
+       "ANUNCIO do 13 de novembro de 2026, do Departamento Territorial de Ourense, polo que se lles notifica ás persoas interesadas a constitución d"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango9_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Resolución - DOG - Diario Oficial de Galicia",
+      "items": 22,
+      "muestra": [
+       "Sumario",
+       "RESOLUCIÓN do 12 de novembro de 2026, da Dirección Xeral de Inclusión Social, pola que se procede á publicación da Resolución do 5 de novemb",
+       "RESOLUCIÓN do 23 de novembro de 2026, da Secretaría Xeral de Emprego e Relacións Laborais, pola que se realiza unha redistribución entre cré",
+       "RESOLUCIÓN do 24 de novembro de 2026 pola que se publica o esgotamento do crédito no proxecto contable 2026 00005 da Resolución do 10 de ago"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21023_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Traballadores/as - DOG - Diario Oficial de Galicia",
+      "items": 11,
+      "muestra": [
+       "Sumario",
+       "ORDE do 13 de xuño 2024 pola que se establecen as bases reguladoras das axudas económicas dirixidas ás persoas con esclerose lateral amiotró",
+       "EXTRACTO da Orde do 13 de xuño de 2024 pola que se establecen as bases reguladoras das axudas económicas dirixidas ás persoas con esclerose ",
+       "ORDE do 17 de xuño de 2024 pola que se fai público o incremento do crédito previsto na Orde do 27 de decembro de 2023 pola que se establecen"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Seccion6_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "III. Outras disposicións - DOG - Diario Oficial de Galicia",
+      "items": 10,
+      "muestra": [
+       "Sumario",
+       "ORDE de 20 de novembro de 2026 pola que se recoñecen as persoas deportistas de alto nivel, alto rendemento, rendemento deportivo de base e v",
+       "RESOLUCIÓN do 12 de novembro de 2026, da Dirección Xeral de Inclusión Social, pola que se procede á publicación da Resolución do 5 de novemb",
+       "CORRECCIÓN DE ERROS. Resolución do 24 de agosto de 2026 pola que se adxudican as axudas da Orde do 19 de decembro de 2025 pola que se establ"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Seccion11_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "b) Administración local - DOG - Diario Oficial de Galicia",
+      "items": 8,
+      "muestra": [
+       "Sumario",
+       "ANUNCIO de publicación das bases que regulan a convocatoria do proceso selectivo para cubrir dúas prazas de enxeñeiro/a industrial, C.E. 4/2",
+       "ANUNCIO de publicación das bases que regulan a convocatoria do proceso selectivo para cubrir trinta prazas de administrativo/a, C.E. 7/26.",
+       "ANUNCIO de publicación das bases para a provisión, polo sistema de libre designación, de varios postos de traballo deste concello."
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Seccion7_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "IV. Oposicións e concursos - DOG - Diario Oficial de Galicia",
+      "items": 7,
+      "muestra": [
+       "Sumario",
+       "RESOLUCIÓN do 27 de novembro de 2026, da Dirección Xeral de Emprego Público e Administración de Persoal, pola que se aproban e se fan públic",
+       "RESOLUCIÓN do 27 de novembro de 2026, da Dirección Xeral de Emprego Público e Administración de Persoal, pola que se aproban e se fan públic",
+       "RESOLUCIÓN do 19 de novembro de 2026, da Dirección Xeral de Recursos Humanos, pola que se resolve, con carácter definitivo, o ciclo de adxud"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21011_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Empresas - DOG - Diario Oficial de Galicia",
+      "items": 4,
+      "muestra": [
+       "Sumario",
+       "ACORDO do 3 de xuño de 2024, da Dirección Territorial da Coruña, polo que se somete a información pública a solicitude de outorgamento da au",
+       "ACORDO do 3 de xuño de 2024, da Dirección Territorial de Lugo, polo que se somete a información pública a solicitude de autorización adminis",
+       "ACORDO do 3 de xuño de 2024, da Dirección Territorial de Lugo, polo que se somete a información pública a solicitude de autorización adminis"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango16_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Corrección de resolución - DOG - Diario Oficial de Galicia",
+      "items": 3,
+      "muestra": [
+       "Sumario",
+       "CORRECCIÓN DE ERROS. Resolución do 24 de agosto de 2026 pola que se adxudican as axudas da Orde do 19 de decembro de 2025 pola que se establ",
+       "CORRECCIÓN DE ERROS. Resolución do 5 de novembro de 2026 pola que se publica a Resolución do 30 de outubro de 2026 de concesión da cuarta qu"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango1_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Acordo - DOG - Diario Oficial de Galicia",
+      "items": 3,
+      "muestra": [
+       "Sumario",
+       "ACORDO do 3 de novembro de 2026, do Departamento Territorial de Ourense, polo que se someten a información pública o proxecto de explotación",
+       "ACORDO do 6 de novembro de 2026, do Departamento Territorial de Ourense, polo que se somete a información pública a solicitude de declaració"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango3_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Cédula - DOG - Diario Oficial de Galicia",
+      "items": 3,
+      "muestra": [
+       "Sumario",
+       "CÉDULA do 16 de novembro de 2026, da Área Provincial de Turismo de Ourense, pola que se notifica a resolución da baixa da autorización turís",
+       "CÉDULA do 17 de novembro de 2026, da Área Provincial de Turismo de Lugo, pola que se notifica a resolución de baixa de oficio e a cancelació"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21007_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Entidades locais - DOG - Diario Oficial de Galicia",
+      "items": 3,
+      "muestra": [
+       "Sumario",
+       "ORDE do 11 de xuño de 2024 pola que se regulan as bases que rexerán a concesión das subvencións ás entidades de acción voluntaria e entidade",
+       "EXTRACTO da Orde do 11 de xuño de 2024 pola que se regulan as bases que rexerán a concesión das subvencións ás entidades de acción voluntari"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21009_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Emigrantes - DOG - Diario Oficial de Galicia",
+      "items": 3,
+      "muestra": [
+       "Sumario",
+       "RESOLUCIÓN do 28 de decembro de 2023, da Secretaría Xeral da Emigración, pola que se aproban as bases reguladoras para a concesión de axudas",
+       "EXTRACTO da Resolución do 28 de decembro de 2023, da Secretaría Xeral da Emigración, pola que se aproban as bases reguladoras para a concesi"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21014_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Inmigrantes - DOG - Diario Oficial de Galicia",
+      "items": 3,
+      "muestra": [
+       "Sumario",
+       "RESOLUCIÓN do 22 de maio de 2020, da Secretaría Xeral da Emigración, pola que se aproban as bases reguladoras para a concesión, en réxime de",
+       "EXTRACTO da Resolución do 22 de maio de 2020, da Secretaría Xeral da Emigración, pola que se aproban as bases reguladoras para a concesión, "
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21019_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Nenos e nenas - DOG - Diario Oficial de Galicia",
+      "items": 3,
+      "muestra": [
+       "Sumario",
+       "ORDE do 23 de setembro de 2022 pola que se aproba a convocatoria do procedemento de concesión de axudas correspondentes ao Programa de impul",
+       "EXTRACTO da Orde do 23 de setembro de 2022 pola que se aproba a convocatoria do procedemento de concesión de axudas correspondentes ao Progr"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21020_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Outras administracións - DOG - Diario Oficial de Galicia",
+      "items": 3,
+      "muestra": [
+       "Sumario",
+       "ANUNCIO de requirimento de xestión da biomasa.",
+       "ANUNCIO de nomeamento de persoal funcionario."
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango10_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Instrución - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "INSTRUCIÓN 4/2024, do 17 de xullo de 2024, da Intervención Xeral da Comunidade Autónoma, pola que se regula a presentación telemática da Con"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango12_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Corrección de lei - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "CORRECCIÓN DE ERROS. Lei 5/2025, do 23 de decembro, de medidas fiscais e administrativas."
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango13_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Corrección de decreto - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "CORRECCIÓN DE ERROS. Decreto 72/2026, do 29 de xuño, polo que se fixan os prezos públicos pola prestación de servizos académicos e administr"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango14_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Corrección de orde - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "CORRECCIÓN DE ERROS. Orde do 10 de novembro de 2026 pola que se procede á convocatoria para a renovación da mención de excelencia concedida "
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango15_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Corrección de acordo - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "CORRECCIÓN DE ERROS. Acordo do 27 de xaneiro de 2026, do Departamento Territorial de Pontevedra, polo que se someten a información pública a"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango17_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Corrección de cédula - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "CORRECCIÓN DE ERROS. Cédula do 17 de agosto de 2021, da Xefatura Territorial de Ourense, pola que se notifica o acordo de inicio do expedien"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango18_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Corrección de edicto - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "CORRECCIÓN DE ERROS. Edicto do 15 de xaneiro de 2025, do Xurado Provincial de Clasificación de Montes Veciñais en Man Común de Ourense, polo"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango19_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Corrección de anuncio - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "CORRECCIÓN DE ERROS. Anuncio do 22 de xaneiro de 2026, do Servizo Territorial da Zona Hidrográfica de Galicia Sur, polo que se somete a info"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango20_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Corrección de instrución - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ANUNCIO do 21 de agosto de 2025, do Departamento Territorial de Lugo, polo que se notifica ás persoas solicitantes do dereito á asistencia x"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango21_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Real decreto - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "REAL DECRETO 605/2025, do 8 de xullo, polo que se nomea presidente do Tribunal Superior de Xustiza de Galicia a Ignacio Alfredo Picatoste Su"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango5_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Decreto - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "DECRETO 145/2026, do 2 de novembro, polo que se modifica o Decreto 123/2021, do 2 de setembro, polo que se regula o Marco galego de competen"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango6_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Edicto - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "EDICTO de publicidade das bases das convocatorias para prover varias prazas incluídas na oferta pública de emprego 2026."
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango7_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Lei - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "LEI 4/2026, do 13 de xullo, pola que se modifica a Lei 2/2022, do 6 de outubro, de medidas extraordinarias dirixidas a impulsar a provisión "
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Rango8_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Orde - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ORDE de 20 de novembro de 2026 pola que se recoñecen as persoas deportistas de alto nivel, alto rendemento, rendemento deportivo de base e v"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Seccion12_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "c) Outros anuncios - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ANUNCIO da convocatoria da asemblea xeral ordinaria."
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Seccion1_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "I. Disposicións xerais - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "DECRETO 145/2026, do 2 de novembro, polo que se modifica o Decreto 123/2021, do 2 de setembro, polo que se regula o Marco galego de competen"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Seccion2_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "II. Autoridades e persoal - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ORDE do 17 de novembro de 2026 pola que se procede ao cesamento e nomeamento dun membro do Consello Galego de Cooperativas."
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Seccion3_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "a) Cesamentos - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "DECRETO 140/2026, do 9 de novembro, polo que se dispón o cesamento de membros do Consello Económico e Social de Galicia."
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Seccion4_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "b) Nomeamentos - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ORDE do 17 de novembro de 2026 pola que se procede ao cesamento e nomeamento dun membro do Consello Galego de Cooperativas."
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Seccion5_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "c) Substitucións - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "DECRETO 135/2026, do 9 de novembro, polo que se lle encarga o despacho dos asuntos da Presidencia, durante a ausencia do seu titular, ao con"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Seccion8_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "V. Administración de xustiza - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "EDICTO (CCO 15/2025)."
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21001_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Agricultores/as - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ORDE do 24 de xullo de 2023 pola que se establecen as bases reguladoras das axudas para o apoio aos investimentos nas explotacións agrícolas"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21002_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Autónomos - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ANUNCIO do 14 de marzo de 2024, do Servizo de Mobilidade de Pontevedra, polo que se notifican os acordos de incoación de expedientes sancion"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21003_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Asociacións e ONG - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "RESOLUCIÓN do 4 de marzo de 2024 pola que se convocan as eleccións para renovación da Xunta Directiva."
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21004_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Centros de ensino - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ORDE do 22 de marzo de 2024 pola que se convoca concurso de méritos para a selección e o nomeamento dos directores e directoras dos centros "
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21005_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Cidadáns - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "RESOLUCIÓN do 18 de xuño de 2024, da Dirección Xeral de Formación Profesional, pola que se convocan, con carácter gratuíto, cursos de lingua"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21006_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Desempregados/as - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ANUNCIO do 1 de agosto de 2023, da Xefatura Territorial de Ourense, polo que se notifican diversos expedientes sancionadores por infraccións"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21008_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Persoas con discapacidade - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "RESOLUCIÓN do 23 de febreiro de 2024, do tribunal designado para xulgar o proceso selectivo extraordinario de estabilización derivado da Lei"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21010_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Emprendedores/as - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ORDE do 10 de outubro de 2023 pola que se modifican os prazos de execución do Programa I.  Emprendemento Plus Investimento establecidos na O"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21012_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Estudantes - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ORDE do 19 de abril de 2024 pola que se convocan os premios extraordinarios de bacharelato correspondentes ao curso 2023/24 (código de proce"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21013_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Gandeiros/as - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ORDE do 6 de marzo de 2023 pola que se modifica a Orde do 30 de decembro de 2022 pola que se establecen as bases reguladoras para a concesió"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21015_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Investigadores/as - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "RESOLUCIÓN do 11 de xuño de 2024 pola que se ordena a publicación do Regulamento para a contratación de servizos científicos, tecnolóxicos, "
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21016_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Maiores - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ORDE do 2 de outubro de 2020 pola que se modifica a Orde do 31 de decembro de 2019 pola que se regulan as bases que rexerán o procedemento d"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21017_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Mozas e mozos - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "RESOLUCIÓN do 20 de maio de 2024, da Secretaría Xeral da Emigración, pola que se regulan as bases que rexerán o procedemento de concesión de"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21018_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Mulleres - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "RESOLUCIÓN do 27 de maio de 2024, da Dirección Xeral de Promoción da Igualdade, pola que se resolven as solicitudes de subvencións a entidad"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21021_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Pais e nais - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "ORDE do 18  de novembro de 2022 pola que se fai público o incremento do crédito das axudas previstas na  Orde do 22 de xuño  de 2022 pola qu"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia21022_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Profesionais do mar - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "RESOLUCIÓN do 6 de maio de 2024 pola que se autoriza a transmisión mortis causa, mediante pacto de mellora, da concesión administrativa e da"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia22001_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Administración pública - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "RESOLUCIÓN do 18 de xuño de 2024, da Dirección Xeral de Formación Profesional, pola que se convocan, con carácter gratuíto, cursos de lingua"
+      ]
+     }
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Taxonomia22002_gl.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Ciencia e tecnoloxía - DOG - Diario Oficial de Galicia",
+      "items": 2,
+      "muestra": [
+       "Sumario",
+       "RESOLUCIÓN do 2 de agosto de 2023 pola que se establecen as bases reguladoras para a concesión, en réxime de concorrencia non competitiva, d"
+      ]
+     }
+    },
+    {
+     "url": "http://app.eu.readspeaker.com/cgi-bin/rsent?customerid=5356&voice=Carmela&lang=gl&readid=audioid&url=https%3A%2F%2Fwww.xunta.gal%3A443%2Fdiario-oficial-galicia%2FmostrarContenido.do%3Fruta%3Drss.htm%26titulo%3Ddog.menu.rss%26esEstatico%3Dtrue%26compMenu%3D10500%26key_confirmacion%3D%26lang%3Dgl%26lang%3Dgl&audiofilename=audioxunta",
+     "estado": 200,
+     "tipo_contenido": "audio/mpeg"
+    },
+    {
      "url": "https://www.xunta.gal/aplicacions-mobiles?content=appmobil_0010.xml",
      "estado": 200,
-     "tipo_contenido": "text/html; charset=UTF-8"
-    },
+     "tipo_contenido": "text/html; charset=UTF-8",
+     "inicio": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\t<!DOCTYPE html>\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<html class=\"ipecos5 portal ltr edicion e-online\" dir=\"ltr\" lang=\"gl\">\n\t\n\t<head>\n\t\t\t\t\n\t\t\t\t<script>\n\t\t\t\t<!-- Google Tag Manager -->\n\t\t\t\t(function(w,d,s,l,i){w[l]=w[l]||[];w[l].pus"
+    }
+   ],
+   "puentes": [
     {
      "url": "https://www.xunta.gal/diario-oficial-galicia/suscricionsRSS.do",
      "estado": 200,
-     "tipo_contenido": "text/html; charset=UTF-8"
+     "enlaces": 65
+    },
+    {
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261130/Indice229_gl.pdf",
+     "estado": 200,
+     "enlaces": 0
     }
    ]
   },
@@ -533,14 +2197,99 @@
    ],
    "candidatas": [
     {
-     "url": "https://www.bocm.es/rss",
+     "url": "https://www.bocm.es/ultimo-boletin.xml",
      "estado": 200,
-     "tipo_contenido": "text/html; charset=utf-8"
+     "tipo_contenido": "application/rss+xml; charset=utf-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Ordenes ultimo boletin",
+      "items": 86,
+      "muestra": [
+       "Orden Nº 1 / Boletín Nº 287 año 2026",
+       "Orden Nº 2 / Boletín Nº 287 año 2026",
+       "Orden Nº 3 / Boletín Nº 287 año 2026",
+       "Orden Nº 4 / Boletín Nº 287 año 2026"
+      ]
+     }
+    },
+    {
+     "url": "https://www.bocm.es/boletines.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml; charset=utf-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Listado de boletines",
+      "items": 20,
+      "muestra": [
+       "BOCM - Nº 287",
+       "BOCM - Nº 286",
+       "BOCM - Nº 285",
+       "BOCM - Nº 284"
+      ]
+     }
+    },
+    {
+     "url": "https://www.bocm.es/sumarios.rss",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml; charset=utf-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Boletín Oficial de la Comunidad de Madrid",
+      "items": 20,
+      "muestra": [
+       "Boletín Nº 287 del 30 Noviembre 2026",
+       "Boletín Nº 286 del 28 Noviembre 2026",
+       "Boletín Nº 285 del 27 Noviembre 2026",
+       "Boletín Nº 284 del 26 Noviembre 2026"
+      ]
+     }
+    },
+    {
+     "url": "http://intranet.bocm.es/boletin/rss_icon.png",
+     "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+     "url": "http://purl.org/rss/1.0/modules/content/",
+     "error": "HTTP Error 503: Service Unavailable"
     },
     {
      "url": "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/30/BOCM-20261130287.xml",
      "estado": 200,
-     "tipo_contenido": "text/xml;charset=UTF-8"
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "inicio": "<sumario>\n  <metadatos>\n    <diario>Boletín Oficial de la Comunidad de Madrid</diario>\n    <publicacion>BOCM</publicacion>\n    <identificador>BOCM-20261130</identificador>\n    <numero>287</numero>\n    <fecha_publicacion>2026/11/30</fecha_publicacion>\n    <url_html_sumario>https://www.bocm.es/boleti"
+    },
+    {
+     "url": "https://www.bocm.es/boletin/rss_icon.png",
+     "error": "The read operation timed out"
+    },
+    {
+     "url": "https://www.bocm.es/rss",
+     "estado": 200,
+     "tipo_contenido": "text/html; charset=utf-8",
+     "inicio": "  <!DOCTYPE html>\n  <html lang=\"es\" dir=\"ltr\"     prefix=\"og: http://ogp.me/ns# content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/terms/ foaf: http://xmlns.com/foaf/0.1/ rdfs: http://www.w3.org/2000/01/rdf-schema# sioc: http://rdfs.org/sioc/ns# sioct: http://rdfs.org/sioc/type"
+    },
+    {
+     "url": "https://www.comunidad.madrid/gobierno/digitalizacion/sindicacion-contenidos-portal-comunidad-madrid",
+     "estado": 200,
+     "tipo_contenido": "text/html; charset=UTF-8",
+     "inicio": "<!DOCTYPE html>\n<html lang=\"es\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<noscript><style>form.antibot > * { display: none !important; } form.antibot noscript { display: block !important; }</style>\n</noscript><script>var _paq = _paq || [];(function(){var u=((\""
+    }
+   ],
+   "puentes": [
+    {
+     "url": "https://www.bocm.es/rss",
+     "estado": 200,
+     "enlaces": 7
+    },
+    {
+     "url": "https://www.bocm.es/ultimo-bocm",
+     "estado": 200,
+     "enlaces": 3
+    },
+    {
+     "url": "https://www.comunidad.madrid/gobierno/datos-abiertos",
+     "estado": 200,
+     "enlaces": 1
     }
    ]
   },
@@ -551,7 +2300,17 @@
      "estado": 200
     }
    ],
-   "candidatas": []
+   "candidatas": [
+    {
+     "url": "https://www.borm.es/rss",
+     "error": "HTTP Error 404: 404"
+    },
+    {
+     "url": "https://www.borm.es/services/rss",
+     "error": "HTTP Error 404: 404"
+    }
+   ],
+   "puentes": []
   },
   "navarra": {
    "portadas": [
@@ -560,7 +2319,23 @@
      "estado": 200
     }
    ],
-   "candidatas": []
+   "candidatas": [
+    {
+     "url": "https://bon.navarra.es/es/rss",
+     "error": "<urlopen error timed out>"
+    },
+    {
+     "url": "https://bon.navarra.es/rss",
+     "error": "<urlopen error timed out>"
+    }
+   ],
+   "puentes": [
+    {
+     "url": "https://bon.navarra.es/es/ultimo",
+     "estado": 200,
+     "enlaces": 0
+    }
+   ]
   },
   "paisvasco": {
    "portadas": [
@@ -589,6 +2364,29 @@
        "RESOLUCIÓN 113/2026, de 24 de noviembre, del director de la Secretaría del Gobierno y de Relaciones con el Parlamento, por la que se dispone"
       ]
      }
+    },
+    {
+     "url": "http://purl.org/rss/1.0/modules/content/",
+     "estado": 200,
+     "tipo_contenido": "text/html",
+     "inicio": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" >\n <head>\n  <title>RDF Site Summary 1.0 Modules: Content</title>\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"../../style.css\" "
+    },
+    {
+     "url": "http://purl.org/rss/1.0/modules/taxonomy/",
+     "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+     "url": "http://www.rssboard.org/rss-specification",
+     "estado": 200,
+     "tipo_contenido": "text/html; charset=UTF-8",
+     "inicio": "<!DOCTYPE html\r\nPUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\r\n\"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\">\r\n<head>\r\n<!-- Google tag (gtag.js) -->\r\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-J8"
+    }
+   ],
+   "puentes": [
+    {
+     "url": "https://www.euskadi.eus/bopv2/datos/Ultimo.xml",
+     "estado": 200,
+     "enlaces": 3
     }
    ]
   },
@@ -603,7 +2401,27 @@
      "estado": 200
     }
    ],
-   "candidatas": []
+   "candidatas": [
+    {
+     "url": "https://web.larioja.org/bor-rss",
+     "estado": 200,
+     "tipo_contenido": "text/html; charset=UTF-8",
+     "inicio": "\n<!DOCTYPE html>\n<!--[if lt IE 9]>\n<![endif]-->\n\n\n\n<!--[if lt IE 7]>      <html class=\"no-js lt-ie9 lt-ie8 lt-ie7\" lang=\"es\"> <![endif]-->\n<!--[if IE 7]>         <html class=\"no-js lt-ie9 lt-ie8\" lang=\"es\"> <![endif]-->\n<!--[if IE 8]>         <html class=\"no-js lt-ie9\" lang=\"es\"> <![endif]-->\n<!--[i"
+    },
+    {
+     "url": "https://web.larioja.org/rss/bor",
+     "estado": 200,
+     "tipo_contenido": "text/html; charset=UTF-8",
+     "inicio": "\n<!DOCTYPE html>\n<!--[if lt IE 9]>\n<![endif]-->\n\n\n\n<!--[if lt IE 7]>      <html class=\"no-js lt-ie9 lt-ie8 lt-ie7\" lang=\"es\"> <![endif]-->\n<!--[if IE 7]>         <html class=\"no-js lt-ie9 lt-ie8\" lang=\"es\"> <![endif]-->\n<!--[if IE 8]>         <html class=\"no-js lt-ie9\" lang=\"es\"> <![endif]-->\n<!--[i"
+    }
+   ],
+   "puentes": [
+    {
+     "url": "https://web.larioja.org/suscripciones",
+     "estado": 200,
+     "enlaces": 0
+    }
+   ]
   }
  }
 }
