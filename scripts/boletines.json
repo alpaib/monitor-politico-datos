@@ -1,0 +1,156 @@
+{
+ "_nota": "Fuentes de los boletines autonómicos. Probadas con scripts/descubrir_boletines.py; las que están vacías no tienen todavía una fuente automática fiable (o bloquean las descargas desde fuera de España) y la tarea diaria las cubre buscando en la web.",
+ "dias_atras": 2,
+ "comunidades": {
+  "andalucia": {
+   "boletin": "BOJA",
+   "portada": "https://www.juntadeandalucia.es/eboja.html",
+   "fuentes": [
+    {
+     "tipo": "rss",
+     "url": "https://www.juntadeandalucia.es/boja/distribucion/s51.xml",
+     "seccion": "1. Disposiciones generales"
+    }
+   ]
+  },
+  "aragon": {
+   "boletin": "BOA",
+   "portada": "https://www.boa.aragon.es/",
+   "fuentes": [
+    {
+     "tipo": "xml",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERLST&BASE=BOLE&DOCS=1-200&SEC=OPENDATABOAXML&OUTPUTMODE=XML&SEPARADOR=&PUBL-C={AAAAMMDD}",
+     "campos_titulo": [
+      "titulo",
+      "texto",
+      "sumario"
+     ]
+    }
+   ]
+  },
+  "asturias": {
+   "boletin": "BOPA",
+   "portada": "https://sede.asturias.es/bopa",
+   "fuentes": []
+  },
+  "baleares": {
+   "boletin": "BOIB",
+   "portada": "https://www.caib.es/eboibfront/es",
+   "fuentes": [
+    {
+     "tipo": "rss",
+     "url": "https://www.caib.es/eboibfront/indexrss.do?lang=es",
+     "seccion": "Boletines publicados"
+    }
+   ]
+  },
+  "canarias": {
+   "boletin": "BOC",
+   "portada": "https://www.gobiernodecanarias.org/boc/",
+   "fuentes": [
+    {
+     "tipo": "rss",
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/capitulo/disposiciones_generales.rss",
+     "seccion": "I. Disposiciones generales"
+    }
+   ]
+  },
+  "cantabria": {
+   "boletin": "BOC",
+   "portada": "https://boc.cantabria.es/boces/",
+   "fuentes": []
+  },
+  "castillalamancha": {
+   "boletin": "DOCM",
+   "portada": "https://docm.jccm.es/docm/",
+   "fuentes": []
+  },
+  "castillayleon": {
+   "boletin": "BOCYL",
+   "portada": "https://bocyl.jcyl.es/",
+   "fuentes": [
+    {
+     "tipo": "rss",
+     "url": "https://bocyl.jcyl.es/rss.do?seccion=I",
+     "seccion": "I. Comunidad de Castilla y León"
+    }
+   ]
+  },
+  "cataluna": {
+   "boletin": "DOGC",
+   "portada": "https://dogc.gencat.cat/es/",
+   "fuentes": [
+    {
+     "tipo": "json",
+     "url": "https://analisi.transparenciacatalunya.cat/resource/n6hn-rmy7.json?$limit=40&$order=:updated_at%20DESC",
+     "seccion": "Normativa publicada en el DOGC"
+    }
+   ]
+  },
+  "valenciana": {
+   "boletin": "DOGV",
+   "portada": "https://dogv.gva.es/es/",
+   "fuentes": []
+  },
+  "extremadura": {
+   "boletin": "DOE",
+   "portada": "https://doe.juntaex.es/",
+   "fuentes": [
+    {
+     "tipo": "rss",
+     "url": "https://doe.juntaex.es/rss/rss.php?seccion=1",
+     "seccion": "I. Disposiciones generales"
+    }
+   ]
+  },
+  "galicia": {
+   "boletin": "DOG",
+   "portada": "https://www.xunta.gal/diario-oficial-galicia",
+   "fuentes": [
+    {
+     "tipo": "rss",
+     "url": "https://www.xunta.gal/diario-oficial-galicia/rss/Sumario_es.rss",
+     "seccion": "Sumario"
+    }
+   ]
+  },
+  "madrid": {
+   "boletin": "BOCM",
+   "portada": "https://www.bocm.es/",
+   "fuentes": [
+    {
+     "tipo": "rss",
+     "url": "https://www.bocm.es/ultimo-boletin.xml",
+     "seccion": "Último boletín",
+     "titulo_generico": "^Orden N"
+    }
+   ]
+  },
+  "murcia": {
+   "boletin": "BORM",
+   "portada": "https://www.borm.es/",
+   "fuentes": []
+  },
+  "navarra": {
+   "boletin": "BON",
+   "portada": "https://bon.navarra.es/es/",
+   "fuentes": []
+  },
+  "paisvasco": {
+   "boletin": "BOPV",
+   "portada": "https://www.euskadi.eus/bopv/",
+   "fuentes": [
+    {
+     "tipo": "rss",
+     "url": "https://www.euskadi.eus/bopv2/datos/Ultimo.xml",
+     "seccion": "Último boletín"
+    }
+   ]
+  },
+  "larioja": {
+   "boletin": "BOR",
+   "portada": "https://web.larioja.org/bor-portada",
+   "fuentes": []
+  }
+ }
+}

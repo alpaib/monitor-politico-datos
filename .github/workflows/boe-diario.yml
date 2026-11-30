@@ -1,9 +1,14 @@
-name: Sumario diario del BOE
+name: Sumario diario del BOE y boletines autonómicos
 
 on:
   schedule:
     # 6:15 UTC = 7:15 en invierno y 8:15 en verano (hora de Madrid), de lunes a sábado
     - cron: "15 6 * * 1-6"
+  push:
+    # al cambiar las fuentes de los boletines, se prueban en el momento
+    paths:
+      - scripts/boletines.json
+      - scripts/boletines_ccaa.py
   workflow_dispatch:
     inputs:
       fecha:
@@ -24,10 +29,15 @@ jobs:
           python-version: "3.12"
       - name: Descargar el sumario
         run: python scripts/boe_sumario.py ${{ github.event.inputs.fecha }}
+      - name: Descargar los boletines autonómicos
+        # si falla, se guarda igualmente lo del BOE
+        continue-on-error: true
+        run: python scripts/boletines_ccaa.py ${{ github.event.inputs.fecha }}
       - name: Guardar en el repositorio
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
-          git diff --cached --quiet || git commit -m "BOE $(date -u +%F)"
+          git diff --cached --quiet || git commit -m "Boletines $(date -u +%F)"
+          git pull --rebase
           git push

@@ -16,37 +16,61 @@
       "txt": "Tras las elecciones, el Gobierno de Pedro Sánchez sigue en funciones hasta que tome posesión el nuevo.",
       "claro": "Mientras tanto solo puede ocuparse de los asuntos ordinarios y de lo urgente. No puede aprobar el proyecto de presupuestos ni enviar proyectos de ley al Congreso.",
       "src": "Ley del Gobierno, art. 21",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21"
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21",
+      "temas": [
+       "instituciones"
+      ]
      },
      {
       "txt": "El BOE de hoy trae dos disposiciones generales y ninguna ley. La primera es un real decreto que cambia las normas sobre fabricación, presentación y venta del tabaco y productos relacionados.",
       "claro": "Afecta sobre todo a quienes fabrican y venden estos productos. Modifica el Real Decreto 579/2017; el detalle de los cambios está en el BOE.",
       "src": "BOE, Real Decreto 1044/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25082"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25082",
+      "temas": [
+       "salud"
+      ]
      },
      {
       "txt": "La segunda es una orden ministerial que cambia las reglas de las subastas y del precio del combustible de las centrales eléctricas de Canarias, Baleares, Ceuta y Melilla.",
       "claro": "Estos territorios no están conectados, o lo están solo en parte, a la red eléctrica de la península, así que su electricidad tiene reglas propias.",
       "src": "BOE, Orden TED/1279/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25083"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25083",
+      "temas": [
+       "energia"
+      ],
+      "ccaa": [
+       "canarias",
+       "baleares"
+      ]
      },
      {
       "txt": "Antes de las elecciones, el Gobierno aprobó varios reales decretos-ley. El 38/2026 fija el dinero que el Estado adelantará a las comunidades autónomas en 2027: 170.529 millones de euros, un 8,1% más que este año.",
       "claro": "Son las entregas a cuenta, el principal ingreso de las comunidades, que pagan con él la sanidad, la educación y los servicios sociales.",
       "src": "BOE, Real Decreto-ley 38/2026",
-      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24120"
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24120",
+      "temas": [
+       "dinero"
+      ]
      },
      {
       "txt": "El mismo decreto establece que el salario mínimo de 2027 no pague IRPF.",
       "claro": "Quien cobre el salario mínimo el año que viene no pagará este impuesto por ese sueldo.",
       "src": "BOE, Real Decreto-ley 38/2026",
-      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24120"
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24120",
+      "temas": [
+       "trabajo",
+       "impuestos"
+      ]
      },
      {
       "txt": "Otros dos reales decretos-ley, publicados el 25 de noviembre, mantienen en 2027 los descuentos en los abonos de transporte público y el impuesto especial a la banca.",
       "claro": "Ya se aplican, pero tienen que ser convalidados en 30 días. Con el Congreso disuelto, esa votación la hace la Diputación Permanente.",
       "src": "BOE, 25 de noviembre",
-      "url": "https://www.boe.es/boe/dias/2026/11/25/"
+      "url": "https://www.boe.es/boe/dias/2026/11/25/",
+      "temas": [
+       "transporte",
+       "impuestos"
+      ]
      }
     ]
    },
@@ -57,19 +81,30 @@
       "txt": "Resultado provisional de las elecciones, con el 99,4% de los votos contados: PP 132 escaños, PSOE 116, Vox 52, ERC 11, Frente Amplio 10, EH Bildu 7, Junts 5 y Adelante Andalucía 4.",
       "claro": "La mayoría absoluta del Congreso son 176 diputados, y PP y Vox suman 184. Es lo que necesita un candidato para ser elegido presidente en la primera votación de investidura. El escrutinio oficial puede mover algún escaño.",
       "src": "El Constitucional",
-      "url": "https://www.elconstitucional.es/es/ecm/encuentra/resultados-elecciones-generales-2026-queda-congreso-escano-escano_10919_102.html"
+      "url": "https://www.elconstitucional.es/es/ecm/encuentra/resultados-elecciones-generales-2026-queda-congreso-escano-escano_10919_102.html",
+      "temas": [
+       "instituciones"
+      ]
      },
      {
       "txt": "El BOE del 28 de noviembre publicó la convalidación de varios reales decretos-ley, entre ellos el 37/2026, sobre los sueldos de los empleados públicos, y el 38/2026, el del dinero para las comunidades.",
       "claro": "Al convalidarlos, el Congreso los da por buenos y siguen en vigor.",
       "src": "BOE, 28 de noviembre",
-      "url": "https://www.boe.es/boe/dias/2026/11/28/"
+      "url": "https://www.boe.es/boe/dias/2026/11/28/",
+      "temas": [
+       "instituciones",
+       "trabajo",
+       "dinero"
+      ]
      },
      {
       "txt": "El nuevo Congreso y el nuevo Senado se reunirán por primera vez el 23 de diciembre a las 10.00.",
       "claro": "Ese día cada cámara elige su Mesa, con su presidente o presidenta al frente. Después, el Rey abrirá la ronda de consultas con los partidos y propondrá un candidato a la investidura.",
       "src": "Hoy Aragón",
-      "url": "https://www.hoyaragon.es/espana/calendario-29n-fechas-investidura/20261129125236154174.html"
+      "url": "https://www.hoyaragon.es/espana/calendario-29n-fechas-investidura/20261129125236154174.html",
+      "temas": [
+       "instituciones"
+      ]
      }
     ]
    },
@@ -80,19 +115,37 @@
       "txt": "Andalucía: el proyecto de presupuestos de 2027, de 54.716,7 millones de euros y el primero del gobierno de coalición de PP y Vox, superó el debate de totalidad.",
       "claro": "Nadie consiguió que se devolviera al Gobierno andaluz. Ahora el Parlamento lo discute por partes antes de la votación final.",
       "src": "Demócrata",
-      "url": "https://www.democrata.es/andalucia/el-presupuesto-andaluz-de-2027-salva-el-debate-de-totalidad-con-pp-y-vox-frente-a-una-oposicion-ausente-por-la-huelga/"
+      "url": "https://www.democrata.es/andalucia/el-presupuesto-andaluz-de-2027-salva-el-debate-de-totalidad-con-pp-y-vox-frente-a-una-oposicion-ausente-por-la-huelga/",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "andalucia"
+      ]
      },
      {
       "txt": "Galicia: el Parlamento rechazó las enmiendas a la totalidad de BNG, PSdeG y Democracia Ourensana contra los presupuestos de 2027.",
       "claro": "La oposición no logró frenarlos en esta primera votación, así que siguen su camino en el Parlamento gallego.",
       "src": "ESdiario",
-      "url": "https://www.esdiario.com/galicia/261116/203116/galicia-da-luz-verde-presupuestos-2027-rueda-deja-evidencia-sanchez_amp.html"
+      "url": "https://www.esdiario.com/galicia/261116/203116/galicia-da-luz-verde-presupuestos-2027-rueda-deja-evidencia-sanchez_amp.html",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
      },
      {
       "txt": "País Vasco: el proyecto de presupuestos de 2027, de 17.629 millones de euros (un 7,6% más), sigue en el Parlamento Vasco.",
       "claro": "La votación final está prevista para el 21 de diciembre. Si sale adelante, el País Vasco empezará 2027 con presupuestos nuevos.",
       "src": "Onda Vasca",
-      "url": "https://www.ondavasca.com/los-presupuestos-vascos-creceran-un-76-en-2027-hasta-los-17-629-millones-de-euros/"
+      "url": "https://www.ondavasca.com/los-presupuestos-vascos-creceran-un-76-en-2027-hasta-los-17-629-millones-de-euros/",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "paisvasco"
+      ]
      }
     ]
    },
@@ -103,7 +156,10 @@
       "txt": "El Estado empezará 2027 con los presupuestos de 2023. El adelanto electoral impidió presentar los de 2027.",
       "claro": "Cuando no hay presupuestos nuevos el 1 de enero, la Constitución prevé una prórroga: siguen valiendo los anteriores. Se pagan sueldos, pensiones y servicios, pero es difícil poner en marcha gastos nuevos.",
       "src": "Forbes",
-      "url": "https://forbes.es/actualidad/1037746/el-adelanto-electoral-deja-en-suspenso-los-presupuestos-la-financiacion-autonomica-y-la-quita-de-deuda/"
+      "url": "https://forbes.es/actualidad/1037746/el-adelanto-electoral-deja-en-suspenso-los-presupuestos-la-financiacion-autonomica-y-la-quita-de-deuda/",
+      "temas": [
+       "dinero"
+      ]
      }
     ]
    }

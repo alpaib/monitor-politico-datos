@@ -19,6 +19,9 @@ TERRITORIOS = ["estado", "andalucia", "aragon", "asturias", "baleares", "canaria
                "cantabria", "castillalamancha", "castillayleon", "cataluna", "valenciana",
                "extremadura", "galicia", "madrid", "murcia", "navarra", "paisvasco", "larioja"]
 GRUPOS = {"Instituciones", "Normas", "Dinero público", "Elecciones y gobierno"}
+TEMAS = {"vivienda", "trabajo", "impuestos", "salud", "educacion", "pensiones", "transporte",
+         "energia", "dinero", "instituciones"}
+CCAA = set(TERRITORIOS) - {"estado"}
 
 errores, avisos = [], []
 
@@ -84,7 +87,97 @@ def validar_barridos(bs):
                     aviso(f"{w}: falta «Qué significa» (claro)")
                 texto(it.get("src"), w + ".src")
                 url_ok(it.get("url"), w)
+                etiquetas(it, w)
+        sem = b.get("semana")
+        if sem is not None:
+            if not isinstance(sem, dict) or not sem.get("puntos"):
+                err(f"{d}.semana: necesita una lista de puntos")
+            else:
+                for j, pt in enumerate(sem["puntos"]):
+                    texto(pt, f"{d}.semana.puntos[{j}]")
+                if sem.get("titular") is not None:
+                    texto(sem.get("titular"), f"{d}.semana.titular")
+                for k in ("desde", "hasta"):
+                    if k in sem and not FECHA.match(sem[k]):
+                        err(f"{d}.semana.{k}: formato AAAA-MM-DD")
     bs.sort(key=lambda b: b.get("fecha", ""), reverse=True)
+
+
+def etiquetas(it, w):
+    temas = it.get("temas")
+    if not temas:
+        aviso(f"{w}: sin temas")
+    elif not isinstance(temas, list) or any(t not in TEMAS for t in temas):
+        err(f"{w}: temas deben ser de {sorted(TEMAS)}")
+    cc = it.get("ccaa", [])
+    if not isinstance(cc, list) or any(c not in CCAA for c in cc):
+        err(f"{w}: ccaa deben ser ids de {sorted(CCAA)}")
+    if "tipo" in it and it["tipo"] not in ("oficial", "prensa"):
+        err(f"{w}: tipo debe ser oficial o prensa")
+
+
+def validar_pendientes(ps):
+    vistos = set()
+    for i, x in enumerate(ps):
+        d = f"pendientes[{x.get('id') or i}]"
+        if not x.get("id") or x["id"] in vistos:
+            err(f"{d}: id vacío o repetido")
+        vistos.add(x.get("id"))
+        texto(x.get("t"), d + ".t")
+        if x.get("tipo") == "proceso":
+            pasos = x.get("pasos")
+            if not pasos:
+                err(f"{d}: un proceso necesita pasos")
+            for j, s in enumerate(pasos or []):
+                texto(s.get("t"), f"{d}.pasos[{j}].t")
+                if "d" in s and not FECHA.match(s["d"]):
+                    err(f"{d}.pasos[{j}].d: formato AAAA-MM-DD")
+                if "d" not in s and not s.get("aprox"):
+                    err(f"{d}.pasos[{j}]: necesita d (fecha) o aprox (texto)")
+        else:
+            for k in ("desde", "limite", "prevista"):
+                if k in x and not FECHA.match(x[k]):
+                    err(f"{d}.{k}: formato AAAA-MM-DD")
+        if "url" in x:
+            url_ok(x["url"], d)
+        cc = x.get("ccaa", [])
+        if any(c not in CCAA for c in cc):
+            err(f"{d}: ccaa no válida")
+
+
+def validar_congreso(c):
+    comp = c.get("composicion")
+    if not comp:
+        err("congreso: falta composicion")
+        return
+    total = comp.get("total", 350)
+    gs = comp.get("grupos", [])
+    ids = [g.get("id") for g in gs]
+    if len(ids) != len(set(ids)):
+        err("congreso: ids de grupo repetidos")
+    if sum(int(g.get("escanos", 0)) for g in gs) != total:
+        err(f"congreso: los escaños no suman {total}")
+    for g in gs:
+        if not re.match(r"^#[0-9a-fA-F]{6}$", g.get("color", "")):
+            err(f"congreso[{g.get('id')}]: color #rrggbb")
+    for i, v in enumerate(c.get("votaciones", [])):
+        d = f"votaciones[{v.get('fecha', i)}]"
+        if not FECHA.match(v.get("fecha", "")):
+            err(f"{d}: fecha AAAA-MM-DD")
+        texto(v.get("t"), d + ".t")
+        if v.get("resultado") not in ("aprobado", "rechazado"):
+            err(f"{d}: resultado aprobado o rechazado")
+        url_ok(v.get("url"), d)
+        suma = 0
+        for g in v.get("grupos", []):
+            for k in ("si", "no", "ab", "nv"):
+                if not isinstance(g.get(k, 0), int) or g.get(k, 0) < 0:
+                    err(f"{d}.{g.get('g')}.{k}: número entero")
+            suma += sum(g.get(k, 0) for k in ("si", "no", "ab", "nv"))
+            if g.get("g") not in ids:
+                aviso(f"{d}: grupo {g.get('g')} no está en la composición")
+        if suma > total:
+            err(f"{d}: más votos ({suma}) que escaños ({total})")
 
 
 def validar_presupuestos(ps):
@@ -141,12 +234,14 @@ def guardar(nombre, datos, por_linea=True):
 
 
 def main():
-    datos = {n: cargar(n) for n in ["barridos", "presupuestos", "fechas", "glosario"]}
+    datos = {n: cargar(n) for n in ["barridos", "presupuestos", "fechas", "glosario", "pendientes", "congreso"]}
     if not errores:
         validar_barridos(datos["barridos"])
         validar_presupuestos(datos["presupuestos"])
         validar_fechas(datos["fechas"])
         validar_glosario(datos["glosario"])
+        validar_pendientes(datos["pendientes"])
+        validar_congreso(datos["congreso"])
     for a in avisos:
         print("AVISO:", a)
     for e in errores:
@@ -154,8 +249,9 @@ def main():
     if errores:
         sys.exit(1)
     guardar("barridos", datos["barridos"], por_linea=False)
-    for n in ["presupuestos", "fechas", "glosario"]:
+    for n in ["presupuestos", "fechas", "glosario", "pendientes"]:
         guardar(n, datos[n])
+    guardar("congreso", datos["congreso"], por_linea=False)
     print(f"OK: {len(datos['barridos'])} barridos, {len(datos['glosario'])} términos.")
 
 
