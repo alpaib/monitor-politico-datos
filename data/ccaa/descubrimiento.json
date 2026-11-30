@@ -1,0 +1,609 @@
+{
+ "generado": "2026-11-30T19:00:19+00:00",
+ "ccaa": {
+  "andalucia": {
+   "portadas": [
+    {
+     "url": "https://www.juntadeandalucia.es/informacion/fuentesweb.html",
+     "estado": 200
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/eboja.html",
+     "estado": 200
+    }
+   ],
+   "candidatas": [
+    {
+     "url": "https://www.juntadeandalucia.es/noticias/ultimas-noticias.xml",
+     "estado": 200,
+     "tipo_contenido": "application/xml",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "Últimas Noticias - Junta de Andalucía.",
+      "items": 67,
+      "muestra": [
+       "Andalucía se lanza a la conquista del turismo de lujo internacional con su primer expositor propio en la ILTM de Cannes",
+       "La Junta destina 1,8 millones para reparar 15 inmuebles patrimoniales de Granada dañados en los seísmos",
+       "El Hospital Roquetas de Mar recibe hoy a sus primeros pacientes en cinco áreas asistenciales",
+       "Siete heridos en un accidente de tráfico en Mancha Real (Jaén)"
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/feed/rssPublicadas",
+     "estado": 200,
+     "tipo_contenido": "application/atom+xml",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "Buscador de licitaciones de la Junta de Andalucía",
+      "items": 24,
+      "muestra": [
+       "UPPS_SUM. DE TABLETA GRÁFICA WACOM INTUOS PRO MEDIUM",
+       "SUMINISTRO DE SOPORTES Y BASTIDORES PARA LA COLOCACIÓN DE PIEZAS PESADAS EN",
+       "Suministro materialaudiovisual, sonido, iluminación y accesorios",
+       "Suministro e instalación de quince (15) unidades de tótem señalizador"
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/boja/distribucion/s52.xml",
+     "estado": 200,
+     "tipo_contenido": "text/xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "2.1. Nombramientos, situaciones e incidencias - BOJA",
+      "items": 22,
+      "muestra": [
+       "Orden de 18 de noviembre de 2026, por la que se dispone el nombramiento de un miembro de la Comisión Consultiva de la Transparencia y la Pro",
+       "Resolución de 24 de noviembre de 2026, de la Dirección General de Personal del Servicio Andaluz de Salud, por la que, a propuesta de la Comi",
+       "Resolución de 24 de noviembre de 2026, de la Dirección General de Personal del Servicio Andaluz de Salud, por la que, a propuesta de la Comi",
+       "Resolución de 24 de noviembre de 2026, de la Dirección General de Personal del Servicio Andaluz de Salud, por la que, a propuesta de la Comi"
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/boja/distribucion/s57.xml",
+     "estado": 200,
+     "tipo_contenido": "text/xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "5.2. Otros anuncios oficiales - BOJA",
+      "items": 16,
+      "muestra": [
+       "Anuncio de 23 de noviembre de 2026, de la Delegación Territorial de Turismo, Justicia, Desregulación y Administración Local en Sevilla, por ",
+       "Anuncio de 19 de noviembre de 2026, de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energí",
+       "Anuncio de 24 de noviembre de 2026, de la Delegación Territorial de Agricultura, Pesca, Agua y Desarrollo Rural en Almería, por el que se da",
+       "Anuncio de 24 de noviembre de 2026, de la Delegación Territorial de Agricultura, Pesca, Agua y Desarrollo Rural en Cádiz, relativo a procedi"
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/boja/distribucion/s54.xml",
+     "estado": 200,
+     "tipo_contenido": "text/xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "3. Otras disposiciones - BOJA",
+      "items": 15,
+      "muestra": [
+       "Resolución de 5 de noviembre de 2026, del Letrado Mayor del Parlamento de Andalucía, por la que se ordena la publicación en el Boletín Ofici",
+       "Resolución de 8 de mayo de 2026, de la Dirección General de Tributos, Financiación, Relaciones Financieras con las Corporaciones Locales y J",
+       "Orden de 25 noviembre de 2026, por la que se resuelve el procedimiento de ingreso en la orden del mérito policial de la unidad del cuerpo na",
+       "Resolución de 24 de noviembre de 2026, de la Dirección General de Cuidados, Atención Sociosanitaria, Salud Mental y Adicciones, por la que s"
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/boja/distribucion/s53.xml",
+     "estado": 200,
+     "tipo_contenido": "text/xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "2.2. Oposiciones, concursos y otras convocatorias - BOJA",
+      "items": 12,
+      "muestra": [
+       "Resolución de 25 de noviembre de 2026, de la Dirección Gerencia del Servicio Andaluz de Salud, por la que se anuncia convocatoria pública pa",
+       "Resolución de 24 de noviembre de 2026, de la Dirección General de Personal del Servicio Andaluz de Salud, por la que se anuncia convocatoria",
+       "Resolución de 24 de noviembre de 2026, de la Dirección General de Personal del Servicio Andaluz de Salud, por la que se anuncia convocatoria",
+       "Resolución de 24 de noviembre de 2026, de la Dirección General de Personal del Servicio Andaluz de Salud, por la que se anuncia convocatoria"
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/servicios/procedimientos.xml",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "Catálogo de Procedimientos y Servicios - Junta de Andalucía.",
+      "items": 10,
+      "muestra": [
+       "Ayudas al desarrollo de proyectos acogidos a las Estrategias de Desarrollo Local Participativo de los Grupos de Acción Local del Sector Pesq",
+       "Subvenciones públicas para el desarrollo de oferta del sistema de formación profesional o del sistema de formación en el trabajo dirigida a ",
+       "Solicitud de certificado de embargo de sueldos y salarios",
+       "Incentivos de transición justa para el impulso de ecosistemas industriales sostenibles en la provincia de Almería. Innovación y sostenibilid"
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/servicios/normativas.xml",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "Normativas - Junta de Andalucía.",
+      "items": 10,
+      "muestra": [
+       "Decreto 541/2026, de 18 de noviembre, por el que se modifica el Reglamento de Asistencia Jurídica Gratuita de Andalucía, aprobado por el Dec",
+       "Decreto 543/2026, de 18 de noviembre, por el que se aprueban el Plan de Ordenación de los Recursos Naturales y el Plan Rector de Uso y Gesti",
+       "Orden de 11 de noviembre de 2026, por la que se modifica la Orden de 17 de febrero de 2016, por la que se aprueba el Reglamento Específico d",
+       "Orden de 29 de octubre de 2026, por la que se modifica la Orden de 2 de junio de 2023, por la que se aprueban las bases reguladoras para la "
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/servicios/publicaciones.xml",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "Catálogo de publicaciones - Junta de Andalucía.",
+      "items": 10,
+      "muestra": [
+       "Últimos datos turísticos en Andalucía",
+       "Informe sobre la Situación Socioeconómica de Andalucía 2025",
+       "Principales cifras mercados turísticos extranjeros en Andalucía : informe",
+       "Turismo familiar en Andalucía: año..."
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/boja/distribucion/boja.xml",
+     "estado": 200,
+     "tipo_contenido": "text/xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "Boletín completo - BOJA",
+      "items": 5,
+      "muestra": [
+       "Boletín número 231 de 30 de noviembre de 2026",
+       "Boletín Extraordinario número 222501 de 27 de noviembre de 2026",
+       "Boletín número 230 de 27 de noviembre de 2026",
+       "Boletín Extraordinario número 222401 de 26 de noviembre de 2026"
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/boja/distribucion/s51.xml",
+     "estado": 200,
+     "tipo_contenido": "text/xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "1. Disposiciones generales - BOJA",
+      "items": 4,
+      "muestra": [
+       "Orden de 24 de noviembre de 2026, por la que se establece el procedimiento para la autorización de organizaciones caritativas y centros bené",
+       "Acuerdo de 25 de noviembre de 2026, del Consejo de Gobierno, por el que se aprueba la I Estrategia Andaluza de Divulgación Educativa de la C",
+       "Corrección de errores de la Modificación del Extracto de la Resolución de 5 de agosto de 2025, de la Dirección General de Trabajo Autónomo y",
+       "Acuerdo de 25 de noviembre de 2026, del Consejo de Gobierno, por el que se ratifica la Adenda al Acuerdo de la Mesa General de Negociación c"
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/boja/distribucion/s55.xml",
+     "estado": 200,
+     "tipo_contenido": "text/xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "4. Administración de justicia - BOJA",
+      "items": 3,
+      "muestra": [
+       "Edicto de 11 de noviembre de 2026, de la Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia de Andalucía, Ceuta y Melil",
+       "Edicto de 11 de noviembre de 2026, de la Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia de Andalucía, Ceuta y Melil",
+       "Edicto de 11 de noviembre de 2026, de la Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia de Andalucía, Ceuta y Melil"
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/boja/distribucion/s0.xml",
+     "estado": 200,
+     "tipo_contenido": "text/xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "0. Disposiciones estatales - BOJA",
+      "items": 1,
+      "muestra": [
+       "Cuestión de inconstitucionalidad núm. 3523-2021, en relación con el inciso «y su aprobación corresponderá, en todo caso, al órgano de repres"
+      ]
+     }
+    },
+    {
+     "url": "https://www.juntadeandalucia.es/boja/distribucion/s56.xml",
+     "estado": 200,
+     "tipo_contenido": "text/xml; charset=utf-8",
+     "fuente": {
+      "formato": "feed",
+      "titulo": "5.1. Licitaciones públicas y adjudicaciones - BOJA",
+      "items": 1,
+      "muestra": [
+       "Resolución de 9 de noviembre de 2026, de la Universidad de Almería, por la que se aprueba el expediente de contratación número 1110, para la"
+      ]
+     }
+    }
+   ]
+  },
+  "aragon": {
+   "portadas": [
+    {
+     "url": "https://www.boa.aragon.es/",
+     "estado": 200
+    }
+   ],
+   "candidatas": []
+  },
+  "asturias": {
+   "portadas": [
+    {
+     "url": "https://sede.asturias.es/bopa",
+     "error": "<urlopen error timed out>"
+    },
+    {
+     "url": "https://miprincipado.asturias.es/bopa",
+     "error": "<urlopen error timed out>"
+    }
+   ],
+   "candidatas": []
+  },
+  "baleares": {
+   "portadas": [
+    {
+     "url": "https://www.caib.es/eboibfront/es",
+     "estado": 200
+    },
+    {
+     "url": "https://www.caib.es/eboibfront/",
+     "estado": 200
+    }
+   ],
+   "candidatas": [
+    {
+     "url": "https://www.caib.es/eboibfront/indexrss.do?lang=es",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml; charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "BOIB",
+      "items": 14,
+      "muestra": [
+       "BOIB Núm 153/2026",
+       "BOIB Núm 152/2026",
+       "BOIB Núm 151/2026",
+       "BOIB Núm 150/2026"
+      ]
+     }
+    },
+    {
+     "url": "https://www.caib.es/eboibfront/indexrss.do?lang=ca",
+     "estado": 200,
+     "tipo_contenido": "application/rss+xml; charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "BOIB",
+      "items": 14,
+      "muestra": [
+       "BOIB Núm 153/2026",
+       "BOIB Núm 152/2026",
+       "BOIB Núm 151/2026",
+       "BOIB Núm 150/2026"
+      ]
+     }
+    },
+    {
+     "url": "https://www.caib.es/govern/rss.do?lang=ca",
+     "estado": 200,
+     "tipo_contenido": "text/html;charset=UTF-8"
+    },
+    {
+     "url": "https://www.caib.es/root/rss.do?path=/eboibfront/indexrss.do?lang=ca",
+     "estado": 200,
+     "tipo_contenido": "text/html;charset=UTF-8"
+    },
+    {
+     "url": "https://www.caib.es/govern/rss.do?lang=es",
+     "estado": 200,
+     "tipo_contenido": "text/html;charset=UTF-8"
+    },
+    {
+     "url": "https://www.caib.es/root/rss.do?path=/eboibfront/indexrss.do?lang=es",
+     "estado": 200,
+     "tipo_contenido": "text/html;charset=UTF-8"
+    }
+   ]
+  },
+  "canarias": {
+   "portadas": [
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/",
+     "estado": 200
+    },
+    {
+     "url": "https://sede.gobiernodecanarias.org/boc/",
+     "estado": 200
+    }
+   ],
+   "candidatas": [
+    {
+     "url": "https://www.gobiernodecanarias.org/boc/feeds/",
+     "estado": 200,
+     "tipo_contenido": "text/html"
+    }
+   ]
+  },
+  "cantabria": {
+   "portadas": [
+    {
+     "url": "https://boc.cantabria.es/boces/",
+     "error": "<urlopen error timed out>"
+    }
+   ],
+   "candidatas": []
+  },
+  "castillalamancha": {
+   "portadas": [
+    {
+     "url": "https://docm.jccm.es/docm/",
+     "estado": 200
+    }
+   ],
+   "candidatas": []
+  },
+  "castillayleon": {
+   "portadas": [
+    {
+     "url": "https://bocyl.jcyl.es/",
+     "estado": 200
+    }
+   ],
+   "candidatas": [
+    {
+     "url": "https://bocyl.jcyl.es/indiceRss.do",
+     "estado": 200,
+     "tipo_contenido": "text/html;charset=UTF-8"
+    }
+   ]
+  },
+  "cataluna": {
+   "portadas": [
+    {
+     "url": "https://dogc.gencat.cat/es/",
+     "estado": 200
+    },
+    {
+     "url": "https://portaldogc.gencat.cat/",
+     "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+    }
+   ],
+   "candidatas": []
+  },
+  "valenciana": {
+   "portadas": [
+    {
+     "url": "https://dogv.gva.es/es/",
+     "estado": 200
+    },
+    {
+     "url": "https://dogv.gva.es/es/inicio",
+     "estado": 200
+    }
+   ],
+   "candidatas": []
+  },
+  "extremadura": {
+   "portadas": [
+    {
+     "url": "https://doe.juntaex.es/",
+     "estado": 200
+    }
+   ],
+   "candidatas": [
+    {
+     "url": "https://doe.juntaex.es/rss/rss.php?seccion=5",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": ". Diario Oficial de Extremadura",
+      "items": 38,
+      "muestra": [
+       "ModificaciÃ³n del Extracto y Anuncio del reajuste de anualidades del crÃ©dito de la primera convocatoria, ejercicio 2026, de las subvencione",
+       "Decreto 185/2026, de 24 de noviembre, por el que se modifica el Decreto 79/2024, de 23 de julio, por el que se establecen las bases regulado",
+       "Decreto 186/2026, de 24 de noviembre, por el que se declara Bien de InterÃ©s Cultural el &#34;Convento de San Francisco&#34;, de la localida",
+       "CorrecciÃ³n de errores de la ResoluciÃ³n de 16 de noviembre de 2026, de la DirecciÃ³n General de InnovaciÃ³n e InclusiÃ³n Educativa, por la "
+      ]
+     }
+    },
+    {
+     "url": "https://doe.juntaex.es/rss/rss.php?seccion=4",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "ANUNCIOS. Diario Oficial de Extremadura",
+      "items": 22,
+      "muestra": [
+       "Anuncio de 10 de julio de 2026 por el que se somete a informaciÃ³n pÃºblica el estudio de impacto ambiental del proyecto &#34;Riego de apoyo",
+       "Anuncio de 28 de octubre de 2026 por el que se somete a informaciÃ³n pÃºblica el estudio de impacto ambiental del proyecto de puesta en rieg",
+       "Anuncio de 19 de noviembre de 2026 por el que se somete a informaciÃ³n pÃºblica la solicitud de modificaciÃ³n de autorizaciÃ³n administrativ",
+       "ResoluciÃ³n de 25 de noviembre de 2026, de la SecretarÃ­a General, por la que se acuerda la apertura del trÃ¡mite de audiencia e informaciÃ³"
+      ]
+     }
+    },
+    {
+     "url": "https://doe.juntaex.es/rss/rss.php?seccion=3",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "OTRAS RESOLUCIONES. Diario Oficial de Extremadura",
+      "items": 12,
+      "muestra": [
+       "ResoluciÃ³n de 24 de noviembre de 2026, de la Presidencia del Instituto de la Juventud de Extremadura, de correcciÃ³n de errores de la Resol",
+       "ResoluciÃ³n de 18 de noviembre de 2026, de la DirecciÃ³n General de AdministraciÃ³n Local, en relaciÃ³n con la propuesta del Ayuntamiento de",
+       "ResoluciÃ³n de 16 de noviembre de 2026, de la SecretarÃ­a General, por la que se dispone la ejecuciÃ³n de la sentencia n.Âº 266/2026, de 5 d",
+       "ResoluciÃ³n de 18 de noviembre de 2026, de la DirecciÃ³n General de Industria, EnergÃ­a y Minas, por la que se dispone la ejecuciÃ³n de la s"
+      ]
+     }
+    },
+    {
+     "url": "https://doe.juntaex.es/rss/rss.php?seccion=1",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "DISPOSICIONES GENERALES. Diario Oficial de Extremadura",
+      "items": 3,
+      "muestra": [
+       "ModificaciÃ³n del Extracto y Anuncio del reajuste de anualidades del crÃ©dito de la primera convocatoria, ejercicio 2026, de las subvencione",
+       "Decreto 185/2026, de 24 de noviembre, por el que se modifica el Decreto 79/2024, de 23 de julio, por el que se establecen las bases regulado",
+       "Decreto 186/2026, de 24 de noviembre, por el que se declara Bien de InterÃ©s Cultural el &#34;Convento de San Francisco&#34;, de la localida"
+      ]
+     }
+    },
+    {
+     "url": "https://doe.juntaex.es/rss/rss.php?seccion=2",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "AUTORIDADES Y PERSONAL. Diario Oficial de Extremadura",
+      "items": 1,
+      "muestra": [
+       "CorrecciÃ³n de errores de la ResoluciÃ³n de 16 de noviembre de 2026, de la DirecciÃ³n General de InnovaciÃ³n e InclusiÃ³n Educativa, por la "
+      ]
+     }
+    },
+    {
+     "url": "https://doe.juntaex.es/rss/rss.php?seccion=0",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "DISPOSICIONES ESTATALES. Diario Oficial de Extremadura",
+      "items": 0,
+      "muestra": []
+     }
+    },
+    {
+     "url": "https://doe.juntaex.es/rss/index.php",
+     "estado": 200,
+     "tipo_contenido": "text/html; charset=UTF-8"
+    }
+   ]
+  },
+  "galicia": {
+   "portadas": [
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia",
+     "estado": 200
+    },
+    {
+     "url": "https://www.xunta.gal/dog/",
+     "estado": 200
+    }
+   ],
+   "candidatas": [
+    {
+     "url": "https://www.xunta.gal/aplicacions-mobiles?content=appmobil_0010.xml",
+     "estado": 200,
+     "tipo_contenido": "text/html; charset=UTF-8"
+    },
+    {
+     "url": "https://www.xunta.gal/diario-oficial-galicia/suscricionsRSS.do",
+     "estado": 200,
+     "tipo_contenido": "text/html; charset=UTF-8"
+    }
+   ]
+  },
+  "madrid": {
+   "portadas": [
+    {
+     "url": "https://www.bocm.es/",
+     "estado": 200
+    }
+   ],
+   "candidatas": [
+    {
+     "url": "https://www.bocm.es/rss",
+     "estado": 200,
+     "tipo_contenido": "text/html; charset=utf-8"
+    },
+    {
+     "url": "https://www.bocm.es/boletin/CM_Boletin_BOCM/2026/11/30/BOCM-20261130287.xml",
+     "estado": 200,
+     "tipo_contenido": "text/xml;charset=UTF-8"
+    }
+   ]
+  },
+  "murcia": {
+   "portadas": [
+    {
+     "url": "https://www.borm.es/",
+     "estado": 200
+    }
+   ],
+   "candidatas": []
+  },
+  "navarra": {
+   "portadas": [
+    {
+     "url": "https://bon.navarra.es/es/",
+     "estado": 200
+    }
+   ],
+   "candidatas": []
+  },
+  "paisvasco": {
+   "portadas": [
+    {
+     "url": "https://www.euskadi.eus/web01-bopv/es/bopv2/datos/Ultimo.shtml",
+     "estado": 200
+    },
+    {
+     "url": "https://www.euskadi.eus/bopv/",
+     "estado": 200
+    }
+   ],
+   "candidatas": [
+    {
+     "url": "https://www.euskadi.eus/bopv2/datos/Ultimo.xml",
+     "estado": 200,
+     "tipo_contenido": "application/xml",
+     "fuente": {
+      "formato": "rss",
+      "titulo": "Boletín Nº 229, fecha 30/11/2026",
+      "items": 15,
+      "muestra": [
+       "DECRETO 200/2026, de 24 de noviembre, por el que se nombra directora general de SPRI-Agencia Vasca de Desarrollo Empresarial.",
+       "RESOLUCIÓN 5113/2026, de 17 de noviembre, del director gerente de la Organización Sanitaria Integrada Araba, por la que, a petición propia, ",
+       "RESOLUCIÓN 2997/2026, de 18 de noviembre, de la directora gerente de la Organización Sanitaria Integrada Barrualde-Galdakao, por la que se r",
+       "RESOLUCIÓN 113/2026, de 24 de noviembre, del director de la Secretaría del Gobierno y de Relaciones con el Parlamento, por la que se dispone"
+      ]
+     }
+    }
+   ]
+  },
+  "larioja": {
+   "portadas": [
+    {
+     "url": "https://web.larioja.org/bor-portada",
+     "estado": 200
+    },
+    {
+     "url": "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet",
+     "estado": 200
+    }
+   ],
+   "candidatas": []
+  }
+ }
+}
