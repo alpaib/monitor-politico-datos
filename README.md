@@ -1,4 +1,20 @@
-# Datos del Monitor político
+# Monitor político
+
+Lo que deciden cada día el Gobierno, el Congreso y el Senado y las comunidades autónomas, contado sin jerga y con enlace a la fuente de cada dato.
+
+Web: https://alpaib.github.io/monitor-politico-datos/ (proyecto en pruebas).
+
+## La web
+
+- `docs/index.html`: la página. No contiene datos; los carga de `docs/datos/`.
+- `docs/datos/barridos.json`: un barrido por día (titular, resumen y noticias con su «Qué significa» y su fuente).
+- `docs/datos/presupuestos.json`: situación de los presupuestos del Estado y de las 17 comunidades.
+- `docs/datos/fechas.json`: próximas fechas.
+- `docs/datos/glosario.json`: los términos que la página enlaza y explica.
+
+Antes de subir cambios a los datos: `python scripts/validar.py` (comprueba el formato y los ordena).
+
+## Sumario del BOE
 
 Cada mañana de lunes a sábado, un proceso de GitHub Actions descarga el sumario del Boletín Oficial del Estado desde su [API de datos abiertos](https://www.boe.es/datosabiertos/) y lo guarda en `data/boe/`:
 

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monitor político</title>
+<meta name="description" content="Lo que deciden cada día el Gobierno, el Congreso y el Senado y las comunidades autónomas, contado sin jerga y con enlace a la fuente de cada dato.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE explainer: what was decided today, told to someone who does not follow politics; neutral, every line with its source
+   IDEA a good teacher's daily notes: the fact, then what it means, and every technical word explained on the spot
+   PICTURE a tally board of the 18 budgets (Estado + 17 comunidades), each tile coloured by status
+   COLOUR white ground, ink #14161a, one deep teal #0b5d63 for status and explanations, fine grey rules; no party colours
+   TYPE Libre Caslon Text for titles, Inter for text
+   LAYOUT laptop: title across the top, day in a wide left column, budgets and dates in a sticky right column, then who decides what, glossary, archive; phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e7edef);--mute:light-dark(#596169,#9eabb1);--rule:light-dark(#d8dcdf,#26343a);--teal:light-dark(#0b5d63,#62c4ca);--soft:color-mix(in srgb,var(--teal) 50%,var(--bg));--tint:color-mix(in srgb,var(--teal) 7%,var(--bg))}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--teal)}
+a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;letter-spacing:-.02em;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(24px,3vw,32px)}
+h3{font-size:19px;letter-spacing:-.01em}
+.band{padding-block:clamp(24px,4vw,52px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.top{border-bottom:1px solid var(--rule)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;align-items:end}
+.lead{font-size:18px;max-width:62ch;margin:12px 0 0}
+.hint{font-size:15px;color:var(--mute);margin:8px 0 0;max-width:62ch}
+.hint span{text-decoration:underline dotted var(--teal);text-decoration-thickness:2px;text-underline-offset:3px;color:var(--ink)}
+.meta{color:var(--mute);font-size:14px;text-align:right}
+.meta b{display:block;color:var(--ink);font-weight:600;font-size:15px}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:18px;grid-column:1/-1;font-size:15px}
+nav a{padding:10px 0;text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+.main .wrap{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:40px;grid-template-areas:"sweep side"}
+.sweep{grid-area:sweep}
+.side{grid-area:side;align-self:start;position:sticky;top:16px;display:grid;gap:28px}
+.day{color:var(--mute);font-size:15px;margin:0 0 8px;font-weight:500}
+.sweep h2{font-size:clamp(24px,2.6vw,30px);max-width:30ch}
+.pocas{background:var(--tint);border-radius:8px;padding:16px 18px 18px;margin-top:20px}
+.pocas h3{font-size:18px}
+.pocas ul{margin:10px 0 0;padding-left:1.1em;display:grid;gap:8px}
+.pocas li{max-width:66ch}
+.sec{border-top:1px solid var(--rule);padding-top:16px;margin-top:24px}
+.sec ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:20px}
+.sec li p{margin:0;max-width:68ch}
+.sec li p+p{margin-top:6px}
+.claro{padding:2px 0 2px 12px;border-left:3px solid var(--teal)}
+.claro b{color:var(--teal);font-weight:600}
+.src{font-size:14px;color:var(--mute)}
+.src a{font-weight:500}
+.term{color:inherit;cursor:pointer;text-decoration:underline dotted var(--teal);text-decoration-thickness:2px;text-underline-offset:3px}
+.term:hover,.term[aria-expanded=true]{background:color-mix(in srgb,var(--teal) 14%,var(--bg));border-radius:3px}
+.def{margin:8px 0 2px;padding:10px 12px;border-left:3px solid var(--teal);background:var(--tint);border-radius:0 6px 6px 0;font-size:15px;font-weight:400;line-height:1.5;max-width:66ch;color:var(--ink)}
+.def a{font-weight:500;white-space:nowrap}
+.explain{font-size:15px;margin:10px 0 0}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:12px}
+.tile{display:flex;flex-direction:column;justify-content:space-between;gap:6px;min-height:68px;padding:8px 9px;border-radius:6px;border:1.5px solid var(--teal);text-decoration:none;color:var(--ink);font-size:14px;line-height:1.2;font-weight:600}
+.tile small{font-weight:400;font-size:13px;color:inherit;opacity:.85}
+.tile:hover{transform:translateY(-1px)}
+.s-ok{background:var(--teal);color:var(--bg)}
+.s-pr{background:var(--soft);color:light-dark(#08181a,#071214)}
+.s-el{background:var(--tint)}
+.s-po{border-color:var(--ink);background:repeating-linear-gradient(135deg,var(--bg) 0 6px,color-mix(in srgb,var(--ink) 16%,var(--bg)) 6px 8px)}
+.s-re{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.s-sc{border:1.5px dashed var(--mute);color:var(--mute)}
+.estado{grid-column:1/-1;min-height:56px}
+.legend{display:grid;gap:6px;margin:12px 0 0;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend i{flex:none;display:inline-block;width:14px;height:14px;border-radius:3px;border:1.5px solid var(--teal)}
+.count{font-size:15px;margin:8px 0 0}
+.dates{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid var(--rule)}
+.dates li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.dates time{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;font-size:17px;white-space:nowrap}
+.dates p{margin:2px 0 0;font-size:14px;color:var(--mute)}
+.dates .past{opacity:.5}
+.dates .hoy time{color:var(--teal)}
+.quien{background:var(--tint);border-top:1px solid var(--rule)}
+.intro{max-width:62ch;margin:10px 0 0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.card{background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:16px 18px 18px}
+.card p{margin:8px 0 0}
+.card .who{font-size:14px;color:var(--mute)}
+.boe{margin:16px 0 0;max-width:70ch}
+.detail{border-top:1px solid var(--rule)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin-top:16px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule)}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td:first-child{font-weight:600;white-space:nowrap}
+.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:13px;font-weight:600;white-space:nowrap;border:1.5px solid var(--teal)}
+.glos{border-top:1px solid var(--rule)}
+.gcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 56px;margin-top:4px}
+.gcols h3{margin-top:28px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.gcols dl{margin:0}
+.gterm{padding:10px 8px 10px 0;border-bottom:1px solid var(--rule);scroll-margin-top:24px}
+.gterm:target{background:var(--tint);padding-left:8px;border-left:3px solid var(--teal)}
+dt{font-weight:600}
+dd{margin:2px 0 0;max-width:62ch}
+.arch{border-top:1px solid var(--rule)}
+.search{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 6px}
+.search input{font:16px Inter,system-ui,sans-serif;padding:10px 12px;min-height:44px;width:min(100%,420px);border:1.5px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink)}
+details{border-bottom:1px solid var(--rule);padding:4px 0}
+summary{cursor:pointer;padding:10px 0;font-weight:600;min-height:44px}
+.empty{color:var(--mute);margin:12px 0 0}
+mark{background:color-mix(in srgb,var(--teal) 25%,var(--bg));color:inherit}
+.method{background:var(--tint);border-top:1px solid var(--rule)}
+.method .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px}
+.method p,.method li{max-width:62ch}
+.method ul{padding-left:1.1em;margin:8px 0 0}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.main .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"sweep" "side"}.side{position:static}.method .wrap,.gcols{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.top .wrap{grid-template-columns:minmax(0,1fr)}.meta{text-align:left}.board{grid-template-columns:repeat(2,minmax(0,1fr))}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0;white-space:normal}.stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--mute);font-weight:500}}
+@media(prefers-reduced-motion:reduce){.tile:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="band top">
+<div class="wrap">
+<div>
+<h1>Monitor político</h1>
+<p class="lead">Lo que deciden cada día el Gobierno, el Congreso y el Senado y las comunidades autónomas, contado sin jerga y con enlace a la fuente de cada dato.</p>
+<p class="hint">Las palabras <span>subrayadas con puntos</span> se pueden pulsar para ver qué significan.</p>
+</div>
+<p class="meta" id="meta"></p>
+<nav aria-label="Secciones"><a href="#barrido">Hoy</a><a href="#presupuestos">Presupuestos</a><a href="#fechas">Próximas fechas</a><a href="#quien">Quién decide qué</a><a href="#glosario">Glosario</a><a href="#archivo">Días anteriores</a><a href="#metodo">Cómo se hace</a></nav>
+</div>
+</header>
+
+<main class="band main">
+<div class="wrap">
+<section class="sweep" id="barrido" aria-live="polite"></section>
+<aside class="side">
+<section id="presupuestos">
+<h2>Presupuestos de 2027</h2>
+<div class="auto blk"><p class="explain">Cada año, el Estado y cada comunidad necesitan aprobar sus presupuestos: cuánto pueden gastar y en qué. Si el 1 de enero no los tienen, hay prórroga y siguen con los del año anterior.</p></div>
+<p class="count" id="count"></p>
+<div class="board" id="board"></div>
+<ul class="legend" id="legend"></ul>
+</section>
+<section id="fechas">
+<h2>Próximas fechas</h2>
+<ol class="dates" id="dates"></ol>
+</section>
+</aside>
+</div>
+</main>
+
+<section class="band quien" id="quien">
+<div class="wrap">
+<h2>Quién decide qué</h2>
+<p class="intro">Tres niveles toman las decisiones que aparecen cada día en este monitor.</p>
+<div class="cards">
+<div class="card auto blk"><h3>Gobierno de España</h3><p class="who">El presidente y sus ministros.</p><p>Dirige el país en el día a día, aprueba decretos y prepara las leyes y los presupuestos que después vota el Congreso. Lo elige el Congreso tras las elecciones.</p></div>
+<div class="card auto blk"><h3>Congreso y Senado</h3><p class="who">El parlamento de toda España: las Cortes Generales.</p><p>Aprueban las leyes y los presupuestos y vigilan lo que hace el Gobierno. El Congreso, además, elige al presidente del Gobierno.</p></div>
+<div class="card auto blk"><h3>Comunidades autónomas</h3><p class="who">Las 17 tienen gobierno y parlamento propios.</p><p>Se ocupan de la sanidad, la educación y los servicios sociales de su territorio, y aprueban sus propias leyes y presupuestos.</p></div>
+</div>
+<div class="auto blk"><p class="boe">Todo lo que se aprueba se publica en el BOE o en el boletín de cada comunidad. Una norma no se aplica hasta que aparece allí.</p></div>
+</div>
+</section>
+
+<section class="band detail" id="detalle">
+<div class="wrap">
+<h2>Presupuestos, territorio a territorio</h2>
+<div class="scroll"><table class="stack" id="ptable"><thead><tr><th>Territorio</th><th>Situación</th><th>Qué pasa</th><th>Fuente</th><th>Comprobado</th></tr></thead><tbody></tbody></table></div>
+</div>
+</section>
+
+<section class="band glos" id="glosario">
+<div class="wrap">
+<h2>Glosario</h2>
+<p class="intro">Las palabras que más se repiten en las noticias políticas, explicadas en una o dos frases. En el resto de la página aparecen subrayadas y se pueden pulsar.</p>
+<div class="gcols" id="gloss"></div>
+</div>
+</section>
+
+<section class="band arch" id="archivo">
+<div class="wrap">
+<h2>Días anteriores</h2>
+<div class="search"><label for="q">Buscar en todos los días</label><input id="q" type="search" placeholder="Ej.: vivienda, Andalucía, decreto" autocomplete="off"></div>
+<div id="results"></div>
+<div id="past"></div>
+</div>
+</section>
+
+<section class="band method" id="metodo">
+<div class="wrap">
+<div>
+<h2>Cómo se hace</h2>
+<p>Este monitor lo redacta cada mañana, de lunes a sábado, una inteligencia artificial (Claude) a partir de fuentes públicas. Cada noticia enlaza a su fuente. Si un resumen y la fuente no coinciden, vale la fuente oficial.</p>
+<p>Está escrito para quien no sigue la política: frases cortas, palabras corrientes y, debajo de cada noticia, qué significa en la práctica. Cuenta lo que se aprueba y lo que cambia, sin opinar. Recoge leyes, decretos, votaciones del Congreso y el Senado y presupuestos; deja fuera nombramientos, oposiciones y anuncios.</p>
+</div>
+<div>
+<h3>Fuentes</h3>
+<ul>
+<li><a href="https://www.boe.es/">Boletín Oficial del Estado</a> y boletines de las comunidades autónomas.</li>
+<li><a href="https://laadministracionaldia.inap.es/">La Administración al Día</a>, del Instituto Nacional de Administración Pública.</li>
+<li><a href="https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/index.aspx">Referencias del Consejo de Ministros</a>.</li>
+<li><a href="https://www.congreso.es/">Congreso</a>, <a href="https://www.senado.es/">Senado</a> y parlamentos autonómicos.</li>
+<li>Prensa, solo para contexto y siempre enlazada.</li>
+</ul>
+<p>Puede haber errores. Si ves alguno, puedes avisar <a href="https://github.com/alpaib/monitor-politico-datos/issues">abriendo una incidencia en GitHub</a>. El código y los datos son públicos en <a href="https://github.com/alpaib/monitor-politico-datos">el mismo repositorio</a>.</p>
+</div>
+</div>
+</section>
+
+<footer class="band"><div class="wrap">Proyecto en pruebas. Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas; la fecha de cada dato figura en su entrada.</div></footer>
+
+<script>
+(async()=>{
+/* los datos viven en docs/datos/*.json; la tarea diaria solo edita esos archivos */
+let BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO;
+try{
+const get=n=>fetch(`datos/${n}.json`,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(n);return r.json()});
+[BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO]=await Promise.all(["barridos","presupuestos","fechas","glosario"].map(get));
+}catch(e){document.getElementById("barrido").innerHTML='<h2>Hoy</h2><p class="empty">No se han podido cargar los datos. Prueba a recargar la página.</p>';return}
+{
+const EST={aprobado:["Aprobado","Aprobado","s-ok"],proyecto:["En debate","En debate en su parlamento","s-pr"],elaboracion:["En preparación","En preparación por su gobierno","s-el"],prorroga:["Prorrogado","Prorrogado: sigue el del año anterior","s-po"],rechazado:["Rechazado","Rechazado por su parlamento","s-re"],sincomprobar:["Sin comprobar","Todavía sin comprobar","s-sc"]};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cap=s=>String(s||"").charAt(0).toLocaleUpperCase("es")+String(s||"").slice(1);
+const okUrl=u=>/^https?:\/\//.test(u||"");
+const d=(f,o)=>new Date(f+"T12:00:00").toLocaleDateString("es-ES",o);
+const largo=f=>d(f,{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+const corto=f=>d(f,{day:"numeric",month:"short"}).replace(".","");
+const fuente=(src,url)=>okUrl(url)?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(src||"Fuente")}</a>`:esc(src);
+
+/* glosario: cada término y sus alias se convierten en botones que abren su explicación */
+const GL=[],seen=new Set();
+GLOSARIO.forEach(g=>{if(g&&g.id&&g.t&&g.def&&!seen.has(g.id)){seen.add(g.id);GL.push(g)}});
+const GBY=Object.fromEntries(GL.map(g=>[g.id,g]));
+const AL=new Map();
+GL.forEach(g=>[g.t,...(g.alias||[])].forEach(a=>{const k=String(a).toLocaleLowerCase("es");if(k&&!AL.has(k))AL.set(k,g)}));
+let RX=null;
+try{const alts=[...AL.keys()].sort((a,b)=>b.length-a.length).map(a=>esc(a).replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));if(alts.length)RX=new RegExp("(?<![\\p{L}\\p{N}-])("+alts.join("|")+")(?![\\p{L}\\p{N}-])","giu")}catch(e){RX=null}
+const L=(t,used)=>{const e=esc(t);if(!RX)return e;return e.replace(RX,m=>{const g=AL.get(m.toLocaleLowerCase("es"));if(!g||used.has(g.id))return m;if(g.cs&&![g.t,...(g.alias||[])].includes(m))return m;used.add(g.id);return `<a class="term" href="#g-${esc(g.id)}" role="button" data-g="${esc(g.id)}" aria-expanded="false">${m}</a>`})};
+
+document.addEventListener("keydown",e=>{if(e.key===" "&&e.target.matches&&e.target.matches("a.term")){e.preventDefault();e.target.click()}});
+document.addEventListener("click",e=>{const b=e.target.closest("a.term");if(!b)return;const g=GBY[b.dataset.g],host=b.closest(".blk");if(!g||!host)return;e.preventDefault();
+const open=b.getAttribute("aria-expanded")==="true";
+host.querySelectorAll(".def").forEach(x=>x.remove());
+host.querySelectorAll("a.term[aria-expanded=true]").forEach(x=>x.setAttribute("aria-expanded","false"));
+if(open)return;
+const box=document.createElement("div");box.className="def";box.setAttribute("role","note");
+box.innerHTML=`<b>${esc(cap(g.t))}.</b> ${esc(g.def)} <a href="#g-${esc(g.id)}">Ver en el glosario</a>`;
+host.appendChild(box);b.setAttribute("aria-expanded","true")});
+
+/* cada término se enlaza una vez por sección, para no llenar el texto de subrayados */
+const item=(it,u)=>`<li class="blk"><p>${L(it.txt,u)}</p>${it.claro?`<p class="claro"><b>Qué significa.</b> ${L(it.claro,u)}</p>`:""}<p class="src">Fuente: ${fuente(it.src,it.url)||"sin enlace"}</p></li>`;
+const secs=b=>(b.secciones||[]).map(s=>{const u=new Set();return `<div class="sec"><h3>${esc(s.t)}</h3><ul>${(s.items||[]).map(it=>item(it,u)).join("")}</ul></div>`}).join("");
+const pocas=b=>{if(!(b.resumen&&b.resumen.length))return "";const u=new Set();return `<div class="pocas"><h3>En pocas palabras</h3><ul>${b.resumen.map(r=>`<li class="blk">${L(r,u)}</li>`).join("")}</ul></div>`};
+const sorted=[...BARRIDOS].sort((a,b)=>b.fecha.localeCompare(a.fecha));
+const last=sorted[0];
+const hoy=new Date().toISOString().slice(0,10);
+
+const sw=document.getElementById("barrido");
+if(last){
+sw.innerHTML=`<p class="day">${esc(cap(largo(last.fecha)))}</p><div class="blk"><h2>${L(last.titular,new Set())}</h2></div>`+pocas(last)+secs(last);
+document.getElementById("meta").innerHTML=`Actualizado<b>${esc(largo(last.fecha))}</b>`;
+}else{sw.innerHTML=`<h2>Hoy</h2><p class="empty">Todavía no hay noticias recogidas.</p>`}
+
+document.querySelectorAll(".auto").forEach(el=>{const u=new Set();el.querySelectorAll("p:not(.who)").forEach(p=>{p.innerHTML=L(p.textContent,u)})});
+
+const n={};PRESUPUESTOS.forEach(p=>n[p.estado]=(n[p.estado]||0)+1);
+const ccaa=PRESUPUESTOS.filter(p=>p.id!=="estado");
+const sinC=ccaa.filter(p=>p.estado==="sincomprobar").length;
+{const c=k=>ccaa.filter(p=>p.estado===k).length;const parts=[[c("aprobado"),"ya lo tienen aprobado"],[c("proyecto"),"lo están debatiendo en su parlamento"],[c("elaboracion"),"todavía lo están preparando"],[c("prorroga"),"seguirán con el del año anterior"],[c("rechazado"),"lo han visto rechazado"]].filter(x=>x[0]).map(x=>`${x[0]} ${x[1]}`);const txt=parts.length>1?parts.slice(0,-1).join(", ")+" y "+parts.at(-1):(parts[0]||"");
+document.getElementById("count").textContent=(txt?`De las 17 comunidades, ${txt}.`:"")+(sinC?` Faltan ${sinC} por comprobar.`:"");}
+document.getElementById("board").innerHTML=PRESUPUESTOS.map(p=>{const e=EST[p.estado]||EST.sincomprobar;return `<a class="tile ${e[2]}${p.id==="estado"?" estado":""}" href="#p-${esc(p.id)}">${esc(p.nombre)}<small>${esc(e[0])}</small></a>`}).join("");
+document.getElementById("legend").innerHTML=Object.entries(EST).filter(([k])=>n[k]).map(([k,e])=>`<li><i class="${e[2]}"></i>${esc(e[1])} (${n[k]})</li>`).join("");
+document.querySelector("#ptable tbody").innerHTML=PRESUPUESTOS.map(p=>{const e=EST[p.estado]||EST.sincomprobar;return `<tr id="p-${esc(p.id)}"><td data-l="Territorio">${esc(p.nombre)}</td><td data-l="Situación"><span class="pill ${e[2]}">${esc(e[0])}</span></td><td class="blk" data-l="Qué pasa">${L(p.txt,new Set())}</td><td data-l="Fuente">${fuente(p.src,p.url)||"—"}</td><td data-l="Comprobado">${esc(corto(p.act))}</td></tr>`}).join("");
+
+const fs=[...FECHAS].sort((a,b)=>a.d.localeCompare(b.d));
+document.getElementById("dates").innerHTML=fs.map(f=>{const fin=f.h||f.d;const cls=fin<hoy?"past":(f.d<=hoy&&hoy<=fin?"hoy":"");const lab=f.aprox?cap(d(f.d,{month:"long"})):(f.h?`${corto(f.d).split(" ")[0]}–${corto(f.h)}`:corto(f.d));return `<li class="${cls}"><time datetime="${esc(f.d)}">${esc(lab)}</time><div class="blk"><b>${esc(f.t)}</b><p>${L(f.txt,new Set())}</p></div></li>`}).join("");
+
+const ORDEN=["Instituciones","Normas","Dinero público","Elecciones y gobierno"];
+const grupos=[...new Set([...ORDEN,...GL.map(g=>g.g||"Otros")])].filter(k=>GL.some(g=>(g.g||"Otros")===k));
+document.getElementById("gloss").innerHTML=grupos.map(k=>`<div><h3>${esc(k)}</h3><dl>${GL.filter(g=>(g.g||"Otros")===k).sort((a,b)=>a.t.localeCompare(b.t,"es",{sensitivity:"base"})).map(g=>`<div class="gterm" id="g-${esc(g.id)}"><dt>${esc(cap(g.t))}</dt><dd>${esc(g.def)}</dd></div>`).join("")}</dl></div>`).join("");
+
+const past=sorted.slice(1);
+const pastEl=document.getElementById("past");
+pastEl.innerHTML=past.length?past.map(b=>`<details><summary>${esc(cap(largo(b.fecha)))}. ${esc(b.titular)}</summary>${pocas(b)}${secs(b)}</details>`).join(""):`<p class="empty">Hoy es el primer día. Los siguientes se irán guardando aquí.</p>`;
+
+const q=document.getElementById("q"),res=document.getElementById("results");
+const hl=(t,w)=>{const e=esc(t);if(!w)return e;const k=esc(w).replace(/[.*+?^${}()|[\]\\]/g,"\\$&");return e.replace(new RegExp(k,"gi"),m=>`<mark>${m}</mark>`)};
+q.addEventListener("input",()=>{const w=q.value.trim();if(w.length<3){res.innerHTML="";pastEl.hidden=false;return}
+const lw=w.toLocaleLowerCase("es");const hits=[];
+sorted.forEach(b=>(b.secciones||[]).forEach(s=>(s.items||[]).forEach(it=>{if([it.txt,it.claro,s.t,it.src].join(" ").toLocaleLowerCase("es").includes(lw))hits.push({b,s,it})})));
+pastEl.hidden=true;
+res.innerHTML=hits.length?`<p class="count">${hits.length} ${hits.length===1?"resultado":"resultados"}</p><div class="sec"><ul>${hits.map(h=>`<li><p><b>${esc(corto(h.b.fecha))}, ${esc(h.s.t)}.</b> ${hl(h.it.txt,w)}</p>${h.it.claro?`<p class="claro"><b>Qué significa.</b> ${hl(h.it.claro,w)}</p>`:""}<p class="src">Fuente: ${fuente(h.it.src,h.it.url)||"sin enlace"}</p></li>`).join("")}</ul></div>`:`<p class="empty">Nada sobre «${esc(w)}» en los días guardados.</p>`});
+}
+})();
+</script>
+</body>
+</html>
