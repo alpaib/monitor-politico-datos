@@ -19,8 +19,8 @@ TERRITORIOS = ["estado", "andalucia", "aragon", "asturias", "baleares", "canaria
                "cantabria", "castillalamancha", "castillayleon", "cataluna", "valenciana",
                "extremadura", "galicia", "madrid", "murcia", "navarra", "paisvasco", "larioja"]
 GRUPOS = {"Instituciones", "Normas", "Dinero público", "Elecciones y gobierno"}
-TEMAS = {"vivienda", "trabajo", "impuestos", "salud", "educacion", "pensiones", "transporte",
-         "energia", "dinero", "instituciones"}
+TEMAS = {"vivienda", "trabajo", "impuestos", "pensiones", "salud", "educacion", "cultura", "igualdad",
+         "medioambiente", "energia", "transporte", "justicia", "dinero", "instituciones"}
 CCAA = set(TERRITORIOS) - {"estado"}
 
 errores, avisos = [], []

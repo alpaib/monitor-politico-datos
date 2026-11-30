@@ -10,100 +10,145 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-/* AUDIENCIA gente que no sigue la política: tiene que entender qué pasa en un minuto, también en el móvil
-   IDEA un cuaderno de clase bien ordenado: una pestaña por pregunta (qué ha pasado hoy, qué está en marcha,
-        quién tiene los escaños, cómo van las cuentas, qué significa cada palabra)
-   COLOR papel blanco, tinta #1c2126, un verde azulado #0b5d63 para lo que se puede tocar, los estados y las
-         explicaciones; recuadros gris claro #f2f5f6 para agrupar. Colores de partido solo en el hemiciclo
-   TIPO  una sola familia, Atkinson Hyperlegible Next (Braille Institute), elegida por legibilidad; jerarquía por
-         tamaño y peso: 46/34/22/18/17/15
-   ESTRUCTURA barra de pestañas fija; columna de lectura de 700 px alineada a la izquierda; en escritorio, «Hoy»
-         añade una columna con tu comunidad y lo próximo
-   LO MEMORABLE el titular del día, grande, y el hemiciclo donde se suman escaños tocando partidos */
+/* AUDIENCIA gente que no sigue la política: entender qué pasa hoy en un minuto, también en el móvil
+   IDEA portada de un medio explicativo: «Hoy» es la portada; el resto vive en menús desplegables
+   COLOR dos colores análogos fríos, turquesa #13a89e y añil #4c4acf, elegidos porque no se asocian a
+         ningún partido (rojo, azul, verde, morado, naranja y amarillo sí). Turquesa para explicaciones y
+         estados; añil para lo que se toca (enlaces, menús). Tinta #17191f sobre blanco.
+         Colores de partido solo en el hemiciclo.
+   TIPO  Atkinson Hyperlegible Next, una sola familia, por legibilidad. 46/34/22/18/17/15
+   IMAGEN ilustración plana a dos tintas en la portada, pictogramas por tema en cada noticia y un mapa real
+          de España (IGN) para elegir comunidad y ver los presupuestos */
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#101417);--panel:light-dark(#f2f5f6,#172026);--ink:light-dark(#1c2126,#e8edef);
---mute:light-dark(#5b646c,#9faab1);--rule:light-dark(#dce1e4,#2a353b);--acc:light-dark(#0b5d63,#6cc3c8);
---wash:light-dark(#e3efef,#16292c);--soft:color-mix(in srgb,var(--acc) 45%,var(--bg));
+--bg:light-dark(#ffffff,#0f1116);--panel:light-dark(#f3f4f7,#181b23);--ink:light-dark(#17191f,#eceef3);
+--mute:light-dark(#5a5f6b,#a3a9b6);--rule:light-dark(#dfe1e7,#2b2f3a);
+--tq:light-dark(#0a6f69,#4fd6cb);--tqv:light-dark(#13a89e,#2fc4b8);--tqw:light-dark(#e0f4f1,#132b2b);
+--an:light-dark(#3d3ab8,#a9a8ff);--anv:light-dark(#4c4acf,#7f7ef5);--anw:light-dark(#ecebfc,#1e1e3b);
+--trazo:light-dark(#23214f,#d9d8ff);--papel:light-dark(#ffffff,#20232d);--vacioMapa:light-dark(#e4e6ec,#262a35);
+--grad:linear-gradient(100deg,var(--tqv),var(--anv));
 --f:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--f);overflow-x:clip}
-a{color:var(--acc);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:3px}
+a{color:var(--an);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--anv);outline-offset:2px;border-radius:4px}
 h1,h2,h3{margin:0;line-height:1.15;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
-h1{font-size:clamp(28px,4vw,34px)}
+h1{font-size:clamp(28px,4vw,36px)}
 h2{font-size:22px}
 h3{font-size:18px;font-weight:700}
 p{margin:0}
 [hidden]{display:none!important}
 .pad{padding-inline:max(4vw,16px)}
 .wrap{max-width:1160px;margin-inline:auto}
-.lectura{max-width:700px}
+.lectura{max-width:720px}
 .mute{color:var(--mute)}
-.vacio{color:var(--mute);font-size:16px;margin-top:10px}
+.vacio{color:var(--mute);font-size:16px;margin-top:12px}
+.intro{font-size:18px;color:var(--mute);max-width:660px;margin-top:8px}
+.btn{font:inherit;font-size:15px;font-weight:700;min-height:42px;padding:0 16px;border-radius:99px;border:2px solid var(--an);background:var(--bg);color:var(--an);cursor:pointer}
+.btn:hover{background:var(--anw)}
+.btn[aria-pressed=true]{background:var(--an);color:var(--bg)}
+.ic{fill:none;stroke:var(--an);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ic .b{fill:var(--tqv);stroke:none}
+.ic .w{stroke:var(--bg)}
 
-/* cabecera y pestañas */
-.cab{padding-block:18px 6px}
-.cab .wrap{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 20px}
-.marca{font-size:22px;font-weight:800;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
-.cab .lema{font-size:15px;color:var(--mute);flex:1 1 320px}
-.cab .act{font-size:15px;color:var(--mute)}
-.tabs{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
-.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;scroll-padding-inline:24px}
-@media(max-width:700px){.tabs .wrap{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 14px,#000 calc(100% - 28px),transparent);padding-right:24px}}
-.tabs .wrap::-webkit-scrollbar{display:none}
-.tabs a{flex:none;display:flex;align-items:center;min-height:48px;padding:0 12px;color:var(--mute);font-weight:600;font-size:16px;text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
-.tabs a:first-child{padding-left:0}
-.tabs a:hover{color:var(--ink)}
-.tabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--acc)}
-main{padding-block:28px 56px}
-.vista>.wrap>h1{margin-bottom:8px}
-.intro{font-size:18px;color:var(--mute);max-width:640px}
+/* cabecera y menús */
+.cab{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--rule)}
+.cab::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--grad)}
+.cab-in{display:flex;align-items:center;gap:8px 18px;min-height:64px}
+.marca{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--ink);text-decoration:none;letter-spacing:-.01em;margin-right:auto}
+.marca svg{width:34px;height:22px}
+.dd{position:relative}
+.dd>summary,.dd-movil>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:99px;font-weight:700;font-size:16px;color:var(--ink)}
+.dd>summary::-webkit-details-marker,.dd-movil>summary::-webkit-details-marker{display:none}
+.dd>summary:hover,.dd[open]>summary{background:var(--anw);color:var(--an)}
+.dd>summary.activo{color:var(--an)}
+.dd>summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-4px 0 0 2px}
+.dd[open]>summary::after{transform:rotate(-135deg);margin:4px 0 0 2px}
+.dd-panel{position:absolute;right:0;top:calc(100% + 8px);width:min(560px,90vw);background:var(--bg);border:1px solid var(--rule);border-radius:16px;box-shadow:0 18px 40px -18px rgb(23 25 31/.35);padding:16px}
+.dd-panel h3{font-size:14px;color:var(--mute);font-weight:600;margin:2px 4px 10px}
+.temas-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.tlink{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:10px;text-decoration:none;color:var(--ink);font-weight:600;font-size:16px;min-height:48px}
+.tlink:hover{background:var(--panel)}
+.tlink[aria-current=page]{background:var(--anw);color:var(--an)}
+.tlink svg{width:30px;height:30px;flex:none;padding:3px;border-radius:8px;background:var(--panel)}
+.tlink small{margin-left:auto;font-weight:400;color:var(--mute);font-size:14px}
+.tlink.cero{color:var(--mute)}
+.secs-lista{display:grid;gap:4px}
+.secs-lista .tlink span{display:block}
+.secs-lista .tlink small{margin:0;display:block}
+.dd-panel.secs{width:min(400px,90vw)}
+.dd-movil{display:none}
+.panel-movil{position:fixed;left:0;right:0;top:67px;bottom:0;overflow:auto;overscroll-behavior:contain;background:var(--bg);padding:18px max(4vw,16px) 40px}
+.panel-movil h3{font-size:15px;color:var(--mute);font-weight:600;margin:18px 4px 8px}
+.panel-movil h3:first-child{margin-top:0}
+.dd-movil>summary{border:2px solid var(--an);color:var(--an)}
+.dd-movil[open]>summary{background:var(--an);color:var(--bg)}
+.hamb{width:18px;height:12px;display:grid;align-content:space-between}
+.hamb i{height:2px;background:currentColor;border-radius:2px}
 
-/* hoy */
-.hoy{display:grid;grid-template-columns:minmax(0,700px) minmax(0,320px);justify-content:space-between;gap:24px 56px;grid-template-areas:"cabeza rail" "lista rail"}
+/* portada */
+.portada{background:linear-gradient(115deg,var(--tqw),var(--anw));border-bottom:1px solid var(--rule)}
+.portada-in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:12px 40px;align-items:center;padding-block:30px 26px}
+.fecha{font-size:16px;font-weight:700;color:var(--tq)}
+.titular{font-size:clamp(30px,4.4vw,46px);line-height:1.08;letter-spacing:-.02em;margin-top:8px;font-weight:800}
+.ilus{width:100%;max-width:420px;justify-self:end;height:auto}
+.pista{font-size:15px;color:var(--mute);margin-top:14px}
+.pista span{text-decoration:underline dotted var(--tq);text-decoration-thickness:2px;text-underline-offset:4px;color:var(--ink)}
+.hoy{display:grid;grid-template-columns:minmax(0,720px) minmax(0,330px);justify-content:space-between;gap:24px 56px;grid-template-areas:"cabeza rail" "lista rail";padding-top:26px}
 .h-cabeza{grid-area:cabeza}.h-lista{grid-area:lista}
-.rail{grid-area:rail;align-self:start;position:sticky;top:72px;display:grid;gap:20px}
-.fecha{font-size:16px;font-weight:600;color:var(--acc)}
-.titular{font-size:clamp(30px,4.6vw,46px);line-height:1.08;letter-spacing:-.02em;margin-top:6px;font-weight:800}
-.pocas{margin-top:22px;background:var(--panel);border-radius:14px;padding:18px 20px 20px}
+.rail{grid-area:rail;align-self:start;position:sticky;top:84px;display:grid;gap:18px}
+.pocas{background:var(--panel);border-radius:16px;padding:18px 20px 20px;border-left:6px solid var(--tqv)}
 .pocas h2{font-size:18px}
 .pocas ul{margin:10px 0 0;padding:0 0 0 20px;display:grid;gap:8px}
-.pocas li::marker{color:var(--acc)}
-.pista{font-size:15px;color:var(--mute);margin-top:12px}
-.pista span{text-decoration:underline dotted var(--acc);text-decoration-thickness:2px;text-underline-offset:4px;color:var(--ink)}
-.filtros{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 28px 6px 0;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
-.filtros::-webkit-scrollbar{display:none}
-.chip{flex:none;font:inherit;font-size:15px;font-weight:600;min-height:40px;padding:0 14px;border-radius:99px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
-.chip:hover{border-color:var(--acc)}
-.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.chip .n{font-weight:400;opacity:.7;margin-left:6px}
-.filtro-tit{font-size:15px;font-weight:600;color:var(--mute);margin:26px 0 8px}
+.pocas li::marker{color:var(--tq)}
+.filtro-act{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-top:30px;padding:12px 14px 12px 18px;border-radius:14px;background:var(--anw)}
+.filtro-act p{font-size:16px}
+.filtro-act b{color:var(--an)}
 .grupo{margin-top:34px}
-.grupo>header{display:flex;align-items:baseline;gap:10px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
-.grupo>header span{font-size:15px;color:var(--mute)}
-.nota{padding:18px 0 20px;border-bottom:1px solid var(--rule)}
+.grupo>header{display:flex;align-items:center;gap:12px;padding-bottom:12px;position:relative}
+.grupo>header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:3px;background:var(--grad)}
+.grupo>header svg{width:34px;height:34px;flex:none;padding:4px;border-radius:10px;background:var(--anw)}
+.grupo>header span{font-size:15px;color:var(--mute);margin-left:auto}
+.nota{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid var(--rule)}
 .nota:last-child{border-bottom:0}
-.nota .que{font-size:18px;line-height:1.5}
-.nota .claro{margin-top:10px;background:var(--wash);border-radius:10px;padding:10px 14px;font-size:16px}
-.nota .claro b{color:var(--acc)}
+.pict{width:56px;height:56px;border-radius:16px;background:var(--anw);display:grid;place-items:center}
+.pict svg{width:34px;height:34px}
+.nota:nth-of-type(even) .pict{background:var(--tqw)}
+.etq{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.tema{font-size:14px;font-weight:700;color:var(--an);text-decoration:none}
+.tema:hover{text-decoration:underline}
+.tema+.tema::before{content:"y ";font-weight:400;color:var(--mute)}
+.tuya{font-size:13px;font-weight:700;background:var(--an);color:var(--bg);border-radius:6px;padding:1px 8px}
+.nota.es-tuya .pict{background:var(--an)}
+.nota.es-tuya .pict .ic{stroke:var(--bg)}
+.que{font-size:18px;line-height:1.5}
+.dia-it{font-weight:800}
+.claro{margin-top:10px;background:var(--tqw);border-radius:12px;padding:10px 14px;font-size:16px}
+.claro b{color:var(--tq)}
 .fuente{margin-top:10px;font-size:15px;color:var(--mute)}
-.fuente b{font-weight:600}
-.fuente .of{color:var(--acc)}
-.fuente .of::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--acc);margin-right:6px;vertical-align:1px}
-.fuente .pr::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;border:1.5px solid var(--mute);margin-right:6px;vertical-align:0}
-.tuya{display:inline-block;font-size:13px;font-weight:600;background:var(--ink);color:var(--bg);border-radius:4px;padding:2px 7px;margin-bottom:6px}
-.nota.es-tuya{padding-left:14px;border-left:4px solid var(--ink)}
-.dia-it{font-weight:700}
-.term{color:inherit;cursor:pointer;text-decoration:underline dotted color-mix(in srgb,var(--acc) 75%,transparent);text-decoration-thickness:2px;text-underline-offset:4px}
-.term:hover,.term[aria-expanded=true]{color:var(--acc)}
-.def{margin:10px 0 2px;padding:12px 14px;background:var(--panel);border-radius:10px;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0;color:var(--ink);text-wrap:pretty}
-.def a{font-weight:600;white-space:nowrap}
-.caja{border:1.5px solid var(--rule);border-radius:14px;padding:16px 18px 18px}
+.fuente b{font-weight:700}
+.fuente .of{color:var(--tq)}
+.fuente .of::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--tqv);margin-right:6px;vertical-align:0}
+.fuente .pr::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;border:2px solid var(--mute);margin-right:6px;vertical-align:-1px}
+.term{color:inherit;cursor:pointer;text-decoration:underline dotted color-mix(in srgb,var(--tq) 80%,transparent);text-decoration-thickness:2px;text-underline-offset:4px}
+.term:hover,.term[aria-expanded=true]{color:var(--tq)}
+.def{margin:10px 0 2px;padding:12px 14px;background:var(--bg);border:2px solid var(--tqv);border-radius:12px;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0;color:var(--ink);text-wrap:pretty}
+.def a{font-weight:700;white-space:nowrap}
+.caja{border:1px solid var(--rule);border-radius:16px;padding:16px 18px 18px;background:var(--bg)}
 .caja h2{font-size:18px}
-.mia label{display:block;font-size:15px;color:var(--mute);margin:4px 0 10px}
+.mia p.ayuda{font-size:15px;color:var(--mute);margin:4px 0 8px}
+.mapa{width:100%;height:auto;display:block}
+.mapa path{stroke:var(--bg);stroke-width:2.2;stroke-linejoin:round;cursor:pointer;transition:fill .15s}
+.mapa path:hover{filter:brightness(.92)}
+.mapa .r{fill:var(--vacioMapa)}
+.mapa .r.con{fill:var(--tqv)}
+.mapa .r.sel{fill:var(--anv)}
+.mapa .ciudad{fill:var(--vacioMapa);cursor:default}
+.mapa .inset{fill:none;stroke:var(--mute);stroke-width:1.5;stroke-dasharray:5 5}
+.mapa-ley{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--mute);margin:6px 0 10px}
+.mapa-ley i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 select{font:inherit;font-size:16px;width:100%;min-height:46px;padding:8px 12px;border:1.5px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink)}
 .mia-out{margin-top:12px;font-size:16px;display:grid;gap:10px}
 .mia-out:empty{display:none}
@@ -111,48 +156,50 @@ select{font:inherit;font-size:16px;width:100%;min-height:46px;padding:8px 12px;b
 .mia-out li{padding-top:8px;border-top:1px solid var(--rule)}
 .mia-out h3{font-size:16px;margin-top:4px}
 .prox ol{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:12px}
-.prox li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;font-size:16px}
-.prox time{font-weight:800;color:var(--acc)}
+.prox li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;font-size:16px}
+.prox time{font-weight:800;color:var(--tq)}
 .prox p{color:var(--mute);font-size:15px}
-.mas{display:inline-block;margin-top:14px;font-weight:600;font-size:16px}
-.semana{margin-top:44px;background:var(--panel);border-radius:14px;padding:20px 22px 22px}
+.mas{display:inline-block;margin-top:14px;font-weight:700;font-size:16px}
+.semana{margin-top:44px;border-radius:18px;padding:22px 22px 24px;background:linear-gradient(115deg,var(--tqw),var(--anw))}
 .semana ol{margin:12px 0 0;padding-left:22px;display:grid;gap:10px}
 
-/* en marcha */
+/* otras secciones */
+main.otras{padding-block:30px 56px}
+.cabeza-sec{display:flex;align-items:center;gap:16px}
+.cabeza-sec svg{width:52px;height:52px;flex:none;padding:7px;border-radius:16px;background:var(--anw)}
 .dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px;margin-top:28px}
 .pasos{list-style:none;margin:16px 0 0;padding:0}
 .pasos li{position:relative;display:grid;grid-template-columns:30px minmax(0,1fr);gap:14px;padding-bottom:20px}
 .pasos li::before{content:"";position:absolute;left:14px;top:30px;bottom:0;width:2px;background:var(--rule)}
-.pasos li.hecho::before{background:var(--acc)}
+.pasos li.hecho::before{background:var(--tqv)}
 .pasos li:last-child::before{display:none}
 .pasos .p{width:30px;height:30px;border-radius:50%;border:2px solid var(--rule);background:var(--bg);display:grid;place-items:center;font-size:15px;font-weight:800;color:var(--mute)}
-.pasos .hecho .p{background:var(--acc);border-color:var(--acc);color:var(--bg)}
-.pasos .ahora .p{border-color:var(--acc);color:var(--acc);box-shadow:0 0 0 5px var(--wash)}
+.pasos .hecho .p{background:var(--tqv);border-color:var(--tqv);color:#fff}
+.pasos .ahora .p{border-color:var(--anv);color:var(--an);box-shadow:0 0 0 5px var(--anw)}
 .pasos b{display:block;font-weight:700}
-.pasos .ahora b{color:var(--acc)}
+.pasos .ahora b{color:var(--an)}
 .pasos small{font-size:15px;color:var(--mute)}
 .espera{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}
-.espera li{background:var(--panel);border-radius:12px;padding:14px 16px}
+.espera li{background:var(--panel);border-radius:14px;padding:14px 16px;border-left:5px solid var(--anv)}
 .espera .t{font-weight:700}
 .espera .d{margin-top:6px;font-size:16px}
 .plazos{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:8px;font-size:15px;color:var(--mute)}
 .plazos b{color:var(--ink)}
+.bloque{margin-top:48px}
 .cal{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--rule)}
 .cal li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--rule)}
 .cal time{font-weight:800}
 .cal p{color:var(--mute);font-size:16px}
 .cal .pasado{opacity:.5}
-.cal .hoyes time{color:var(--acc)}
-
-/* congreso */
+.cal .hoyes time{color:var(--tq)}
 .hc-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px}
 .hc-top:empty{display:none}
 .hc-top select{width:auto;max-width:100%}
 .hc-zona{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px 56px;align-items:start;margin-top:18px}
 .hc{width:100%;height:auto;display:block}
 .hc circle{fill:var(--c);transition:opacity .15s;cursor:pointer}
-.hc .v-si circle{fill:var(--acc)}
-.hc .v-ab circle{fill:var(--soft)}
+.hc .v-si circle{fill:var(--tqv)}
+.hc .v-ab circle{fill:color-mix(in srgb,var(--anv) 40%,var(--bg))}
 .hc .v-no circle{fill:var(--ink)}
 .hc .v-nv circle{fill:var(--bg);stroke:var(--mute);stroke-width:1.2}
 .hc.dim g:not(.on) circle{opacity:.13}
@@ -160,132 +207,146 @@ select{font:inherit;font-size:16px;width:100%;min-height:46px;padding:8px 12px;b
 .hc .eje-t{font:700 16px var(--f);fill:var(--ink);text-anchor:middle}
 .hc-n{font:800 40px var(--f);fill:var(--ink);text-anchor:middle}
 .hc-l{font:400 16px var(--f);fill:var(--mute);text-anchor:middle}
-.suma{background:var(--panel);border-radius:14px;padding:16px 18px}
+.suma{border-radius:16px;padding:16px 18px;background:linear-gradient(115deg,var(--tqw),var(--anw))}
 .suma .cifra{font-size:34px;font-weight:800;line-height:1.1}
-.suma .si{color:var(--acc)}
+.suma .si{color:var(--tq)}
 .suma p+p{margin-top:6px}
 .suma button{margin-top:12px}
 .glist{list-style:none;margin:14px 0 0;padding:0}
 .glist button{width:100%;display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;font:inherit;font-size:16px;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--rule);padding:10px 6px;cursor:pointer;min-height:48px}
 .glist button:hover{background:var(--panel)}
-.glist button[aria-pressed=true]{background:var(--wash)}
-.glist button[aria-pressed=true] b{color:var(--acc)}
+.glist button[aria-pressed=true]{background:var(--anw)}
+.glist button[aria-pressed=true] b{color:var(--an)}
 .glist i{width:16px;height:16px;border-radius:50%;background:var(--c)}
 .glist button[aria-pressed=true] i{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--c)}
 .glist b{font-weight:800;font-variant-numeric:tabular-nums}
 .glist small{display:block;font-size:14px;color:var(--mute)}
-.btn{font:inherit;font-size:15px;font-weight:600;min-height:42px;padding:0 16px;border-radius:99px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
-.btn:hover{border-color:var(--acc)}
-.btn[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .vkey{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;padding:0;margin:12px 0 0;font-size:15px;color:var(--mute)}
 .vkey li{display:flex;align-items:center;gap:6px}
 .vkey i{width:12px;height:12px;border-radius:50%}
-.nota-pie{font-size:15px;color:var(--mute);margin-top:22px;max-width:700px}
-
-/* presupuestos */
-.leyenda{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 0;padding:0;list-style:none;font-size:15px;color:var(--mute)}
-.leyenda li{display:flex;align-items:center;gap:8px}
-.leyenda i{width:16px;height:16px;border-radius:4px;border:1.5px solid var(--acc)}
-.tablero{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:16px}
-.tile{display:flex;flex-direction:column;justify-content:space-between;gap:8px;min-height:84px;padding:10px 11px;border-radius:10px;border:1.5px solid var(--acc);text-decoration:none;color:var(--ink);font-size:15px;line-height:1.2;font-weight:700}
-.tile small{font-weight:400;font-size:14px;color:inherit;opacity:.9}
-.tile.tuya-t{outline:3px solid var(--ink);outline-offset:2px}
-.tile.estado{grid-column:span 2}
-.s-ok{background:var(--acc);color:var(--bg)}
-.s-pr{background:var(--soft);color:light-dark(#08181a,#071214)}
-.s-el{background:var(--wash)}
-.s-po{border-color:var(--ink);background:repeating-linear-gradient(135deg,var(--bg) 0 6px,color-mix(in srgb,var(--ink) 16%,var(--bg)) 6px 8px)}
-.s-re{border-color:var(--ink);background:var(--ink);color:var(--bg)}
-.s-sc{border:1.5px dashed var(--mute);color:var(--mute);background:var(--bg)}
-.pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:14px;font-weight:700;white-space:nowrap;border:1.5px solid var(--acc)}
-.terr{margin-top:28px;border-top:1px solid var(--rule)}
-.terr details{border-bottom:1px solid var(--rule);scroll-margin-top:64px}
+.nota-pie{font-size:15px;color:var(--mute);margin-top:22px;max-width:720px}
+.estado-n{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:18px;padding:14px 16px;border-radius:14px;background:var(--panel)}
+.pres-zona{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px 48px;align-items:start;margin-top:18px}
+.pres-mapa .r.m-ok{fill:var(--tqv)}
+.pres-mapa .r.m-pr{fill:color-mix(in srgb,var(--tqv) 45%,var(--bg))}
+.pres-mapa .r.m-el{fill:color-mix(in srgb,var(--anv) 30%,var(--bg))}
+.pres-mapa .r.m-po{fill:url(#rayas)}
+.pres-mapa .r.m-re{fill:var(--ink)}
+.pres-mapa .r.m-sc{fill:var(--vacioMapa)}
+.pres-mapa .r.sel{stroke:var(--ink);stroke-width:4}
+.leyenda{display:grid;gap:8px;margin:0;padding:0;list-style:none;font-size:15px}
+.leyenda li{display:flex;align-items:center;gap:10px}
+.leyenda i{width:18px;height:18px;border-radius:5px;flex:none}
+.l-ok{background:var(--tqv)}.l-pr{background:color-mix(in srgb,var(--tqv) 45%,var(--bg))}.l-el{background:color-mix(in srgb,var(--anv) 30%,var(--bg))}.l-po{background:repeating-linear-gradient(135deg,var(--bg) 0 4px,var(--mute) 4px 6px);border:1px solid var(--mute)}.l-re{background:var(--ink)}.l-sc{background:var(--vacioMapa)}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:14px;font-weight:700;white-space:nowrap}
+.p-ok{background:var(--tqv);color:#08201e}.p-pr{background:color-mix(in srgb,var(--tqv) 40%,var(--bg))}.p-el{background:color-mix(in srgb,var(--anv) 25%,var(--bg))}.p-po{border:1.5px solid var(--ink)}.p-re{background:var(--ink);color:var(--bg)}.p-sc{border:1.5px dashed var(--mute);color:var(--mute)}
+.terr{margin-top:26px;border-top:1px solid var(--rule)}
+.terr details{border-bottom:1px solid var(--rule);scroll-margin-top:84px}
 .terr summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:54px;padding:8px 2px;cursor:pointer;font-weight:700;list-style:none}
 .terr summary::-webkit-details-marker{display:none}
 .terr summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);margin:0 6px 4px 0;flex:none}
 .terr details[open] summary::after{transform:rotate(-135deg);margin-bottom:-4px}
 .terr summary .pill{margin-left:auto}
-.terr .cuerpo{padding:0 2px 16px;max-width:700px}
-
-/* aprende */
+.terr details.tuya-d summary{color:var(--an)}
+.terr .cuerpo{padding:0 2px 16px}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
-.card{background:var(--panel);border-radius:14px;padding:18px 18px 20px}
+.card{background:var(--panel);border-radius:16px;padding:18px 18px 20px}
+.card:nth-child(1){border-top:5px solid var(--tqv)}.card:nth-child(2){border-top:5px solid color-mix(in srgb,var(--tqv) 50%,var(--anv))}.card:nth-child(3){border-top:5px solid var(--anv)}
 .card .who{font-size:15px;color:var(--mute);margin-top:4px}
 .card p+p{margin-top:8px}
-.boe{margin-top:16px;max-width:700px}
-.bloque{margin-top:48px}
+.boe{margin-top:16px;max-width:720px}
 .buscar{display:flex;flex-direction:column;gap:6px;margin-top:14px;max-width:440px}
-.buscar label{font-size:15px;font-weight:600}
-.buscar input{font:inherit;font-size:17px;padding:10px 14px;min-height:48px;border:1.5px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink)}
+.buscar label{font-size:15px;font-weight:700}
+.buscar input{font:inherit;font-size:17px;padding:10px 14px;min-height:48px;border:1.5px solid var(--rule);border-radius:12px;background:var(--bg);color:var(--ink)}
 .gcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:8px}
-.gcols h3{margin-top:28px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.gcols h3{margin-top:28px;padding-bottom:8px;border-bottom:3px solid var(--tqv)}
 .gcols dl{margin:0}
-.gterm{padding:12px 0;border-bottom:1px solid var(--rule);scroll-margin-top:72px}
-.gterm.marcado{background:var(--wash);padding-inline:12px;border-radius:8px;border-bottom-color:transparent}
+.gterm{padding:12px 0;border-bottom:1px solid var(--rule);scroll-margin-top:84px}
+.gterm.marcado{background:var(--tqw);padding-inline:12px;border-radius:10px;border-bottom-color:transparent}
 dt{font-weight:700}
 dd{margin:4px 0 0;max-width:62ch}
 .metodo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;margin-top:14px}
 .metodo p+p{margin-top:10px}
 .metodo ul{padding-left:20px;margin:8px 0 0;display:grid;gap:6px}
-
-/* días anteriores */
 .dia{border-bottom:1px solid var(--rule)}
 .dia summary{cursor:pointer;padding:14px 0;min-height:52px;font-weight:700}
 .dia summary span{display:block;font-weight:400;color:var(--mute);font-size:16px}
-mark{background:color-mix(in srgb,var(--acc) 25%,var(--bg));color:inherit;border-radius:2px}
+mark{background:color-mix(in srgb,var(--tqv) 30%,var(--bg));color:inherit;border-radius:2px}
 footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;color:var(--mute)}
 
-@media(max-width:1000px){.tablero{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:900px){
+.menu-escr{display:none}
+.dd-movil{display:block}
+.portada-in{grid-template-columns:minmax(0,1fr)}
+.ilus{order:-1;max-width:300px;justify-self:start;margin:-6px 0 -4px}
 .hoy{grid-template-columns:minmax(0,1fr);grid-template-areas:"cabeza" "mia" "lista" "prox"}
 .rail{display:contents}.h-mia{grid-area:mia}.h-prox{grid-area:prox}
-.dos,.hc-zona,.metodo,.gcols{grid-template-columns:minmax(0,1fr)}
+.dos,.hc-zona,.metodo,.gcols,.pres-zona{grid-template-columns:minmax(0,1fr)}
 .cards{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:560px){
-main{padding-block:20px 44px}
-.cab .lema{display:none}
-.tablero{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-.tile{min-height:68px;padding:8px;font-size:14px;border-radius:8px}
-.tile small{font-size:13px}
-.tile.estado{grid-column:span 3;min-height:54px}
+.marca{font-size:19px}
+.portada-in{padding-block:20px 20px}
+.ilus{max-width:230px}
+#mapa-mia .mapa{max-width:270px;margin-inline:auto}
+.nota{grid-template-columns:40px minmax(0,1fr);gap:12px}
+.pict{width:40px;height:40px;border-radius:12px}
+.pict svg{width:26px;height:26px}
+.que{font-size:17px}
+.temas-grid{grid-template-columns:minmax(0,1fr)}
 .glist{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:12px}
 .glist small{display:none}
 .glist button{padding:8px 4px;gap:8px;font-size:15px}
-.nota .que{font-size:17px}
 .cal li{grid-template-columns:5.6em minmax(0,1fr)}
 }
-@media(prefers-reduced-motion:reduce){.hc circle{transition:none}}
+@media(prefers-reduced-motion:reduce){.hc circle,.mapa path{transition:none}}
 </style>
 </head>
 <body>
 <header class="cab pad">
-<div class="wrap">
-<a class="marca" href="#hoy">Monitor político</a>
-<p class="lema">Lo que deciden el Gobierno, el Congreso y las comunidades, contado sin jerga y con su fuente.</p>
-<p class="act" id="meta"></p>
-</div>
-</header>
-<nav class="tabs pad" aria-label="Secciones">
-<div class="wrap">
-<a href="#hoy" data-v="hoy">Hoy</a>
-<a href="#en-marcha" data-v="en-marcha">En marcha</a>
-<a href="#congreso" data-v="congreso">Congreso</a>
-<a href="#presupuestos" data-v="presupuestos">Presupuestos</a>
-<a href="#aprende" data-v="aprende">Aprende</a>
-<a href="#dias-anteriores" data-v="dias-anteriores">Archivo</a>
+<div class="wrap cab-in">
+<a class="marca" href="#hoy" aria-label="Monitor político, ir a hoy"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="var(--tqv)" stroke-width="4" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="var(--anv)" stroke-width="4" stroke-linecap="round"/><circle cx="17" cy="19" r="2.6" fill="var(--ink)"/></svg>Monitor político</a>
+<nav class="menu-escr" aria-label="Menú">
+<div style="display:flex;gap:6px">
+<details class="dd" id="dd-hoy"><summary id="sum-hoy">Hoy</summary><div class="dd-panel"><h3>Lo de hoy, por temas</h3><div class="temas-grid" id="menu-temas"></div></div></details>
+<details class="dd" id="dd-mas"><summary id="sum-mas">Más secciones</summary><div class="dd-panel secs"><div class="secs-lista" id="menu-secs"></div></div></details>
 </div>
 </nav>
-
-<main class="pad">
+<details class="dd-movil" id="dd-movil"><summary><span class="hamb" aria-hidden="true"><i></i><i></i><i></i></span>Menú</summary>
+<div class="panel-movil"><h3>Hoy, por temas</h3><div class="temas-grid" id="menu-temas-m"></div><h3>Más secciones</h3><div class="secs-lista" id="menu-secs-m"></div></div>
+</details>
+</div>
+</header>
 
 <section class="vista" id="v-hoy" data-titulo="Hoy">
+<div class="portada pad"><div class="wrap portada-in">
+<div id="pcab"></div>
+<svg class="ilus" viewBox="0 0 420 250" role="img" aria-label="Ilustración: la fachada del Congreso y documentos oficiales">
+<defs><linearGradient id="gsol" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--tqv)"/><stop offset="1" style="stop-color:var(--anv)"/></linearGradient></defs>
+<circle cx="280" cy="118" r="104" fill="url(#gsol)"/>
+<g fill="var(--papel)" stroke="var(--trazo)" stroke-width="4" stroke-linejoin="round">
+<path d="M196 92h168l-84-44z"/><circle cx="280" cy="77" r="9" fill="var(--tqv)"/>
+<rect x="190" y="92" width="180" height="16" rx="2"/>
+<rect x="202" y="108" width="15" height="80"/><rect x="231" y="108" width="15" height="80"/><rect x="260" y="108" width="15" height="80"/><rect x="289" y="108" width="15" height="80"/><rect x="318" y="108" width="15" height="80"/><rect x="343" y="108" width="15" height="80"/>
+<rect x="184" y="188" width="192" height="11" rx="2"/><rect x="172" y="199" width="216" height="11" rx="2"/><rect x="160" y="210" width="240" height="11" rx="2"/>
+</g>
+<g transform="rotate(8 92 136)"><rect x="52" y="78" width="88" height="114" rx="10" fill="var(--anw)" stroke="var(--trazo)" stroke-width="4"/></g>
+<g transform="rotate(-7 80 128)"><rect x="38" y="70" width="88" height="114" rx="10" fill="var(--papel)" stroke="var(--trazo)" stroke-width="4"/>
+<path d="M54 96h54M54 112h54M54 128h40M54 144h48" stroke="var(--anv)" stroke-width="5" stroke-linecap="round"/><circle cx="104" cy="164" r="10" fill="var(--tqv)"/></g>
+<g><path d="M114 20h62a14 14 0 0 1 14 14v22a14 14 0 0 1-14 14h-36l-16 14v-14h-10a14 14 0 0 1-14-14V34a14 14 0 0 1 14-14z" fill="var(--papel)" stroke="var(--trazo)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M128 45h48M128 56h30" stroke="var(--tqv)" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M392 34l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="var(--anv)"/><path d="M178 226l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="var(--tqv)"/>
+</svg>
+</div></div>
+<main class="pad">
 <div class="wrap hoy">
 <div class="h-cabeza" id="hcab"></div>
 <div class="rail">
 <div class="h-mia caja mia">
 <h2>Tu comunidad</h2>
-<label for="cc">Elígela para ver primero lo que le afecta. Se guarda en este navegador.</label>
+<p class="ayuda">Tócala en el mapa o elígela en la lista. Se guarda en este navegador.</p>
+<div id="mapa-mia"></div>
+<label for="cc" class="mute" style="font-size:14px;display:block;margin-bottom:6px">Comunidad</label>
 <select id="cc"></select>
 <div class="mia-out" id="ccout"></div>
 </div>
@@ -293,23 +354,22 @@ main{padding-block:20px 44px}
 </div>
 <div class="h-lista" id="hlista"></div>
 </div>
+</main>
 </section>
 
+<main class="otras pad">
 <section class="vista" id="v-en-marcha" data-titulo="En marcha" hidden>
 <div class="wrap">
-<h1>Lo que está en marcha</h1>
+<div class="cabeza-sec" id="cab-marcha"></div>
 <p class="intro">Lo que ya ha empezado y todavía no ha terminado, con sus próximos pasos y fechas.</p>
 <div class="dos" id="marcha"></div>
-<div class="bloque lectura">
-<h2>Calendario</h2>
-<ol class="cal" id="cal"></ol>
-</div>
+<div class="bloque lectura"><h2>Calendario</h2><ol class="cal" id="cal"></ol></div>
 </div>
 </section>
 
 <section class="vista" id="v-congreso" data-titulo="Congreso" hidden>
 <div class="wrap">
-<h1>El Congreso, escaño a escaño</h1>
+<div class="cabeza-sec" id="cab-congreso"></div>
 <p class="intro" id="hcintro"></p>
 <div class="hc-top" id="hctools"></div>
 <div class="hc-zona"><div id="hcfig"></div><div id="hcside"></div></div>
@@ -319,18 +379,17 @@ main{padding-block:20px 44px}
 
 <section class="vista" id="v-presupuestos" data-titulo="Presupuestos" hidden>
 <div class="wrap">
-<h1>Presupuestos de 2027</h1>
+<div class="cabeza-sec" id="cab-pres"></div>
 <div class="auto blk lectura"><p class="intro">Cada año, el Estado y cada comunidad necesitan aprobar sus presupuestos: cuánto pueden gastar y en qué. Si el 1 de enero no los tienen, hay prórroga y siguen con los del año anterior.</p></div>
-<p class="lectura" id="cuenta" style="margin-top:14px"></p>
-<ul class="leyenda" id="leyenda"></ul>
-<div class="tablero" id="tablero"></div>
+<div class="estado-n" id="estado-n"></div>
+<div class="pres-zona"><div id="pres-mapa"></div><div><p id="cuenta"></p><ul class="leyenda" id="leyenda" style="margin-top:14px"></ul></div></div>
 <div class="terr lectura" id="terr"></div>
 </div>
 </section>
 
 <section class="vista" id="v-aprende" data-titulo="Aprende" hidden>
 <div class="wrap">
-<h1>Entender la política</h1>
+<div class="cabeza-sec" id="cab-aprende"></div>
 <p class="intro">Quién decide cada cosa y qué significan las palabras que salen en las noticias.</p>
 <div class="bloque" style="margin-top:28px">
 <h2>Quién decide qué</h2>
@@ -352,7 +411,7 @@ main{padding-block:20px 44px}
 <div>
 <p>Lo redacta cada mañana, de lunes a sábado, una inteligencia artificial (Claude) a partir de fuentes públicas. Cada noticia enlaza a su fuente y dice de qué tipo es: <b>fuente oficial</b> si sale del BOE, de un boletín autonómico, del Gobierno o de un parlamento; <b>prensa</b> si sale de un medio de comunicación. Si un resumen y la fuente oficial no coinciden, vale la fuente oficial.</p>
 <p>Está escrito para quien no sigue la política: frases cortas, palabras corrientes y, debajo de cada noticia, qué significa en la práctica. Cuenta lo que se aprueba y lo que cambia, sin opinar. Los sábados añade un resumen de la semana.</p>
-<p>En el gráfico del Congreso los partidos se ordenan de forma aproximada de izquierda a derecha, como suelen hacerlo los medios; es solo una convención para dibujarlo.</p>
+<p>Los colores de la web, turquesa y añil, se eligieron porque no se asocian a ningún partido. En el gráfico del Congreso los partidos se ordenan de forma aproximada de izquierda a derecha, como suelen hacerlo los medios; es solo una convención para dibujarlo.</p>
 </div>
 <div>
 <h3>Fuentes</h3>
@@ -362,6 +421,7 @@ main{padding-block:20px 44px}
 <li><a href="https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/index.aspx">Referencias del Consejo de Ministros</a>.</li>
 <li><a href="https://www.congreso.es/">Congreso</a>, <a href="https://www.senado.es/">Senado</a> y parlamentos autonómicos.</li>
 <li>Prensa, solo para contexto y siempre enlazada.</li>
+<li>Mapa: Instituto Geográfico Nacional, CNIG (licencia CC BY 4.0), a través de <a href="https://github.com/martgnz/es-atlas">es-atlas</a>.</li>
 </ul>
 <p style="margin-top:12px">Puede haber errores. Si ves alguno, puedes avisar <a href="https://github.com/alpaib/monitor-politico-datos/issues">abriendo una incidencia en GitHub</a>. El código y los datos son públicos en <a href="https://github.com/alpaib/monitor-politico-datos">el mismo repositorio</a>.</p>
 </div>
@@ -370,37 +430,65 @@ main{padding-block:20px 44px}
 </div>
 </section>
 
-<section class="vista" id="v-dias-anteriores" data-titulo="Días anteriores" hidden>
+<section class="vista" id="v-archivo" data-titulo="Archivo" hidden>
 <div class="wrap lectura">
-<h1>Días anteriores</h1>
+<div class="cabeza-sec" id="cab-archivo"></div>
 <div class="buscar"><label for="q">Buscar en todas las noticias</label><input id="q" type="search" placeholder="Ej.: vivienda, Andalucía, decreto" autocomplete="off"></div>
 <div id="results"></div>
 <div id="semanas"></div>
 <div id="past" style="margin-top:20px"></div>
 </div>
 </section>
-
 </main>
 <footer class="pad"><div class="wrap">Proyecto en pruebas. Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. <a href="#metodo">Cómo se hace</a></div></footer>
 
 <script>
 (async()=>{
 /* los datos viven en docs/datos/*.json; la tarea diaria solo edita esos archivos */
-const get=n=>fetch(`datos/${n}.json`,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(n);return r.json()});
-let BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO,PENDIENTES,CONGRESO;
+const get=(n,ruta)=>fetch(ruta||`datos/${n}.json`,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(n);return r.json()});
+let BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO,PENDIENTES,CONGRESO,MAPA;
 try{
-[BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO]=await Promise.all(["barridos","presupuestos","fechas","glosario"].map(get));
-[PENDIENTES,CONGRESO]=await Promise.all(["pendientes","congreso"].map(n=>get(n).catch(()=>null)));
-}catch(e){document.getElementById("hcab").innerHTML='<h1>No se han podido cargar los datos</h1><p class="vacio">Comprueba la conexión y recarga la página.</p>';return}
+[BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO]=await Promise.all(["barridos","presupuestos","fechas","glosario"].map(n=>get(n)));
+[PENDIENTES,CONGRESO,MAPA]=await Promise.all([get("pendientes").catch(()=>null),get("congreso").catch(()=>null),get("mapa","mapa-ccaa.json").catch(()=>null)]);
+}catch(e){document.getElementById("pcab").innerHTML='<h1 class="titular">No se han podido cargar los datos</h1><p class="pista">Comprueba la conexión y recarga la página.</p>';return}
 PENDIENTES=Array.isArray(PENDIENTES)?PENDIENTES:[];CONGRESO=CONGRESO||{};
 
-const TEMAS={vivienda:"Vivienda",trabajo:"Trabajo y salarios",impuestos:"Impuestos",salud:"Salud y consumo",educacion:"Educación",pensiones:"Pensiones",transporte:"Transporte",energia:"Energía",dinero:"Dinero público",instituciones:"Elecciones e instituciones"};
+const TEMAS={vivienda:"Vivienda",trabajo:"Trabajo y salarios",impuestos:"Impuestos",pensiones:"Pensiones",salud:"Salud y consumo",educacion:"Educación",cultura:"Cultura y deporte",igualdad:"Igualdad y derechos",medioambiente:"Medio ambiente",energia:"Energía",transporte:"Transporte",justicia:"Justicia y seguridad",dinero:"Dinero público",instituciones:"Elecciones e instituciones"};
 const CCAA={andalucia:"Andalucía",aragon:"Aragón",asturias:"Asturias",baleares:"Illes Balears",canarias:"Canarias",cantabria:"Cantabria",castillalamancha:"Castilla-La Mancha",castillayleon:"Castilla y León",cataluna:"Cataluña",valenciana:"Comunitat Valenciana",extremadura:"Extremadura",galicia:"Galicia",madrid:"Comunidad de Madrid",murcia:"Región de Murcia",navarra:"Navarra",paisvasco:"País Vasco",larioja:"La Rioja"};
 const ALIAS_CC={};
 Object.entries(CCAA).forEach(([k,v])=>ALIAS_CC[v.toLocaleLowerCase("es")]=k);
 [["baleares","baleares"],["islas baleares","baleares"],["c. valenciana","valenciana"],["comunidad valenciana","valenciana"],["madrid","madrid"],["murcia","murcia"],["euskadi","paisvasco"],["principado de asturias","asturias"],["comunidad foral de navarra","navarra"]].forEach(([a,k])=>ALIAS_CC[a]=k);
 const OFICIAL=/(^|\.)(boe\.es|congreso\.es|senado\.es|gob\.es|gva\.es|juntadeandalucia\.es|gobiernodecanarias\.org|comunidad\.madrid|bocm\.es|xunta\.gal|euskadi\.eus|gencat\.cat|jcyl\.es|jccm\.es|aragon\.es|asturias\.es|caib\.es|cantabria\.es|juntaex\.es|carm\.es|borm\.es|navarra\.es|larioja\.org|parlament\.cat|corts\.es|cortsvalencianes\.es|ccyl\.es|cortesclm\.es|cortesaragon\.es|asambleamadrid\.es|jgpa\.es|parcan\.es|parlamento[a-z-]*\.(es|gal|eus|org)|legebiltzarra\.eus|asambleaex\.es|asambleamurcia\.es|parlamentib\.es|inap\.es|ine\.es)$/;
-const EST={aprobado:["Aprobado","Aprobado","s-ok"],proyecto:["En debate","En debate en su parlamento","s-pr"],elaboracion:["En preparación","En preparación por su gobierno","s-el"],prorroga:["Prorrogado","Prorrogado: sigue el del año anterior","s-po"],rechazado:["Rechazado","Rechazado por su parlamento","s-re"],sincomprobar:["Sin comprobar","Todavía sin comprobar","s-sc"]};
+const EST={aprobado:["Aprobado","Aprobado","ok"],proyecto:["En debate","En debate en su parlamento","pr"],elaboracion:["En preparación","En preparación por su gobierno","el"],prorroga:["Prorrogado","Prorrogado: sigue el del año anterior","po"],rechazado:["Rechazado","Rechazado por su parlamento","re"],sincomprobar:["Sin comprobar","Todavía sin comprobar","sc"]};
+
+/* pictogramas propios (24×24): trazo añil y relleno turquesa */
+const IC={
+vivienda:'<path d="M3 11l9-7 9 7"/><path d="M5 10v11h14V10"/><path class="b" d="M10 21v-6h4v6z"/>',
+trabajo:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2"/><path class="b" d="M3 12h18v3H3z"/>',
+impuestos:'<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><circle class="b" cx="9.5" cy="9" r="1.7"/><circle class="b" cx="14.5" cy="14" r="1.7"/><path d="M15 8l-6 7"/>',
+pensiones:'<path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9"/><path class="b" d="M9 19.6c1.2-2 4.8-2 6 0z"/>',
+salud:'<path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.2a4.2 4.2 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/><path class="b" d="M11 8.6h2v2.2h2.2v2H13V15h-2v-2.2H8.8v-2H11z"/>',
+educacion:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/><path class="b" d="M19.2 9.6h1.6v5.2l1 2.2h-3.6l1-2.2z"/>',
+cultura:'<path d="M12 3a9 9 0 1 0 0 18c1.6 0 2-1.1 1.4-2.1-.6-1 .1-2.4 1.6-2.4H18a3 3 0 0 0 3-3C21 7.4 17 3 12 3z"/><circle class="b" cx="7.6" cy="11" r="1.6"/><circle class="b" cx="11" cy="7.4" r="1.6"/><circle class="b" cx="15.6" cy="8.4" r="1.6"/>',
+igualdad:'<circle cx="12" cy="12" r="9"/><path class="b" d="M7.5 8.8h9v2.4h-9zM7.5 12.8h9v2.4h-9z"/>',
+medioambiente:'<path class="b" d="M5 19C5 10 10 5 20 5c0 10-5 15-14 15z"/><path d="M5 20c3-5 6-8 10-10"/>',
+energia:'<path class="b" d="M13.5 2L5 14h6l-1.5 8L18 10h-6z"/>',
+transporte:'<rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14M8 21v-3M16 21v-3"/><circle class="b" cx="8.6" cy="14.6" r="1.4"/><circle class="b" cx="15.4" cy="14.6" r="1.4"/>',
+justicia:'<path d="M12 4v16M7.5 20h9M4.5 7h15"/><path d="M4.5 7L2 13M4.5 7L7 13M19.5 7L17 13M19.5 7L22 13"/><path class="b" d="M2 13a2.5 2.5 0 0 0 5 0zM17 13a2.5 2.5 0 0 0 5 0z"/>',
+dinero:'<circle class="b" cx="12" cy="12" r="9.5"/><path class="w" stroke-width="2" d="M15.6 8.6a4.4 4.4 0 1 0 0 6.8M7.2 10.9h6.4M7.2 13.3h6.4"/>',
+instituciones:'<path d="M3 9.5L12 4l9 5.5z"/><path d="M5.5 10v8M9.8 10v8M14.2 10v8M18.5 10v8"/><path class="b" d="M3.5 18h17v3h-17z"/>',
+gobierno:'<path d="M4 21V10h16v11M2 21h20M9 21v-5h6v5"/><path d="M12 10V3"/><path class="b" d="M12 3h6l-1.5 2L18 7h-6z"/>',
+congreso:'<path d="M3 19a9 9 0 0 1 18 0"/><path d="M7 19a5 5 0 0 1 10 0"/><circle class="b" cx="12" cy="18" r="2"/><circle class="b" cx="4.4" cy="13" r="1.4"/><circle class="b" cx="19.6" cy="13" r="1.4"/><circle class="b" cx="12" cy="9.6" r="1.4"/>',
+ccaa:'<path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle class="b" cx="12" cy="10" r="2.6"/>',
+lupa:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path class="b" d="M9.4 12.4h2.2v2.2H9.4zM9.5 6.6h2l-.3 4.4h-1.4z"/>',
+marcha:'<path d="M4 20h16"/><path d="M6 20V10M12 20V6M18 20v-7"/><circle class="b" cx="6" cy="9" r="2"/><circle class="b" cx="12" cy="5" r="2"/><circle class="b" cx="18" cy="12" r="2"/>',
+aprende:'<path d="M3 5.5C6 4 9 4 12 6c3-2 6-2 9-.5V19c-3-1.5-6-1.5-9 .5-3-2-6-2-9-.5z"/><path d="M12 6v13.5"/><path class="b" d="M5.5 8.5c1.5-.5 3-.5 4.5.3v2c-1.5-.8-3-.8-4.5-.3zM5.5 12.5c1.5-.5 3-.5 4.5.3v2c-1.5-.8-3-.8-4.5-.3z"/>',
+archivo:'<rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v10h14V9"/><path class="b" d="M9.5 12.5h5v2h-5z"/>',
+documento:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path class="b" d="M9 11h7v2H9zM9 15h5v2H9z"/>'};
+const icono=(k,cls="")=>`<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${IC[k]||IC.documento}</svg>`;
+const SECCION_IC={"Gobierno de España":"gobierno","Congreso y Senado":"congreso","Comunidades autónomas":"ccaa","Presupuestos":"dinero","Lo que no hemos podido comprobar":"lupa"};
+const SECCIONES=[["en-marcha","En marcha","Pasos hasta el nuevo Gobierno, decretos pendientes y calendario","marcha"],["congreso","Congreso","Quién tiene cada escaño y cómo votan","congreso"],["presupuestos","Presupuestos","El Estado y las 17 comunidades, en un mapa","dinero"],["aprende","Aprende","Quién decide qué y glosario","aprende"],["archivo","Archivo","Días anteriores y buscador","archivo"]];
+
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cap=s=>String(s||"").charAt(0).toLocaleUpperCase("es")+String(s||"").slice(1);
 const okUrl=u=>/^https?:\/\//.test(u||"");
@@ -432,45 +520,75 @@ const L=(t,used)=>{const e=esc(t);if(!RX)return e;return e.replace(RX,m=>{const 
 const sorted=[...BARRIDOS].sort((a,b)=>b.fecha.localeCompare(a.fecha));
 const last=sorted[0];
 const todas=[];sorted.forEach(b=>(b.secciones||[]).forEach(s=>(s.items||[]).forEach(it=>todas.push({b,s,it}))));
-const nota=(it,u,fecha)=>{const esT=mia&&ccaaDe(it).includes(mia);
-return `<article class="nota blk${esT?" es-tuya":""}">${esT?'<span class="tuya">Tu comunidad</span>':""}<p class="que">${fecha?`<span class="dia-it">${esc(cap(corto(fecha)))}.</span> `:""}${L(it.txt,u)}</p>${it.claro?`<p class="claro"><b>Qué significa:</b> ${L(it.claro,u)}</p>`:""}${fuente(it)}</article>`};
-const grupos=b=>(b.secciones||[]).map(s=>{const u=new Set(),n=(s.items||[]).length;return `<section class="grupo"><header><h2>${esc(s.t)}</h2><span>${n} ${n===1?"noticia":"noticias"}</span></header>${(s.items||[]).map(it=>nota(it,u)).join("")}</section>`}).join("");
-const pocas=b=>{if(!(b.resumen&&b.resumen.length))return "";const u=new Set();return `<div class="pocas"><h2>En pocas palabras</h2><ul>${b.resumen.map(r=>`<li class="blk">${L(r,u)}</li>`).join("")}</ul></div>`};
 const cuentaT={};todas.forEach(x=>temasDe(x.it).forEach(t=>cuentaT[t]=(cuentaT[t]||0)+1));
+const nota=(it,u,fecha)=>{const esT=mia&&ccaaDe(it).includes(mia);const ts=temasDe(it);
+return `<article class="nota blk${esT?" es-tuya":""}"><div class="pict">${icono(ts[0]||"documento")}</div><div><p class="etq">${esT?'<span class="tuya">Tu comunidad</span>':""}${ts.map(t=>`<a class="tema" href="#tema-${t}">${esc(TEMAS[t])}</a>`).join("")}</p><p class="que">${fecha?`<span class="dia-it">${esc(cap(corto(fecha)))}.</span> `:""}${L(it.txt,u)}</p>${it.claro?`<p class="claro"><b>Qué significa:</b> ${L(it.claro,u)}</p>`:""}${fuente(it)}</div></article>`};
+const grupo=(titulo,ic,n,cuerpo,extra="")=>`<section class="grupo"><header>${icono(ic)}<h2>${esc(titulo)}</h2><span>${extra||`${n} ${n===1?"noticia":"noticias"}`}</span></header>${cuerpo}</section>`;
+const grupos=b=>(b.secciones||[]).map(s=>{const u=new Set(),its=s.items||[];return grupo(s.t,SECCION_IC[s.t]||"documento",its.length,its.map(it=>nota(it,u)).join(""))}).join("");
+const pocas=b=>{if(!(b.resumen&&b.resumen.length))return "";const u=new Set();return `<div class="pocas"><h2>En pocas palabras</h2><ul>${b.resumen.map(r=>`<li class="blk">${L(r,u)}</li>`).join("")}</ul></div>`};
 const semanaActual=()=>sorted.find(b=>b.semana&&b.semana.puntos&&b.semana.puntos.length&&(Date.parse(hoy)-Date.parse(b.fecha))/864e5<=7);
-const semanaHTML=b=>{const s=b.semana,u=new Set();return `<div class="semana"><p class="fecha">Semana del ${esc(medio(s.desde||b.fecha))} al ${esc(medio(s.hasta||b.fecha))}</p><h2 style="margin-top:4px">La semana en cinco minutos</h2>${s.titular?`<p class="blk" style="margin-top:8px;font-weight:600">${L(s.titular,u)}</p>`:""}<ol>${s.puntos.map(p=>`<li class="blk">${L(p,u)}</li>`).join("")}</ol></div>`};
+const semanaHTML=b=>{const s=b.semana,u=new Set();return `<div class="semana"><p class="fecha">Semana del ${esc(medio(s.desde||b.fecha))} al ${esc(medio(s.hasta||b.fecha))}</p><h2 style="margin-top:4px">La semana en cinco minutos</h2>${s.titular?`<p class="blk" style="margin-top:8px;font-weight:700">${L(s.titular,u)}</p>`:""}<ol>${s.puntos.map(p=>`<li class="blk">${L(p,u)}</li>`).join("")}</ol></div>`};
 
-function pintaCabeza(){
-const el=document.getElementById("hcab");
-if(!last){el.innerHTML=`<h1>Todavía no hay noticias</h1><p class="vacio">El primer resumen aparecerá aquí por la mañana.</p>`;return}
-el.innerHTML=`<p class="fecha">${esc(cap(largo(last.fecha)))}</p><div class="blk"><h1 class="titular">${L(last.titular,new Set())}</h1></div>${pocas(last)}<p class="pista">Toca las palabras <span>subrayadas</span> para ver qué significan.</p>`;
-document.getElementById("meta").textContent=`Actualizado el ${medio(last.fecha)}`;
+function pintaPortada(){
+const el=document.getElementById("pcab");
+if(!last){el.innerHTML=`<h1 class="titular">Todavía no hay noticias</h1><p class="pista">El primer resumen aparecerá aquí por la mañana.</p>`;return}
+el.innerHTML=`<p class="fecha">${esc(cap(largo(last.fecha)))}</p><div class="blk"><h1 class="titular">${L(last.titular,new Set())}</h1></div>`;
+document.getElementById("hcab").innerHTML=`${pocas(last)}<p class="pista">Toca las palabras <span>subrayadas</span> para ver qué significan.</p>`;
 }
 function pintaLista(){
 const el=document.getElementById("hlista");if(!last){el.innerHTML="";return}
 const total=(last.secciones||[]).reduce((a,s)=>a+(s.items||[]).length,0);
-const chips=`<button type="button" class="chip" data-tema="" aria-pressed="${!tema}">Todo hoy<span class="n">${total}</span></button>`+Object.keys(TEMAS).filter(t=>cuentaT[t]).map(t=>`<button type="button" class="chip" data-tema="${t}" aria-pressed="${tema===t}">${esc(TEMAS[t])}<span class="n">${cuentaT[t]}</span></button>`).join("");
+const abrir=`<button type="button" class="btn" data-abrir-temas>${tema?"Otro tema":"Ver por temas"}</button>`;
 let cuerpo;
-if(tema){const u=new Set();const h=todas.filter(x=>temasDe(x.it).includes(tema));
-cuerpo=`<section class="grupo"><header><h2>${esc(TEMAS[tema])}</h2><span>${h.length} ${h.length===1?"noticia":"noticias"} de todos los días</span></header>${h.map(x=>nota(x.it,u,x.b.fecha)).join("")}</section>`}
-else cuerpo=grupos(last);
+if(tema){
+const h=todas.filter(x=>temasDe(x.it).includes(tema));const deHoy=h.filter(x=>x.b===last),antes=h.filter(x=>x.b!==last);
+const u=new Set();
+cuerpo=`<div class="filtro-act"><p>Estás viendo: <b>${esc(TEMAS[tema])}</b></p><div style="display:flex;gap:8px;flex-wrap:wrap">${abrir}<a class="btn" style="display:inline-flex;align-items:center;text-decoration:none" href="#hoy">Todo lo de hoy</a></div></div>`
++(h.length?(deHoy.length?grupo(`${TEMAS[tema]}, hoy`,tema,deHoy.length,deHoy.map(x=>nota(x.it,u)).join("")):"")+(antes.length?grupo(`${TEMAS[tema]}, días anteriores`,"archivo",antes.length,antes.map(x=>nota(x.it,u,x.b.fecha)).join("")):"")
+:`<p class="vacio">Todavía no hay noticias de ${esc(TEMAS[tema].toLocaleLowerCase("es"))}. Aparecerán aquí en cuanto las haya.</p>`);
+}else{
+cuerpo=`<div class="filtro-act"><p>Todo lo de hoy: <b>${total} ${total===1?"noticia":"noticias"}</b></p>${abrir}</div>`+grupos(last);
+}
 const sem=semanaActual();
-el.innerHTML=`<p class="filtro-tit">Ver por temas</p><div class="filtros" role="group" aria-label="Ver por temas">${chips}</div>${cuerpo}${sem&&!tema?semanaHTML(sem):""}`;
+el.innerHTML=cuerpo+(sem&&!tema?semanaHTML(sem):"");
+}
+
+/* menús */
+function pintaMenus(){
+const temasHTML=`<a class="tlink" href="#hoy" data-menu-t="">${icono("documento")}<span>Todo lo de hoy</span></a>`+Object.keys(TEMAS).map(t=>`<a class="tlink${cuentaT[t]?"":" cero"}" href="#tema-${t}" data-menu-t="${t}">${icono(t)}<span>${esc(TEMAS[t])}</span><small>${cuentaT[t]||0}</small></a>`).join("");
+const secsHTML=SECCIONES.map(([id,t,txt,ic])=>`<a class="tlink" href="#${id}" data-menu-s="${id}">${icono(ic)}<span>${esc(t)}<small>${esc(txt)}</small></span></a>`).join("");
+document.getElementById("menu-temas").innerHTML=temasHTML;document.getElementById("menu-temas-m").innerHTML=temasHTML;
+document.getElementById("menu-secs").innerHTML=secsHTML;document.getElementById("menu-secs-m").innerHTML=secsHTML;
+}
+const cabezaSec=(id,ic,titulo)=>{document.getElementById(id).innerHTML=`${icono(ic)}<h1>${esc(titulo)}</h1>`};
+
+/* mapa de España (IGN, CC BY 4.0) */
+function mapaSVG(clase,claseDe,titulo,extraDefs=""){
+if(!MAPA)return "";const [x,y,w,h]=MAPA.vista;const r=MAPA.recuadro;
+const paths=Object.entries(MAPA.regiones).map(([k,dd])=>CCAA[k]?`<path class="r ${claseDe(k)}" data-cc="${k}" d="${dd}"><title>${esc(titulo(k))}</title></path>`:`<path class="ciudad" d="${dd}"><title>${k==="ceuta"?"Ceuta":"Melilla"} (ciudad autónoma)</title></path>`).join("");
+return `<svg class="mapa ${clase}" viewBox="${x} ${y} ${w} ${h}" role="img" aria-label="Mapa de las comunidades autónomas">${extraDefs}${r?`<rect class="inset" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}" rx="14"/>`:""}${paths}</svg>`;
+}
+const ccHoy=new Set();if(last)(last.secciones||[]).forEach(s=>(s.items||[]).forEach(it=>ccaaDe(it).forEach(c=>ccHoy.add(c))));
+function pintaMapaMia(){
+const el=document.getElementById("mapa-mia");if(!MAPA){el.innerHTML="";return}
+el.innerHTML=mapaSVG("mapa-mia",k=>(k===mia?"sel":"")+(ccHoy.has(k)?" con":""),k=>`${CCAA[k]}${ccHoy.has(k)?": tiene noticias hoy":""}`)+`<p class="mapa-ley"><span><i style="background:var(--tqv)"></i>Con noticias hoy</span>${mia?`<span><i style="background:var(--anv)"></i>Tu comunidad</span>`:""}</p>`;
 }
 
 /* tu comunidad */
 const ccSel=document.getElementById("cc"),ccOut=document.getElementById("ccout");
-ccSel.innerHTML=`<option value="">Elige tu comunidad</option>`+Object.entries(CCAA).sort((a,b)=>a[1].localeCompare(b[1],"es")).map(([k,v])=>`<option value="${k}"${k===mia?" selected":""}>${esc(v)}</option>`).join("");
+ccSel.innerHTML=`<option value="">Elige tu comunidad</option>`+Object.entries(CCAA).sort((a,b)=>a[1].localeCompare(b[1],"es")).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join("");
+ccSel.value=mia;
 function pintaMia(){
 if(!mia){ccOut.innerHTML="";return}
 const p=PRESUPUESTOS.find(x=>x.id===mia);const e=p&&(EST[p.estado]||EST.sincomprobar);
 const h=todas.filter(x=>ccaaDe(x.it).includes(mia)).slice(0,4);
 const pe=PENDIENTES.filter(x=>Array.isArray(x.ccaa)&&x.ccaa.includes(mia));
 const u=new Set();
-ccOut.innerHTML=(p?`<div class="blk"><p><span class="pill ${e[2]}">${esc(e[0])}</span></p><p style="margin-top:6px">Presupuestos de 2027. ${L(p.txt,u)}</p></div>`:"")
+ccOut.innerHTML=(p?`<div class="blk"><p><span class="pill p-${e[2]}">${esc(e[0])}</span></p><p style="margin-top:6px">Presupuestos de 2027. ${L(p.txt,u)}</p></div>`:"")
 +(pe.length?`<h3>En marcha</h3><ul>${pe.map(x=>`<li class="blk">${L(x.t,u)}${x.prevista?`, previsto el ${esc(medio(x.prevista))}`:""}</li>`).join("")}</ul>`:"")
 +`<h3>Últimas noticias</h3>`+(h.length?`<ul>${h.map(x=>`<li class="blk"><b>${esc(cap(corto(x.b.fecha)))}.</b> ${L(cap(x.it.txt.replace(/^[^:]{3,40}:\s*/,"")),u)}</li>`).join("")}</ul>`:`<p class="mute">Todavía no hay noticias de ${esc(CCAA[mia])}.</p>`);
 }
+function eligeMia(k){mia=CCAA[k]?k:"";ccSel.value=mia;store.set(mia);pintaMia();pintaMapaMia();pintaLista();pintaPresupuestos()}
 
 /* próximas fechas */
 const fs=[...FECHAS].sort((a,b)=>a.d.localeCompare(b.d));
@@ -482,12 +600,13 @@ document.getElementById("hprox").innerHTML=`<h2>Próximas fechas</h2>${prox.leng
 
 /* en marcha */
 function pintaMarcha(){
+cabezaSec("cab-marcha","marcha","Lo que está en marcha");
 const procs=PENDIENTES.filter(x=>x.tipo==="proceso"),normas=PENDIENTES.filter(x=>x.tipo!=="proceso");
 const enDebate=PRESUPUESTOS.filter(p=>p.id!=="estado"&&p.estado==="proyecto");
 const izq=procs.map(pr=>{const pasos=pr.pasos||[];const hecho=s=>s.hecho===true||(!s.aprox&&(s.h||s.d)&&(s.h||s.d)<hoy);const ia=pasos.findIndex(s=>!hecho(s));const u=new Set();
 return `<div class="blk"><h2>${esc(pr.t)}</h2>${pr.txt?`<p style="margin-top:8px">${L(pr.txt,u)}</p>`:""}<ol class="pasos">${pasos.map((s,i)=>{const h=hecho(s),cls=h?"hecho":(i===ia?"ahora":"");const cuando=s.aprox?esc(s.aprox):(s.h?`Del ${esc(corto(s.d))} al ${esc(corto(s.h))}`:esc(cap(medio(s.d))));return `<li class="${cls}"><span class="p" aria-hidden="true">${h?"✓":i+1}</span><div><b>${L(s.t,u)}</b><small>${cuando}${h?". Hecho":(i===ia?". Es el siguiente paso":"")}</small></div></li>`}).join("")}</ol>${pr.url?fuente(pr):""}</div>`}).join("");
 const der=`<div><h2>Esperan una votación</h2>${normas.length?`<ul class="espera">${normas.map(x=>{const u=new Set();return `<li class="blk"><p class="t">${L(x.t,u)}</p>${x.txt?`<p class="d">${L(x.txt,u)}</p>`:""}<div class="plazos">${x.espera?`<span>Falta: <b>${esc(x.espera)}</b></span>`:""}${x.desde?`<span>Desde el ${esc(medio(x.desde))}</span>`:""}${x.plazo?`<span>Plazo: <b>${esc(x.plazo)}</b></span>`:""}${x.limite?`<span>Hasta el <b>${esc(medio(x.limite))}</b></span>`:""}${x.prevista?`<span>Prevista el <b>${esc(medio(x.prevista))}</b></span>`:""}</div>${fuente(x)}</li>`}).join("")}</ul>`:`<p class="vacio">Ahora mismo no hay ninguna anotada.</p>`}
-${enDebate.length?`<div class="auto blk" style="margin-top:22px"><p>Además, ${enDebate.length} ${enDebate.length===1?"comunidad debate":"comunidades debaten"} sus presupuestos de 2027 en su parlamento: ${enDebate.map(p=>esc(p.nombre)).join(", ")}.</p></div>`:""}<a class="mas" href="#presupuestos">Ver los presupuestos</a></div>`;
+${enDebate.length?`<div class="auto blk" style="margin-top:22px"><p>Además, ${enDebate.length} ${enDebate.length===1?"comunidad debate":"comunidades debaten"} sus presupuestos de 2027 en su parlamento: ${enDebate.map(p=>esc(p.nombre)).join(", ")}.</p></div>`:""}<a class="mas" href="#presupuestos">Ver los presupuestos en el mapa</a></div>`;
 document.getElementById("marcha").innerHTML=(izq||"<div></div>")+der;
 document.getElementById("cal").innerHTML=fs.map(f=>{const fin=f.h||f.d;const cls=fin<hoy?"pasado":(f.d<=hoy&&hoy<=fin?"hoyes":"");return `<li class="${cls}"><time datetime="${esc(f.d)}">${esc(etiquetaF(f))}</time><div class="blk"><b>${esc(f.t)}</b><p>${L(f.txt,new Set())}</p></div></li>`}).join("");
 }
@@ -504,6 +623,7 @@ let vista="comp";const sel=new Set();
 const hcFig=document.getElementById("hcfig"),hcSide=document.getElementById("hcside"),hcTools=document.getElementById("hctools"),hcNote=document.getElementById("hcnote");
 const MAYORIA=COMP?Math.floor((COMP.total||350)/2)+1:176;
 function pintaCongreso(){
+cabezaSec("cab-congreso","congreso","El Congreso, escaño a escaño");
 if(!COMP){hcFig.innerHTML=`<p class="vacio">Sin datos todavía.</p>`;return}
 const total=COMP.total||350;
 hcTools.innerHTML=VOTOS.length?`<button type="button" class="btn" data-vista="comp" aria-pressed="${vista==="comp"}">Quién tiene cada escaño</button><select id="vsel" aria-label="Ver una votación"><option value="">Ver una votación</option>${VOTOS.map((v,i)=>`<option value="${i}"${vista==="v"+i?" selected":""}>${esc(cap(corto(v.fecha)))}: ${esc(v.t)}</option>`).join("")}</select>`:"";
@@ -520,7 +640,7 @@ const bloques=[];const tot={si:0,no:0,ab:0,nv:0};
 gs.forEach(g=>{const nom=(GN[g.g]&&GN[g.g].nombre)||g.g;[["si","v-si","sí"],["ab","v-ab","abstención"],["no","v-no","no"],["nv","v-nv","no vota"]].forEach(([k,cls,lab])=>{const x=+g[k]||0;tot[k]+=x;if(x)bloques.push({k:g.g,n:x,cls,label:`${nom}: ${x} ${lab}`})})});
 hcFig.innerHTML=hemiciclo(bloques,total,`Votación: ${v.t}. Sí ${tot.si}, no ${tot.no}, abstención ${tot.ab}, no votan ${tot.nv}`,MAYORIA);
 const u=new Set();
-hcSide.innerHTML=`<div class="suma blk"><p class="cifra ${v.resultado==="rechazado"?"":"si"}">${v.resultado==="rechazado"?"Rechazado":"Aprobado"}</p><p><b>${tot.si}</b> sí, <b>${tot.no}</b> no, <b>${tot.ab}</b> abstenciones${tot.nv?`, <b>${tot.nv}</b> no votan`:""}.</p><p style="margin-top:10px;font-weight:700">${L(v.t,u)}</p>${v.txt?`<p>${L(v.txt,u)}</p>`:""}${v.claro?`<p style="margin-top:10px;background:var(--wash);border-radius:10px;padding:10px 14px"><b style="color:var(--acc)">Qué significa:</b> ${L(v.claro,u)}</p>`:""}</div><ul class="vkey"><li><i style="background:var(--acc)"></i>Sí</li><li><i style="background:var(--soft)"></i>Abstención</li><li><i style="background:var(--ink)"></i>No</li><li><i style="border:1.5px solid var(--mute)"></i>No vota</li></ul><ul class="glist">${gs.map(g=>{const nom=(GN[g.g]&&GN[g.g].nombre)||g.g;return `<li><button type="button" data-g="${esc(g.g)}" aria-pressed="${sel.has(g.g)}"><i style="--c:${esc((GN[g.g]&&GN[g.g].color)||"var(--mute)")}"></i><span>${esc(nom)}<small>${[+g.si?`${g.si} sí`:"",+g.ab?`${g.ab} abstención`:"",+g.no?`${g.no} no`:"",+g.nv?`${g.nv} no votan`:""].filter(Boolean).join(", ")}</small></span><b>${(+g.si||0)+(+g.no||0)+(+g.ab||0)+(+g.nv||0)}</b></button></li>`}).join("")}</ul>`;
+hcSide.innerHTML=`<div class="suma blk"><p class="cifra ${v.resultado==="rechazado"?"":"si"}">${v.resultado==="rechazado"?"Rechazado":"Aprobado"}</p><p><b>${tot.si}</b> sí, <b>${tot.no}</b> no, <b>${tot.ab}</b> abstenciones${tot.nv?`, <b>${tot.nv}</b> no votan`:""}.</p><p style="margin-top:10px;font-weight:700">${L(v.t,u)}</p>${v.txt?`<p>${L(v.txt,u)}</p>`:""}${v.claro?`<p class="claro"><b>Qué significa:</b> ${L(v.claro,u)}</p>`:""}</div><ul class="vkey"><li><i style="background:var(--tqv)"></i>Sí</li><li><i style="background:color-mix(in srgb,var(--anv) 40%,var(--bg))"></i>Abstención</li><li><i style="background:var(--ink)"></i>No</li><li><i style="border:1.5px solid var(--mute)"></i>No vota</li></ul><ul class="glist">${gs.map(g=>{const nom=(GN[g.g]&&GN[g.g].nombre)||g.g;return `<li><button type="button" data-g="${esc(g.g)}" aria-pressed="${sel.has(g.g)}"><i style="--c:${esc((GN[g.g]&&GN[g.g].color)||"var(--mute)")}"></i><span>${esc(nom)}<small>${[+g.si?`${g.si} sí`:"",+g.ab?`${g.ab} abstención`:"",+g.no?`${g.no} no`:"",+g.nv?`${g.nv} no votan`:""].filter(Boolean).join(", ")}</small></span><b>${(+g.si||0)+(+g.no||0)+(+g.ab||0)+(+g.nv||0)}</b></button></li>`}).join("")}</ul>`;
 hcNote.innerHTML=`Fuente: ${enlace(v.src,v.url)}. Dentro de cada partido los puntos van en este orden: sí, abstención, no y no vota.`;
 }
 marcaSel();
@@ -533,13 +653,18 @@ function marcaSel(){const svg=hcFig.querySelector("svg");if(!svg)return;svg.clas
 
 /* presupuestos */
 function pintaPresupuestos(){
+cabezaSec("cab-pres","dinero","Presupuestos de 2027");
 const n={};PRESUPUESTOS.forEach(p=>n[p.estado]=(n[p.estado]||0)+1);
 const cc=PRESUPUESTOS.filter(p=>p.id!=="estado");const c=k=>cc.filter(p=>p.estado===k).length;const sinC=c("sincomprobar");
 const parts=[[c("aprobado"),"ya los tienen aprobados"],[c("proyecto"),"los debaten en su parlamento"],[c("elaboracion"),"todavía los preparan"],[c("prorroga"),"seguirán con los del año anterior"],[c("rechazado"),"los han visto rechazados"]].filter(x=>x[0]).map(x=>`${x[0]} ${x[1]}`);const txt=parts.length>1?parts.slice(0,-1).join(", ")+" y "+parts.at(-1):(parts[0]||"");
-document.getElementById("cuenta").innerHTML=(txt?`De las 17 comunidades, <b>${esc(txt)}</b>.`:"")+(sinC?` Faltan ${sinC} por comprobar.`:"");
-document.getElementById("leyenda").innerHTML=Object.entries(EST).filter(([k])=>n[k]).map(([k,e])=>`<li><i class="${e[2]}"></i>${esc(e[1])}: ${n[k]}</li>`).join("");
-document.getElementById("tablero").innerHTML=PRESUPUESTOS.map(p=>{const e=EST[p.estado]||EST.sincomprobar;return `<a class="tile ${e[2]}${p.id==="estado"?" estado":""}${p.id===mia?" tuya-t":""}" href="#p-${esc(p.id)}"${p.id===mia?` aria-label="${esc(p.nombre)}, tu comunidad: ${esc(e[0])}"`:""}>${esc(p.nombre)}<small>${esc(e[0])}</small></a>`}).join("");
-document.getElementById("terr").innerHTML=PRESUPUESTOS.map(p=>{const e=EST[p.estado]||EST.sincomprobar;return `<details id="p-${esc(p.id)}"><summary>${esc(p.nombre)}<span class="pill ${e[2]}">${esc(e[0])}</span></summary><div class="cuerpo blk"><p>${L(p.txt,new Set())}</p>${p.url?fuente(p):""}<p class="fuente">Comprobado el ${esc(medio(p.act))}</p></div></details>`}).join("");
+document.getElementById("cuenta").innerHTML=(txt?`De las 17 comunidades, <b>${esc(txt)}</b>.`:"")+(sinC?` Faltan ${sinC} por comprobar.`:"")+` Toca una comunidad en el mapa para ver el detalle.`;
+const est=PRESUPUESTOS.find(p=>p.id==="estado");
+if(est){const e=EST[est.estado]||EST.sincomprobar;const u=new Set();document.getElementById("estado-n").innerHTML=`<b>Estado</b><span class="pill p-${e[2]}">${esc(e[0])}</span><span class="blk" style="flex:1 1 300px">${L(est.txt,u)}</span>`}
+const cnt={};cc.forEach(p=>cnt[p.estado]=(cnt[p.estado]||0)+1);
+document.getElementById("leyenda").innerHTML=Object.entries(EST).filter(([k])=>cnt[k]).map(([k,e])=>`<li><i class="l-${e[2]}"></i>${esc(e[1])}: <b>${cnt[k]}</b></li>`).join("");
+const porId=Object.fromEntries(cc.map(p=>[p.id,p]));
+document.getElementById("pres-mapa").innerHTML=mapaSVG("pres-mapa",k=>{const p=porId[k];const e=p?(EST[p.estado]||EST.sincomprobar):EST.sincomprobar;return `m-${e[2]}${k===mia?" sel":""}`},k=>{const p=porId[k];return `${CCAA[k]}: ${p?(EST[p.estado]||EST.sincomprobar)[0]:"sin datos"}`},`<defs><pattern id="rayas" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="var(--bg)"/><rect width="4" height="10" fill="var(--mute)"/></pattern></defs>`);
+document.getElementById("terr").innerHTML=PRESUPUESTOS.filter(p=>p.id!=="estado").sort((a,b)=>a.nombre.localeCompare(b.nombre,"es")).map(p=>{const e=EST[p.estado]||EST.sincomprobar;return `<details id="p-${esc(p.id)}"${p.id===mia?' class="tuya-d"':""}><summary>${esc(p.nombre)}${p.id===mia?" (tu comunidad)":""}<span class="pill p-${e[2]}">${esc(e[0])}</span></summary><div class="cuerpo blk"><p>${L(p.txt,new Set())}</p>${p.url?fuente(p):""}<p class="fuente">Comprobado el ${esc(medio(p.act))}</p></div></details>`}).join("");
 }
 
 /* aprende */
@@ -551,45 +676,56 @@ const gruposG=[...new Set([...ORDEN,...lista.map(g=>g.g||"Otros")])].filter(k=>l
 document.getElementById("gloss").innerHTML=gruposG.length?gruposG.map(k=>`<div><h3>${esc(k)}</h3><dl>${lista.filter(g=>(g.g||"Otros")===k).sort((a,b)=>a.t.localeCompare(b.t,"es",{sensitivity:"base"})).map(g=>`<div class="gterm" id="g-${esc(g.id)}"><dt>${esc(cap(g.t))}</dt><dd>${esc(g.def)}</dd></div>`).join("")}</dl></div>`).join(""):`<p class="vacio">No hay ninguna palabra con «${esc(filtro)}». Prueba con otra.</p>`;
 }
 
-/* días anteriores */
-const past=sorted.slice(1);
-const pastEl=document.getElementById("past");
+/* archivo */
+function pintaArchivo(){
+cabezaSec("cab-archivo","archivo","Archivo");cabezaSec("cab-aprende","aprende","Entender la política");
+const past=sorted.slice(1);const pastEl=document.getElementById("past");
 pastEl.innerHTML=past.length?past.map(b=>`<details class="dia"><summary>${esc(cap(largo(b.fecha)))}<span>${esc(b.titular)}</span></summary>${pocas(b)}${grupos(b)}</details>`).join(""):`<p class="vacio">Hoy es el primer día del monitor. Los siguientes se irán guardando aquí.</p>`;
 const sems=sorted.filter(b=>b.semana&&b.semana.puntos&&b.semana.puntos.length);
 document.getElementById("semanas").innerHTML=sems.length?`<h2 style="margin-top:28px">Resúmenes de la semana</h2>${sems.map(semanaHTML).join("")}`:"";
+}
 const q=document.getElementById("q"),res=document.getElementById("results");
 const hl=(t,w)=>{const e=esc(t);if(!w)return e;const k=esc(w).replace(/[.*+?^${}()|[\]\\]/g,"\\$&");return e.replace(new RegExp(k,"gi"),m=>`<mark>${m}</mark>`)};
-q.addEventListener("input",()=>{const w=q.value.trim();if(w.length<3){res.innerHTML="";pastEl.hidden=false;return}
+q.addEventListener("input",()=>{const w=q.value.trim();const pastEl=document.getElementById("past");if(w.length<3){res.innerHTML="";pastEl.hidden=false;return}
 const lw=w.toLocaleLowerCase("es");const hits=todas.filter(({s,it})=>[it.txt,it.claro,s.t,it.src].join(" ").toLocaleLowerCase("es").includes(lw));
 pastEl.hidden=true;
-res.innerHTML=hits.length?`<section class="grupo"><header><h2>Resultados</h2><span>${hits.length}</span></header>${hits.map(h=>`<article class="nota"><p class="que"><span class="dia-it">${esc(cap(corto(h.b.fecha)))}.</span> ${hl(h.it.txt,w)}</p>${h.it.claro?`<p class="claro"><b>Qué significa:</b> ${hl(h.it.claro,w)}</p>`:""}${fuente(h.it)}</article>`).join("")}</section>`:`<p class="vacio">No hay noticias con «${esc(w)}». Prueba con otra palabra.</p>`});
+res.innerHTML=hits.length?grupo("Resultados","lupa",hits.length,hits.map(h=>`<article class="nota"><div class="pict">${icono(temasDe(h.it)[0]||"documento")}</div><div><p class="que"><span class="dia-it">${esc(cap(corto(h.b.fecha)))}.</span> ${hl(h.it.txt,w)}</p>${h.it.claro?`<p class="claro"><b>Qué significa:</b> ${hl(h.it.claro,w)}</p>`:""}${fuente(h.it)}</div></article>`).join("")):`<p class="vacio">No hay noticias con «${esc(w)}». Prueba con otra palabra.</p>`});
 
 /* textos fijos con términos del glosario */
 document.querySelectorAll(".auto").forEach(el=>{const u=new Set();el.querySelectorAll("p:not(.who)").forEach(p=>{if(!p.querySelector("a"))p.innerHTML=L(p.textContent,u)})});
 
-/* navegación por pestañas */
-const VISTAS=["hoy","en-marcha","congreso","presupuestos","aprende","dias-anteriores"];
+/* navegación */
+const VISTAS=["hoy","en-marcha","congreso","presupuestos","aprende","archivo"];
+const cierraMenus=()=>document.querySelectorAll("details.dd[open],details.dd-movil[open]").forEach(x=>x.open=false);
 function ir(){
-const h=decodeURIComponent(location.hash.slice(1));
-let v=VISTAS.includes(h)?h:"hoy",destino=null;
+let h=decodeURIComponent(location.hash.slice(1));if(h==="dias-anteriores")h="archivo";
+let v=VISTAS.includes(h)?h:"hoy",destino=null,t="";
+if(h.startsWith("tema-")&&TEMAS[h.slice(5)]){v="hoy";t=h.slice(5)}
 if(h.startsWith("g-")||h==="glosario"||h==="metodo"){v="aprende";destino=h}
 else if(h.startsWith("p-")){v="presupuestos";destino=h}
+if(v==="hoy"&&t!==tema){tema=t;pintaLista()}
 VISTAS.forEach(x=>{document.getElementById("v-"+x).hidden=x!==v});
-document.querySelectorAll(".tabs a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
-const act=document.querySelector(`.tabs a[data-v="${v}"]`);if(act)act.scrollIntoView({block:"nearest",inline:"nearest"});
-document.title=v==="hoy"?"Monitor político":`${document.getElementById("v-"+v).dataset.titulo}: Monitor político`;
+document.querySelector("main.otras").hidden=v==="hoy";
+document.getElementById("sum-hoy").classList.toggle("activo",v==="hoy");document.getElementById("sum-mas").classList.toggle("activo",v!=="hoy");
+document.querySelectorAll("[data-menu-t]").forEach(a=>{if(v==="hoy"&&a.dataset.menuT===tema)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+document.querySelectorAll("[data-menu-s]").forEach(a=>{if(a.dataset.menuS===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+document.title=v==="hoy"?(tema?`${TEMAS[tema]}: Monitor político`:"Monitor político"):`${document.getElementById("v-"+v).dataset.titulo}: Monitor político`;
 document.querySelectorAll(".gterm.marcado").forEach(x=>x.classList.remove("marcado"));
+cierraMenus();
 if(destino){
 if(destino.startsWith("g-")&&!document.getElementById(destino)){document.getElementById("gq").value="";pintaGlosario()}
 const el=document.getElementById(destino);
 if(el){if(el.tagName==="DETAILS")el.open=true;if(el.classList.contains("gterm"))el.classList.add("marcado");requestAnimationFrame(()=>el.scrollIntoView({block:"start"}))}
-}else window.scrollTo(0,0);
+}else if(v==="hoy"&&tema){requestAnimationFrame(()=>document.getElementById("hlista").scrollIntoView({block:"start"}))}
+else window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",ir);
 
 /* interacción */
-document.addEventListener("keydown",e=>{if(e.key===" "&&e.target.matches&&e.target.matches("a.term")){e.preventDefault();e.target.click()}});
+document.addEventListener("keydown",e=>{if(e.key===" "&&e.target.matches&&e.target.matches("a.term")){e.preventDefault();e.target.click()}if(e.key==="Escape")cierraMenus()});
+document.addEventListener("toggle",e=>{if(e.target.matches&&e.target.matches("details.dd")&&e.target.open)document.querySelectorAll("details.dd[open]").forEach(x=>{if(x!==e.target)x.open=false})},true);
 document.addEventListener("click",e=>{
+if(!e.target.closest("details.dd,details.dd-movil"))cierraMenus();
 const b=e.target.closest("a.term");
 if(b){const g=GBY[b.dataset.g],host=b.closest(".blk");if(!g||!host)return;e.preventDefault();
 const open=b.getAttribute("aria-expanded")==="true";
@@ -599,8 +735,9 @@ if(open)return;
 const box=document.createElement("div");box.className="def";box.setAttribute("role","note");
 box.innerHTML=`<b>${esc(cap(g.t))}.</b> ${esc(g.def)} <a href="#g-${esc(g.id)}">Ver en el glosario</a>`;
 host.appendChild(box);b.setAttribute("aria-expanded","true");return}
-const t=e.target.closest("[data-tema]");
-if(t){tema=t.dataset.tema;pintaLista();return}
+if(e.target.closest("[data-abrir-temas]")){e.stopPropagation();const movil=matchMedia("(max-width:900px)").matches;window.scrollTo({top:0});const dd=document.getElementById(movil?"dd-movil":"dd-hoy");setTimeout(()=>{dd.open=true},0);return}
+const reg=e.target.closest(".mapa path.r");
+if(reg){const k=reg.dataset.cc;if(reg.closest(".mapa-mia"))eligeMia(k===mia?"":k);else{location.hash="p-"+k}return}
 if(e.target.closest("[data-limpiar]")){sel.clear();marcaSel();return}
 const vb=e.target.closest("[data-vista]");
 if(vb){vista=vb.dataset.vista;sel.clear();pintaCongreso();return}
@@ -608,12 +745,12 @@ const gb=e.target.closest("button[data-g]")||e.target.closest(".hc g");
 if(gb){const k=gb.dataset.g||gb.dataset.k;sel.has(k)?sel.delete(k):sel.add(k);marcaSel();return}
 });
 document.addEventListener("change",e=>{
-if(e.target===ccSel){mia=ccSel.value;store.set(mia);pintaMia();pintaLista();pintaPresupuestos();return}
+if(e.target===ccSel){eligeMia(ccSel.value);return}
 if(e.target.id==="vsel"){vista=e.target.value===""?"comp":"v"+e.target.value;sel.clear();pintaCongreso()}
 });
 document.getElementById("gq").addEventListener("input",e=>pintaGlosario(e.target.value));
 
-pintaCabeza();pintaLista();pintaMia();pintaProx();pintaMarcha();pintaCongreso();pintaPresupuestos();pintaGlosario();
+pintaMenus();pintaPortada();pintaLista();pintaMapaMia();pintaMia();pintaProx();pintaMarcha();pintaCongreso();pintaPresupuestos();pintaGlosario();pintaArchivo();
 ir();
 })();
 </script>
