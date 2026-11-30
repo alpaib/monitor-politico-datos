@@ -6,6 +6,7 @@
 <title>Monitor político</title>
 <meta name="description" content="Lo que deciden cada día el Gobierno, el Congreso y el Senado y las comunidades autónomas, contado sin jerga y con enlace a la fuente de cada dato.">
 <meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 34 22%22%3E%3Cpath d=%22M3 20a14 14 0 0 1 28 0%22 fill=%22none%22 stroke=%22%2313a89e%22 stroke-width=%224%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M9 20a8 8 0 0 1 16 0%22 fill=%22none%22 stroke=%22%234c4acf%22 stroke-width=%224%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap" rel="stylesheet">
@@ -297,13 +298,101 @@ dd{margin:4px 0 0;max-width:62ch}
 mark{background:color-mix(in srgb,var(--tqv) 30%,var(--bg));color:inherit;border-radius:2px}
 footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;color:var(--mute)}
 
+/* gobiernos */
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.gob-zona{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:24px 52px;align-items:start;margin-top:18px}
+.gmapa path.g{cursor:pointer}
+.gmapa path.nd{fill:var(--vacioMapa);cursor:default}
+.gmapa.prov path{stroke-width:1.2}
+.gmapa path.peq{stroke:var(--c);stroke-width:7}
+.gmapa path.on{stroke:var(--ink);stroke-width:4}
+.gmapa path.g:focus-visible{outline:none;stroke:var(--anv);stroke-width:5}
+.gcifra{font-size:20px;line-height:1.4}
+.gbloque{margin-top:24px}
+.gbloque h3{font-size:16px;margin-bottom:8px}
+.pbar{display:flex;gap:2px;height:24px;border-radius:7px;overflow:hidden}
+.pbar span{background:var(--c);min-width:3px}
+.pley{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px;font-size:16px}
+.pley li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:10px;align-items:center}
+.pley i{width:14px;height:14px;border-radius:4px;background:var(--c)}
+.pley b,.hbar b{font-variant-numeric:tabular-nums}
+.hbar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:15px;margin-top:7px}
+.hbar .t{height:12px;border-radius:6px;background:var(--panel);overflow:hidden}
+.hbar .t i{display:block;height:100%;background:var(--c);border-radius:6px}
+.hbar b{text-align:right}
+.pie-g{font-size:14px;color:var(--mute);margin-top:8px}
+.formas{display:grid;gap:8px}
+.formas div{padding:10px 14px;border-radius:12px;background:var(--panel);font-size:15px}
+.formas b{display:block;font-size:16px}
+.gley{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute);margin:8px 0 0}
+.gley span{display:inline-flex;align-items:center;gap:6px}
+.gley i{width:18px;height:12px;border-radius:3px;display:inline-block;background:var(--c)}
+.gley .sw-ma{background:var(--mute)}
+.gley .sw-co{background:repeating-linear-gradient(135deg,var(--mute) 0 3px,var(--vacioMapa) 3px 6px)}
+.gley .sw-mi{background:color-mix(in srgb,var(--mute) 40%,var(--bg))}
+.gterr summary{justify-content:flex-start}
+.gsw{width:14px;height:14px;border-radius:4px;background:var(--c);flex:none}
+.gn{margin-right:auto}
+.gn small{display:block;font-weight:400;font-size:15px;color:var(--mute)}
+.pill.f-ma{background:var(--ink);color:var(--bg)}.pill.f-co{border:1.5px solid var(--ink)}.pill.f-mi{border:1.5px dashed var(--mute);color:var(--mute)}
+.gterr .cuerpo p+p{margin-top:8px}
+.esc{margin:16px 0 14px}
+.ebar{position:relative;display:flex;gap:2px;height:28px}
+.ebar span{background:var(--c);opacity:.32}
+.ebar span.gob{opacity:1}
+.ebar span:first-child{border-radius:6px 0 0 6px}.ebar span:last-of-type{border-radius:0 6px 6px 0}
+.ebar .may{position:absolute;top:-7px;bottom:-7px;border-left:2.5px dashed var(--ink)}
+.eley{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px}
+.eley li{display:flex;align-items:center;gap:6px;color:var(--mute)}
+.eley i{width:12px;height:12px;border-radius:3px;background:var(--c);opacity:.4}
+.eley li.gob{color:var(--ink);font-weight:700}
+.eley li.gob i{opacity:1}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 36px;margin-top:18px}
+.pgrid h3{font-size:16px;padding-bottom:6px;border-bottom:2px solid var(--rule)}
+.pgrid ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:5px;font-size:15px}
+.pgrid li{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:8px;align-items:center}
+.pgrid li i{width:12px;height:12px;border-radius:3px;background:var(--c)}
+.pgrid li.cl i{background:color-mix(in srgb,var(--c) 45%,var(--bg))}
+.pgrid li.cl{color:var(--mute)}
+.pgrid li b{font-weight:700;text-align:right}
+.ginfo{margin-top:16px;padding:12px 14px;border-radius:12px;background:var(--anw);font-size:16px}
+.ginfo p+p{margin-top:4px}
+.comp{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}
+.comp th,.comp td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--rule)}
+.comp thead th{font-size:14px;color:var(--mute);font-weight:700}
+.comp tbody th{font-weight:800;width:14%}
+.comp td.cc{background:var(--tqw)}
+.comp thead th.cc{color:var(--tq)}
+.ojo{margin-top:28px;padding:16px 18px;border-radius:16px;border-left:5px solid var(--anv);background:var(--anw);max-width:820px}
+.ojo h3{margin-bottom:6px}
+
+/* bulos */
+.criterio{font-size:15px;color:var(--mute);max-width:760px;margin-top:12px}
+.bulos{display:grid;gap:16px;margin-top:18px;max-width:900px}
+.bulo{border:1px solid var(--rule);border-radius:18px;padding:18px 20px 20px;background:var(--bg)}
+.bulo header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bulo time{font-size:15px;color:var(--mute)}
+.ver{font-size:14px;font-weight:800;padding:2px 10px;border-radius:99px;background:var(--ink);color:var(--bg)}
+.ver.v-enganoso{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.ver.v-sinpruebas{background:none;color:var(--mute);border:1.5px dashed var(--mute)}
+.circula{margin-top:12px;font-size:18px;line-height:1.45;padding:12px 16px;border-radius:12px;background:var(--panel);border-left:5px solid var(--ink)}
+.circula b{display:block;font-size:14px;color:var(--mute);margin-bottom:2px}
+.bulo-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 28px;margin-top:16px;font-size:16px}
+.bulo-g h3{font-size:16px;color:var(--an);margin-bottom:4px}
+.bulo .pista{margin-top:16px}
+.guia{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:1000px}
+.guia li{background:var(--panel);border-radius:14px;padding:14px 16px;font-size:16px}
+.guia b{display:block;margin-bottom:4px;font-size:17px}
+
 @media(max-width:900px){
 .menu-escr{display:none}
 .btn-menu{display:flex}
 .portada-in{grid-template-columns:minmax(0,1fr)}
 .hoy{grid-template-columns:minmax(0,1fr);grid-template-areas:"lista" "mia" "prox";gap:28px}
 .rail{display:contents}.h-mia{grid-area:mia}.h-prox{grid-area:prox}
-.dos,.hc-zona,.metodo,.gcols,.pres-zona{grid-template-columns:minmax(0,1fr)}
+.dos,.hc-zona,.metodo,.gcols,.pres-zona,.gob-zona{grid-template-columns:minmax(0,1fr)}
+.pgrid,.guia{grid-template-columns:repeat(2,minmax(0,1fr))}
+.comp thead{display:none}.comp,.comp tbody,.comp tr,.comp th,.comp td{display:block}.comp tr{padding:10px 0;border-bottom:1px solid var(--rule)}.comp th,.comp td{border:0;padding:4px 10px}.comp tbody th{width:auto;padding-left:0;font-size:17px}.comp td::before{content:attr(data-l);display:block;font-size:13px;font-weight:700;color:var(--mute)}.comp td.cc{border-radius:8px}
 .cards{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:560px){
@@ -327,6 +416,11 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 .glist small{display:none}
 .glist button{padding:8px 4px;gap:8px;font-size:15px}
 .cal li{grid-template-columns:5.6em minmax(0,1fr)}
+.pgrid,.guia,.bulo-g{grid-template-columns:minmax(0,1fr)}
+.bulo{padding:16px}
+.circula{font-size:17px}
+.hbar{grid-template-columns:6.8em minmax(0,1fr) 3.2em}
+.gcifra{font-size:18px}
 }
 @media(prefers-reduced-motion:reduce){.hc circle,.mapa path{transition:none}}
 </style>
@@ -399,6 +493,47 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 </div>
 </section>
 
+<section class="vista" id="v-gobiernos" data-titulo="Gobiernos" hidden>
+<div class="wrap">
+<div class="cabeza-sec" id="cab-gob"></div>
+<div class="auto blk lectura"><p class="intro">La sanidad, la educación, los servicios sociales y la vivienda dependen sobre todo de las comunidades autónomas. Aquí ves quién gobierna cada una, con quién y cuánta gente vive allí.</p></div>
+<div class="seg" role="group" aria-label="Qué gobiernos ver"><button type="button" class="btn" data-gnivel="ccaa" aria-pressed="true">Comunidades</button><button type="button" class="btn" data-gnivel="prov" aria-pressed="false">Provincias e islas</button></div>
+<div class="gob-zona"><div id="gob-mapa"></div><div id="gob-resumen"></div></div>
+<div id="gob-lista"></div>
+<div class="bloque" id="niveles">
+<h2>Quién se ocupa de cada cosa</h2>
+<div class="auto blk lectura"><p class="intro">Antes de culpar a un gobierno, conviene saber a quién le toca. Resaltado, lo que depende de las comunidades.</p></div>
+<table class="comp">
+<thead><tr><th>Tema</th><th>Gobierno de España</th><th class="cc">Comunidad autónoma</th><th>Ayuntamiento</th></tr></thead>
+<tbody>
+<tr><th>Sanidad</th><td data-l="Gobierno de España">Leyes básicas, medicamentos y formación de médicos (MIR)</td><td class="cc" data-l="Comunidad autónoma">Hospitales, centros de salud, plantillas y listas de espera</td><td data-l="Ayuntamiento">Salubridad del municipio</td></tr>
+<tr><th>Educación</th><td data-l="Gobierno de España">Leyes básicas, títulos y becas</td><td class="cc" data-l="Comunidad autónoma">Colegios e institutos, profesorado y conciertos</td><td data-l="Ayuntamiento">Mantenimiento de colegios de infantil y primaria, escuelas infantiles</td></tr>
+<tr><th>Vivienda</th><td data-l="Gobierno de España">Ley de alquileres, ley de vivienda y ayudas estatales</td><td class="cc" data-l="Comunidad autónoma">Vivienda protegida, zonas tensionadas y parque público</td><td data-l="Ayuntamiento">Urbanismo, licencias y suelo</td></tr>
+<tr><th>Servicios sociales y dependencia</th><td data-l="Gobierno de España">Ley de dependencia y financiación mínima</td><td class="cc" data-l="Comunidad autónoma">Valoración, ayudas y residencias</td><td data-l="Ayuntamiento">Atención social básica y ayuda a domicilio</td></tr>
+<tr><th>Empleo</th><td data-l="Gobierno de España">Ley laboral, salario mínimo y prestación por desempleo</td><td class="cc" data-l="Comunidad autónoma">Oficinas de empleo y formación</td><td data-l="Ayuntamiento">Planes de empleo locales</td></tr>
+<tr><th>Impuestos</th><td data-l="Gobierno de España">IVA, Sociedades y la mitad del IRPF</td><td class="cc" data-l="Comunidad autónoma">Su parte del IRPF, Patrimonio, Sucesiones y Transmisiones</td><td data-l="Ayuntamiento">IBI, vehículos y plusvalía</td></tr>
+<tr><th>Pensiones</th><td data-l="Gobierno de España">Pensiones contributivas e Ingreso Mínimo Vital</td><td class="cc" data-l="Comunidad autónoma">Pensiones no contributivas y sus propias rentas mínimas</td><td data-l="Ayuntamiento">Ninguna</td></tr>
+<tr><th>Seguridad</th><td data-l="Gobierno de España">Policía Nacional y Guardia Civil</td><td class="cc" data-l="Comunidad autónoma">Policía propia en el País Vasco, Cataluña, Navarra y Canarias</td><td data-l="Ayuntamiento">Policía local</td></tr>
+<tr><th>Justicia</th><td data-l="Gobierno de España">Leyes, jueces y Fiscalía</td><td class="cc" data-l="Comunidad autónoma">Edificios, medios y personal de los juzgados, en la mayoría</td><td data-l="Ayuntamiento">Ninguna</td></tr>
+</tbody></table>
+<div class="auto blk lectura"><p style="margin-top:14px">Las diputaciones provinciales, y en las islas los cabildos y los consells, ayudan sobre todo a los pueblos de menos de 20.000 habitantes: obras, carreteras provinciales, agua, basuras o bomberos. En el País Vasco, las diputaciones forales además recaudan los impuestos.</p></div>
+</div>
+<div class="ojo auto blk"><h3>Ojo al comparar</h3><p>Que un servicio funcione mejor o peor no depende solo de quién gobierna hoy. También influyen el dinero que recibe cada comunidad, porque el sistema de financiación no da lo mismo por habitante a todas; lo que cuesta atender a su población, más cara si es mayor o vive repartida en pueblos pequeños; las decisiones de gobiernos anteriores, y la economía. Para comparar con justicia hay que mirar datos de cada servicio durante varios años.</p></div>
+<p class="nota-pie" id="gob-nota"></p>
+</div>
+</section>
+
+<section class="vista" id="v-bulos" data-titulo="Bulos" hidden>
+<div class="wrap">
+<div class="cabeza-sec" id="cab-bulos"></div>
+<p class="intro">Mensajes falsos o engañosos que circulan, por qué no son ciertos y cómo darte cuenta la próxima vez.</p>
+<p class="criterio" id="bul-criterio"></p>
+<div class="bloque" id="bul-semana" style="margin-top:30px"></div>
+<div class="bloque" id="bul-vuelven"></div>
+<div class="bloque" id="bul-guia"></div>
+</div>
+</section>
+
 <section class="vista" id="v-aprende" data-titulo="Aprende" hidden>
 <div class="wrap">
 <div class="cabeza-sec" id="cab-aprende"></div>
@@ -423,7 +558,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <div>
 <p>Lo redacta cada mañana, de lunes a sábado, una inteligencia artificial (Claude) a partir de fuentes públicas. Cada noticia enlaza a su fuente y dice de qué tipo es: <b>fuente oficial</b> si sale del BOE, de un boletín autonómico, del Gobierno o de un parlamento; <b>prensa</b> si sale de un medio de comunicación. Si un resumen y la fuente oficial no coinciden, vale la fuente oficial.</p>
 <p>Está escrito para quien no sigue la política: frases cortas, palabras corrientes y, debajo de cada noticia, qué significa en la práctica. Cuenta lo que se aprueba y lo que cambia, sin opinar. Los sábados añade un resumen de la semana.</p>
-<p>Los colores de la web, turquesa y añil, se eligieron porque no se asocian a ningún partido. En el gráfico del Congreso los partidos se ordenan de forma aproximada de izquierda a derecha, como suelen hacerlo los medios; es solo una convención para dibujarlo.</p>
+<p>Los colores de la web, turquesa y añil, se eligieron porque no se asocian a ningún partido. Solo el Congreso y los mapas de gobiernos usan los colores habituales de cada partido, para reconocerlos de un vistazo. En el gráfico del Congreso los partidos se ordenan de forma aproximada de izquierda a derecha, como suelen hacerlo los medios; es solo una convención para dibujarlo.</p><p>La sección de bulos solo recoge lo que ya han revisado verificadores independientes (Maldita.es, Newtral, EFE Verifica y Verificat). Se resume con palabras propias y se enlaza siempre la verificación completa.</p>
 </div>
 <div>
 <h3>Fuentes</h3>
@@ -433,7 +568,8 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <li><a href="https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/index.aspx">Referencias del Consejo de Ministros</a>.</li>
 <li><a href="https://www.congreso.es/">Congreso</a>, <a href="https://www.senado.es/">Senado</a> y parlamentos autonómicos.</li>
 <li>Prensa, solo para contexto y siempre enlazada.</li>
-<li>Mapa: Instituto Geográfico Nacional, CNIG (licencia CC BY 4.0), a través de <a href="https://github.com/martgnz/es-atlas">es-atlas</a>.</li>
+<li>Mapas: Instituto Geográfico Nacional, CNIG (licencia CC BY 4.0), a través de <a href="https://github.com/martgnz/es-atlas">es-atlas</a>.</li>
+<li>Población: cifras oficiales del INE a 1 de enero de 2025 (<a href="https://www.boe.es/eli/es/rd/2025/12/03/1117">Real Decreto 1117/2025</a>).</li>
 </ul>
 <p style="margin-top:12px">Puede haber errores. Si ves alguno, puedes avisar <a href="https://github.com/alpaib/monitor-politico-datos/issues">abriendo una incidencia en GitHub</a>. El código y los datos son públicos en <a href="https://github.com/alpaib/monitor-politico-datos">el mismo repositorio</a>.</p>
 </div>
@@ -458,10 +594,10 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 (async()=>{
 /* los datos viven en docs/datos/*.json; la tarea diaria solo edita esos archivos */
 const get=(n,ruta)=>fetch(ruta||`datos/${n}.json`,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(n);return r.json()});
-let BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO,PENDIENTES,CONGRESO,MAPA;
+let BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO,PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP;
 try{
 [BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO]=await Promise.all(["barridos","presupuestos","fechas","glosario"].map(n=>get(n)));
-[PENDIENTES,CONGRESO,MAPA]=await Promise.all([get("pendientes").catch(()=>null),get("congreso").catch(()=>null),get("mapa","mapa-ccaa.json").catch(()=>null)]);
+[PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP]=await Promise.all([get("pendientes").catch(()=>null),get("congreso").catch(()=>null),get("mapa","mapa-ccaa.json").catch(()=>null),get("gobiernos").catch(()=>null),get("bulos").catch(()=>null),get("mapap","mapa-provincias.json").catch(()=>null)]);
 }catch(e){document.getElementById("pcab").innerHTML='<h1 class="titular">No se han podido cargar los datos</h1><p class="intro">Comprueba la conexión y recarga la página.</p>';return}
 PENDIENTES=Array.isArray(PENDIENTES)?PENDIENTES:[];CONGRESO=CONGRESO||{};
 
@@ -496,10 +632,11 @@ lupa:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path cla
 marcha:'<path d="M4 20h16"/><path d="M6 20V10M12 20V6M18 20v-7"/><circle class="b" cx="6" cy="9" r="2"/><circle class="b" cx="12" cy="5" r="2"/><circle class="b" cx="18" cy="12" r="2"/>',
 aprende:'<path d="M3 5.5C6 4 9 4 12 6c3-2 6-2 9-.5V19c-3-1.5-6-1.5-9 .5-3-2-6-2-9-.5z"/><path d="M12 6v13.5"/><path class="b" d="M5.5 8.5c1.5-.5 3-.5 4.5.3v2c-1.5-.8-3-.8-4.5-.3zM5.5 12.5c1.5-.5 3-.5 4.5.3v2c-1.5-.8-3-.8-4.5-.3z"/>',
 archivo:'<rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v10h14V9"/><path class="b" d="M9.5 12.5h5v2h-5z"/>',
+bulo:'<path d="M4 4.5h16v11.5H10l-6 4.5z"/><path class="b" d="M10.8 6.8h2.4l-.4 5h-1.6zM10.8 12.8h2.4v2.2h-2.4z"/>',
 documento:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path class="b" d="M9 11h7v2H9zM9 15h5v2H9z"/>'};
 const icono=(k,cls="")=>`<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${IC[k]||IC.documento}</svg>`;
 const SECCION_IC={"Gobierno de España":"gobierno","Congreso y Senado":"congreso","Comunidades autónomas":"ccaa","Presupuestos":"dinero","Lo que no hemos podido comprobar":"lupa"};
-const SECCIONES=[["en-marcha","En marcha","Pasos hasta el nuevo Gobierno, decretos pendientes y calendario","marcha"],["congreso","Congreso","Quién tiene cada escaño y cómo votan","congreso"],["presupuestos","Presupuestos","El Estado y las 17 comunidades, en un mapa","dinero"],["aprende","Aprende","Quién decide qué y glosario","aprende"],["archivo","Archivo","Días anteriores y buscador","archivo"]];
+const SECCIONES=[["en-marcha","En marcha","Pasos hasta el nuevo Gobierno, decretos pendientes y calendario","marcha"],["congreso","Congreso","Quién tiene cada escaño y cómo votan","congreso"],["gobiernos","Gobiernos","Quién gobierna cada comunidad y provincia, en porcentajes","ccaa"],["presupuestos","Presupuestos","El Estado y las 17 comunidades, en un mapa","dinero"],["bulos","Bulos","Lo que circula y es falso, explicado con datos","bulo"],["aprende","Aprende","Quién decide qué y glosario","aprende"],["archivo","Archivo","Días anteriores y buscador","archivo"]];
 
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cap=s=>String(s||"").charAt(0).toLocaleUpperCase("es")+String(s||"").slice(1);
@@ -589,6 +726,96 @@ const el=document.getElementById("mapa-mia");if(!MAPA){el.innerHTML="";return}
 el.innerHTML=mapaSVG("mapa-mia",k=>(k===mia?"sel":"")+(ccHoy.has(k)?" con":""),k=>`${CCAA[k]}${ccHoy.has(k)?": tiene noticias hoy":""}`)+`<p class="mapa-ley"><span><i style="background:var(--tqv)"></i>Con noticias hoy</span>${mia?`<span><i style="background:var(--anv)"></i>Tu comunidad</span>`:""}</p>`;
 }
 
+/* gobiernos */
+const GOB=GOBIERNOS&&Array.isArray(GOBIERNOS.ccaa)?GOBIERNOS:null;
+const PAR=GOB?GOB.partidos||{}:{};
+const CCG=GOB?Object.fromEntries(GOB.ccaa.map(c=>[c.id,c])):{};
+const pNom=id=>(PAR[id]&&PAR[id].n)||id;
+const pCol=id=>(PAR[id]&&PAR[id].c)||"#8a8f99";
+const num=n=>Number(n).toLocaleString("es-ES");
+const pct=x=>x>0&&x<0.05?"menos de 0,1%":x.toLocaleString("es-ES",{minimumFractionDigits:1,maximumFractionDigits:1})+"%";
+const personas=n=>n>=1e6?`${(n/1e6).toLocaleString("es-ES",{maximumFractionDigits:1})} millones de personas`:`${num(n)} personas`;
+const yy=(a,cj="y")=>a.length>1?a.slice(0,-1).join(", ")+` ${cj} `+a.at(-1):(a[0]||"");
+const ART={pp:"El ",psoe:"El ",pnv:"El "};
+const FORM={mayoria:["Mayoría absoluta","f-ma"],coalicion:["Coalición","f-co"],minoria:["En minoría","f-mi"]};
+const TIPOP={diputacion:"Diputación de ",foral:"Diputación Foral de ",cabildo:"Cabildo de ",consell:"Consell de "};
+const PEQ=new Set(["ceuta","melilla","formentera","elhierro","lagomera"]);
+const gobIds=c=>[c.partido,...(c.socios||[])];
+const nomEn=(c,id)=>{const e=(c.escanos||[]).find(x=>x[0]===id);return (e&&e[2])||pNom(id)};
+const etiquetaGob=c=>yy(gobIds(c).map(id=>nomEn(c,id)));
+const provNombre=p=>p.tipo==="comunidad"?p.nombre:(TIPOP[p.tipo]||"")+p.nombre;
+const fechaLarga=f=>`${medio(f)} de ${f.slice(0,4)}`;
+let gNivel="ccaa",gSel="";
+function mapaGob(m,items,clase,aria){
+const [x,y,w,h]=m.vista,r=m.recuadro,defs=new Map();
+const paths=Object.entries(m.regiones).map(([k,dd])=>{const it=items[k];if(!it)return `<path class="nd" d="${dd}"/>`;let st;
+if(it.f==="coalicion"&&it.s){const id=`co-${it.p}-${it.s}`;defs.set(id,`<pattern id="${id}" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="24" height="24" fill="${pCol(it.p)}"/><rect width="8" height="24" fill="${pCol(it.s)}"/></pattern>`);st=`fill:url(#${id})`}
+else if(it.f==="minoria"||it.f==="claro")st=`fill:color-mix(in srgb,${pCol(it.p)} 45%,var(--bg))`;else st=`fill:${pCol(it.p)}`;
+return `<path class="g${PEQ.has(k)?" peq":""}${k===gSel?" on":""}" data-gid="${k}" tabindex="0" role="button" aria-label="${esc(it.title)}" style="${st};--c:${pCol(it.p)}" d="${dd}"><title>${esc(it.title)}</title></path>`}).join("");
+return `<svg class="mapa gmapa ${clase}" viewBox="${x} ${y} ${w} ${h}" role="group" aria-label="${esc(aria)}"><defs>${[...defs.values()].join("")}</defs>${r?`<rect class="inset" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}" rx="14"/>`:""}${paths}</svg>`}
+function sumaPor(lista,clave,peso){const o={};lista.forEach(x=>{const ks=[].concat(clave(x));ks.forEach(k=>{(o[k]=o[k]||{id:k,n:0,pob:0,nombres:[]});o[k].n++;o[k].pob+=peso(x);o[k].nombres.push(x.nombre)})});return Object.values(o)}
+function barraPob(grupos,tot,titulo){return `<div class="pbar" role="img" aria-label="${esc(titulo+": "+grupos.map(g=>`${pNom(g.id)} ${pct(g.pob/tot*100)}`).join(", "))}">${grupos.map(g=>`<span style="flex:${g.pob};--c:${pCol(g.id)}" title="${esc(`${pNom(g.id)}: ${pct(g.pob/tot*100)}`)}"></span>`).join("")}</div>`}
+function formulaTxt(c){const t=c.total,m=Math.floor(t/2)+1,g=(c.escanos||[]).filter(e=>gobIds(c).includes(e[0])).reduce((a,e)=>a+e[1],0);
+if(c.formula==="mayoria")return `Gobierna solo, con mayoría absoluta: tiene ${g} de ${t} escaños y la mayoría está en ${m}.`;
+if(c.formula==="coalicion")return `Gobierno de coalición de ${etiquetaGob(c)}${c.desde_formula?` desde ${c.desde_formula}`:""}. Juntos tienen ${g} de ${t} escaños y la mayoría está en ${m}.${c.apoyos?" "+c.apoyos:""}`;
+return `Gobierna en minoría: tiene ${g} de ${t} escaños y la mayoría está en ${m}.${c.apoyos?" "+c.apoyos:""}`}
+function escanosHTML(c){const t=c.total,m=Math.floor(t/2)+1,gi=gobIds(c);
+const ord=[...c.escanos].sort((a,b)=>{const ia=gi.indexOf(a[0]),ib=gi.indexOf(b[0]);if(ia>=0||ib>=0)return (ia<0?99:ia)-(ib<0?99:ib);return b[1]-a[1]});
+const lab=`Escaños del parlamento: ${ord.map(e=>`${e[2]||pNom(e[0])} ${e[1]}`).join(", ")}. Mayoría absoluta: ${m}.`;
+return `<figure class="esc"><div class="ebar" role="img" aria-label="${esc(lab)}">${ord.map(e=>`<span class="${gi.includes(e[0])?"gob":""}" style="flex:${e[1]};--c:${pCol(e[0])}" title="${esc((e[2]||pNom(e[0]))+": "+e[1])}"></span>`).join("")}<i class="may" style="left:calc(${(m/t*100).toFixed(2)}% - 1px)" aria-hidden="true"></i></div><figcaption><ul class="eley">${ord.map(e=>`<li${gi.includes(e[0])?' class="gob"':""}><i style="--c:${pCol(e[0])}"></i>${esc(e[2]||pNom(e[0]))} ${e[1]}</li>`).join("")}</ul><p class="pie-g">Escaños en su parlamento. Primero y en color intenso, los partidos del gobierno. La línea marca la mayoría absoluta: ${m} de ${t}.</p></figcaption></figure>`}
+function itemsCC(){const o={};GOB.ccaa.forEach(c=>{o[c.id]={p:c.partido,s:(c.socios||[])[0],f:c.formula,title:`${c.nombre}: ${etiquetaGob(c)}. ${FORM[c.formula][0]}`}});return o}
+function itemsProv(){const o={};GOB.provincias.forEach(p=>{o[p.id]={p:p.partido,f:p.tipo==="comunidad"?"claro":"mayoria",title:p.tipo==="comunidad"?`${p.nombre}: sin diputación. Gobierno autonómico: ${etiquetaGob(CCG[p.ccaa])}`:`${provNombre(p)}: ${p.marca||pNom(p.partido)}`}});return o}
+function leyendaSw(ids,extra){return `<p class="gley">${ids.map(id=>`<span><i style="--c:${pCol(id)}"></i>${esc(pNom(id))}</span>`).join("")}${extra}</p>`}
+function pintaGobiernos(){
+cabezaSec("cab-gob","ccaa","Quién gobierna cada territorio");
+const z=document.getElementById("gob-mapa"),r=document.getElementById("gob-resumen"),l=document.getElementById("gob-lista");
+document.querySelectorAll("[data-gnivel]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.gnivel===gNivel)));
+if(!GOB){z.innerHTML="";r.innerHTML=`<p class="vacio">Todavía no hay datos de gobiernos.</p>`;l.innerHTML="";return}
+if(gNivel==="ccaa"){
+const cs=GOB.ccaa,tot=cs.reduce((a,c)=>a+c.poblacion,0);
+const pres=sumaPor(cs,c=>c.partido,c=>c.poblacion).sort((a,b)=>b.pob-a.pob),top=pres[0];
+const den=sumaPor(cs,c=>gobIds(c),c=>c.poblacion).sort((a,b)=>b.pob-a.pob);
+z.innerHTML=(MAPA?mapaGob(MAPA,itemsCC(),"","Mapa: partido que preside cada comunidad. Toca una para ver el detalle"):"")+leyendaSw([...new Set([...pres.map(p=>p.id),...den.map(p=>p.id)])],`<span><i class="sw-ma"></i>Intenso: mayoría absoluta</span><span><i class="sw-co"></i>Rayas: coalición, con el color del socio</span><span><i class="sw-mi"></i>Claro: en minoría</span>`);
+r.innerHTML=`<p class="gcifra">${ART[top.id]||""}<b>${esc(pNom(top.id))}</b> preside <b>${top.n} de los ${cs.length}</b> gobiernos autonómicos, contando Ceuta y Melilla. En ellos vive el <b>${pct(top.pob/tot*100)}</b> de la población.</p>
+<div class="gbloque"><h3>Quién preside, según la gente que vive en cada sitio</h3>${barraPob(pres,tot,"Población según el partido que preside")}<ul class="pley">${pres.map(p=>`<li><i style="--c:${pCol(p.id)}"></i><span>${esc(pNom(p.id))} <span class="mute">· ${p.n} ${p.n===1?"gobierno":"gobiernos"}</span></span><b>${pct(p.pob/tot*100)}</b></li>`).join("")}</ul></div>
+<div class="gbloque"><h3>Partidos dentro de algún gobierno, solos o con socios</h3>${den.map(p=>`<div class="hbar"><span>${esc(pNom(p.id))}</span><span class="t"><i style="width:${(p.pob/tot*100).toFixed(1)}%;--c:${pCol(p.id)}"></i></span><b>${pct(p.pob/tot*100)}</b></div>`).join("")}<p class="pie-g">Parte de la población que vive en comunidades donde ese partido está en el gobierno. Suman más de 100% porque en las coaliciones cuentan todos los socios.</p></div>
+<div class="gbloque"><h3>Cómo gobiernan</h3><div class="formas">${["mayoria","coalicion","minoria"].map(k=>{const xs=cs.filter(c=>c.formula===k);return `<div><b>${FORM[k][0]}: ${xs.length}</b>${esc(yy(xs.map(c=>c.nombre)))}</div>`}).join("")}</div></div>`;
+l.innerHTML=`<h2 style="margin-top:44px">Comunidad por comunidad</h2><div class="terr gterr">${[...cs].sort((a,b)=>a.nombre.localeCompare(b.nombre,"es")).map(c=>{const u=new Set();const ps=GOB.provincias.filter(p=>p.ccaa===c.id&&p.tipo!=="comunidad");const tp=ps.length?{cabildo:"Cabildos",consell:"Consells",foral:"Diputaciones forales"}[ps[0].tipo]||"Diputaciones":"";
+return `<details id="gob-${esc(c.id)}"${c.id===mia?' class="tuya-d"':""}><summary><span class="gsw" style="--c:${pCol(c.partido)}"></span><span class="gn">${esc(c.nombre)}${c.id===mia?" (tu comunidad)":""}<small>${esc(etiquetaGob(c))}</small></span><span class="pill ${FORM[c.formula][1]}">${FORM[c.formula][0]}</span></summary><div class="cuerpo blk"><p><b>Preside:</b> ${esc(c.presidencia)} (${esc(c.marca||pNom(c.partido))}), desde ${esc(c.desde)}.</p><p>${L(formulaTxt(c),u)}</p>${escanosHTML(c)}<p class="mute">Viven aquí ${personas(c.poblacion)}, el ${pct(c.poblacion/tot*100)} de España. Últimas elecciones: ${esc(fechaLarga(c.elecciones))}. Próximas: ${esc(c.proximas)}.</p>${ps.length?`<p class="mute">${tp}: ${esc(ps.map(p=>`${p.nombre} (${p.marca||pNom(p.partido)})`).join(", "))}.</p>`:""}</div></details>`}).join("")}</div>`;
+}else{
+const ps=GOB.provincias.filter(p=>p.tipo!=="comunidad"),tot=ps.reduce((a,p)=>a+p.poblacion,0);
+const g=sumaPor(ps,p=>p.partido,p=>p.poblacion).sort((a,b)=>b.n-a.n||b.pob-a.pob),top=g[0];
+const sin=GOB.provincias.filter(p=>p.tipo==="comunidad");const cnt=k=>ps.filter(p=>p.tipo===k).length;
+z.innerHTML=(MAPAP?mapaGob(MAPAP,itemsProv(),"prov","Mapa: partido que preside cada diputación, cabildo y consell. Toca uno para ver el detalle"):"")+leyendaSw(g.map(p=>p.id),`<span><i class="sw-mi"></i>Claro: sin diputación, color del gobierno autonómico</span>`);
+r.innerHTML=`<p class="gcifra">${ART[top.id]||""}<b>${esc(pNom(top.id))}</b> preside <b>${top.n} de los ${ps.length}</b> gobiernos de provincias e islas: ${cnt("diputacion")} diputaciones, ${cnt("foral")} diputaciones forales, ${cnt("cabildo")} cabildos y ${cnt("consell")} consells.</p>
+<div class="gbloque"><h3>Quién los preside</h3>${barraPob([...g].sort((a,b)=>b.pob-a.pob),tot,"Población según el partido que preside")}<ul class="pley">${g.map(p=>`<li><i style="--c:${pCol(p.id)}"></i><span>${esc(pNom(p.id))} <span class="mute">· ${p.n} de ${ps.length}</span></span><b>${pct(p.pob/tot*100)}</b></li>`).join("")}</ul><p class="pie-g">El porcentaje es la parte de la gente que vive en esas provincias e islas. ${esc(yy(sin.map(p=>p.nombre)))} no tienen diputación: ese papel lo hace su gobierno autonómico.</p></div>
+<div class="ginfo" id="gob-info" aria-live="polite"><p>Toca una provincia o una isla en el mapa para ver quién la gobierna.</p></div>`;
+const porCC=[...GOB.ccaa].sort((a,b)=>a.nombre.localeCompare(b.nombre,"es"));
+l.innerHTML=`<h2 style="margin-top:44px">Provincia por provincia</h2><div class="pgrid">${porCC.map(c=>{const xs=GOB.provincias.filter(p=>p.ccaa===c.id);return `<div><h3>${esc(c.nombre)}</h3><ul>${xs.map(p=>p.tipo==="comunidad"?`<li class="cl"><i style="--c:${pCol(c.partido)}"></i><span>${esc(p.nombre)}: sin diputación</span><b>${esc(c.marca||pNom(c.partido))}</b></li>`:`<li><i style="--c:${pCol(p.partido)}"></i><span>${esc(p.nombre)}</span><b>${esc(p.marca&&p.marca.length<6?p.marca:pNom(p.partido))}</b></li>`).join("")}</ul></div>`}).join("")}</div>`;
+if(gSel)infoProv(gSel);
+}
+const u=new Set();
+document.getElementById("gob-nota").innerHTML=`<span class="blk">Datos a ${esc(fechaLarga(GOB.actualizado))}. ${L(GOB.nota||"",u)} Fuentes: ${(GOB.fuentes||[]).map(f=>enlace(f.t,f.url)).join("; ")}.</span>`;
+}
+function infoProv(id){const el=document.getElementById("gob-info");const p=GOB&&GOB.provincias.find(x=>x.id===id);if(!el||!p)return;const c=CCG[p.ccaa];
+el.innerHTML=p.tipo==="comunidad"?`<p><b>${esc(p.nombre)}</b></p><p>No tiene diputación: ese papel lo hace el gobierno autonómico, ${c.formula==="coalicion"?"una coalición de ":"de "}${esc(etiquetaGob(c))}, que preside ${esc(c.presidencia)}. Viven aquí ${personas(p.poblacion)}.</p>`
+:`<p><b>${esc(provNombre(p))}</b></p><p>La preside: <b>${esc(p.marca||pNom(p.partido))}</b>. Viven aquí ${personas(p.poblacion)}.</p><p class="mute">Gobierno autonómico de ${esc(c.nombre)}: ${esc(etiquetaGob(c))}. <a href="#gob-${esc(c.id)}">Ver la comunidad</a></p>`;
+document.querySelectorAll(".gmapa path.on").forEach(x=>x.classList.remove("on"));const pa=document.querySelector(`.gmapa path[data-gid="${id}"]`);if(pa)pa.classList.add("on")}
+
+/* bulos */
+const VER={falso:"Falso",enganoso:"Engañoso",sinpruebas:"Sin pruebas",manipulado:"Montaje",ia:"Hecho con IA"};
+const buloHTML=(x,conFecha)=>{const u=new Set();return `<article class="bulo blk"><header><span class="ver v-${esc(x.veredicto)}">${esc(VER[x.veredicto]||"Desmentido")}</span>${conFecha&&x.fecha?`<time datetime="${esc(x.fecha)}">${esc(cap(medio(x.fecha)))}</time>`:""}</header><p class="circula"><b>Lo que circula</b>${esc(x.circula)}</p><div class="bulo-g"><div><h3>Qué dice ${esc(x.verificador)}</h3><p>${L(x.explica,u)}</p><p class="fuente">${enlace("Leer la verificación completa",x.url)}</p></div>${x.datos?`<div><h3>Lo que dicen los datos</h3><p>${L(x.datos,u)}</p>${x.fdatos?`<p class="fuente">${enlace(x.fdatos.t,x.fdatos.url)}</p>`:""}</div>`:""}</div><p class="claro pista"><b>Pista para la próxima:</b> ${esc(x.pista)}</p></article>`};
+function pintaBulos(){
+cabezaSec("cab-bulos","bulo","Bulos y cómo se desmienten");
+const B=BULOS||{};const sem=(B.semana&&B.semana.items)||[];
+document.getElementById("bul-criterio").textContent=B.criterio||"";
+document.getElementById("bul-semana").innerHTML=`<h2>Esta semana${B.semana&&B.semana.titulo?": "+esc(B.semana.titulo):""}</h2>${B.actualizado?`<p class="mute" style="margin-top:4px">Revisado el ${esc(fechaLarga(B.actualizado))}.</p>`:""}${sem.length?`<div class="bulos">${[...sem].sort((a,b)=>(b.fecha||"").localeCompare(a.fecha||"")).map(x=>buloHTML(x,true)).join("")}</div>`:`<p class="vacio">Esta semana no hay bulos anotados.</p>`}`;
+const vu=B.vuelven||[];
+document.getElementById("bul-vuelven").innerHTML=vu.length?`<h2>Bulos que vuelven</h2><p class="intro">Aparecen una y otra vez, sobre todo en elecciones. Conviene reconocerlos.</p><div class="bulos">${vu.map(x=>buloHTML(x,false)).join("")}</div>`:"";
+const gu=B.guia||[];
+document.getElementById("bul-guia").innerHTML=gu.length?`<h2>Cómo detectar un bulo</h2><ul class="guia">${gu.map(x=>`<li><b>${esc(x.t)}</b>${esc(x.txt)}</li>`).join("")}</ul>`:"";
+}
+
 /* tu comunidad */
 const ccSel=document.getElementById("cc"),ccOut=document.getElementById("ccout");
 ccSel.innerHTML=`<option value="">Elige tu comunidad</option>`+Object.entries(CCAA).sort((a,b)=>a[1].localeCompare(b[1],"es")).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join("");
@@ -598,12 +825,12 @@ if(!mia){ccOut.innerHTML="";return}
 const p=PRESUPUESTOS.find(x=>x.id===mia);const e=p&&(EST[p.estado]||EST.sincomprobar);
 const h=todas.filter(x=>ccaaDe(x.it).includes(mia)).slice(0,4);
 const pe=PENDIENTES.filter(x=>Array.isArray(x.ccaa)&&x.ccaa.includes(mia));
-const u=new Set();
-ccOut.innerHTML=(p?`<div class="blk"><p><span class="pill p-${e[2]}">${esc(e[0])}</span></p><p style="margin-top:6px">Presupuestos de 2027. ${L(p.txt,u)}</p></div>`:"")
+const u=new Set();const gc=CCG[mia];
+ccOut.innerHTML=(gc?`<div class="blk"><p><b>Gobierna:</b> ${esc(etiquetaGob(gc))} (${esc(FORM[gc.formula][0].toLocaleLowerCase("es"))}). Preside ${esc(gc.presidencia)}. <a href="#gob-${esc(mia)}">Ver más</a></p></div>`:"")+(p?`<div class="blk"><p><span class="pill p-${e[2]}">${esc(e[0])}</span></p><p style="margin-top:6px">Presupuestos de 2027. ${L(p.txt,u)}</p></div>`:"")
 +(pe.length?`<h3>En marcha</h3><ul>${pe.map(x=>`<li class="blk">${L(x.t,u)}${x.prevista?`, previsto el ${esc(medio(x.prevista))}`:""}</li>`).join("")}</ul>`:"")
 +`<h3>Últimas noticias</h3>`+(h.length?`<ul>${h.map(x=>`<li class="blk"><b>${esc(cap(corto(x.b.fecha)))}.</b> ${L(cap(x.it.txt.replace(/^[^:]{3,40}:\s*/,"")),u)}</li>`).join("")}</ul>`:`<p class="mute">Todavía no hay noticias de ${esc(CCAA[mia])}.</p>`);
 }
-function eligeMia(k){mia=CCAA[k]?k:"";ccSel.value=mia;store.set(mia);pintaMia();pintaMapaMia();pintaLista();pintaPresupuestos()}
+function eligeMia(k){mia=CCAA[k]?k:"";ccSel.value=mia;store.set(mia);pintaMia();pintaMapaMia();pintaLista();pintaPresupuestos();pintaGobiernos()}
 
 /* próximas fechas */
 const fs=[...FECHAS].sort((a,b)=>a.d.localeCompare(b.d));
@@ -710,7 +937,7 @@ res.innerHTML=hits.length?grupo("Resultados","lupa",hits.length,hits.map(h=>`<ar
 document.querySelectorAll(".auto").forEach(el=>{const u=new Set();el.querySelectorAll("p:not(.who)").forEach(p=>{if(!p.querySelector("a"))p.innerHTML=L(p.textContent,u)})});
 
 /* navegación */
-const VISTAS=["hoy","en-marcha","congreso","presupuestos","aprende","archivo"];
+const VISTAS=["hoy","en-marcha","congreso","gobiernos","presupuestos","bulos","aprende","archivo"];
 const cierraMenus=()=>{document.querySelectorAll("details.dd[open]").forEach(x=>x.open=false);const pm=document.getElementById("panel-movil");if(!pm.hidden){pm.hidden=true;document.getElementById("btn-menu").setAttribute("aria-expanded","false")}};
 function ir(){
 let h=decodeURIComponent(location.hash.slice(1));if(h==="dias-anteriores")h="archivo";
@@ -718,6 +945,7 @@ let v=VISTAS.includes(h)?h:"hoy",destino=null,t="";
 if(h.startsWith("tema-")&&TEMAS[h.slice(5)]){v="hoy";t=h.slice(5)}
 if(h.startsWith("g-")||h==="glosario"||h==="metodo"){v="aprende";destino=h}
 else if(h.startsWith("p-")){v="presupuestos";destino=h}
+else if(h.startsWith("gob-")){v="gobiernos";destino=h;if(gNivel!=="ccaa"){gNivel="ccaa";gSel="";pintaGobiernos()}}
 if(v==="hoy"&&t!==tema){tema=t;pintaLista()}
 VISTAS.forEach(x=>{document.getElementById("v-"+x).hidden=x!==v});
 document.querySelector("main.otras").hidden=v==="hoy";
@@ -736,7 +964,7 @@ else window.scrollTo(0,0);
 window.addEventListener("hashchange",ir);
 
 /* interacción */
-document.addEventListener("keydown",e=>{if(e.key===" "&&e.target.matches&&e.target.matches("a.term")){e.preventDefault();e.target.click()}if(e.key==="Escape")cierraMenus()});
+document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches&&e.target.matches(".gmapa path.g")){e.preventDefault();e.target.dispatchEvent(new MouseEvent("click",{bubbles:true}));return}if(e.key===" "&&e.target.matches&&e.target.matches("a.term")){e.preventDefault();e.target.click()}if(e.key==="Escape")cierraMenus()});
 document.addEventListener("toggle",e=>{if(e.target.matches&&e.target.matches("details.dd")&&e.target.open)document.querySelectorAll("details.dd[open]").forEach(x=>{if(x!==e.target)x.open=false})},true);
 document.addEventListener("click",e=>{
 const bm=e.target.closest("#btn-menu");
@@ -757,6 +985,10 @@ const bo=e.target.closest("[data-abrir-todo]");
 if(bo){const ds=[...document.querySelectorAll("#hlista details.apartado")];const abrir=ds.some(x=>!x.open);ds.forEach(x=>x.open=abrir);bo.textContent=abrir?"Plegar todo":"Abrir todo";return}
 const reg=e.target.closest(".mapa path.r");
 if(reg){const k=reg.dataset.cc;if(reg.closest(".mapa-mia"))eligeMia(k===mia?"":k);else{location.hash="p-"+k}return}
+const gp=e.target.closest(".gmapa path.g");
+if(gp){const k=gp.dataset.gid;if(gNivel==="ccaa"){if(location.hash==="#gob-"+k)ir();else location.hash="gob-"+k}else{gSel=k;infoProv(k)}return}
+const gn=e.target.closest("[data-gnivel]");
+if(gn){if(gNivel!==gn.dataset.gnivel){gNivel=gn.dataset.gnivel;gSel="";pintaGobiernos()}return}
 if(e.target.closest("[data-limpiar]")){sel.clear();marcaSel();return}
 const vb=e.target.closest("[data-vista]");
 if(vb){vista=vb.dataset.vista;sel.clear();pintaCongreso();return}
@@ -769,7 +1001,7 @@ if(e.target.id==="vsel"){vista=e.target.value===""?"comp":"v"+e.target.value;sel
 });
 document.getElementById("gq").addEventListener("input",e=>pintaGlosario(e.target.value));
 
-pintaMenus();pintaPortada();pintaLista();pintaMapaMia();pintaMia();pintaProx();pintaMarcha();pintaCongreso();pintaPresupuestos();pintaGlosario();pintaArchivo();
+pintaMenus();pintaPortada();pintaLista();pintaMapaMia();pintaMia();pintaProx();pintaMarcha();pintaCongreso();pintaPresupuestos();pintaGobiernos();pintaBulos();pintaGlosario();pintaArchivo();
 ir();
 })();
 </script>

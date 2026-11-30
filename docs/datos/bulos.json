@@ -1,0 +1,158 @@
+{
+ "actualizado": "2026-11-30",
+ "criterio": "Solo recogemos bulos que ya han revisado verificadores independientes: Maldita.es, Newtral, EFE Verifica y Verificat, miembros de la red internacional de verificadores (IFCN). Lo contamos con nuestras palabras y enlazamos su verificación completa. Elegimos los que más han circulado, sin mirar a qué partido benefician o perjudican.",
+ "semana": {
+  "titulo": "Elecciones del 29 de noviembre",
+  "items": [
+   {
+    "id": "encuesta-gad3",
+    "fecha": "2026-11-27",
+    "veredicto": "falso",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261127/esta-imagen-afirma-que-un-sondeo-de-gad3-para-okdiario-da-243-escanos-a-diputados-de-la-derecha/",
+    "circula": "Una imagen con el nombre de OKDIARIO y de la empresa GAD3 decía que una encuesta daba 243 escaños a los partidos de derecha.",
+    "explica": "OKDIARIO no había publicado ninguna encuesta con esas cifras y el presidente de GAD3 lo negó. La imagen salió de un perfil de humor que se presenta como sátira política. Al día siguiente circuló otra encuesta falsa, atribuida al diario francés Le Monde, que daba ganador al PSOE.",
+    "datos": "La ley electoral prohíbe publicar encuestas en los cinco días anteriores a la votación. Las encuestas de verdad se publican en la web del medio que las encarga.",
+    "fdatos": {
+     "t": "Ley Orgánica del Régimen Electoral General, artículo 69.7",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a69"
+    },
+    "pista": "Busca la encuesta en la web del medio y en la de la empresa que supuestamente la hizo. Si solo existe como captura de pantalla, desconfía."
+   },
+   {
+    "id": "moviles-dni",
+    "fecha": "2026-11-24",
+    "veredicto": "enganoso",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261124/el-gobierno-prepara-un-pucherazo-poniendo-telefonos-moviles-con-conexion-a-internet-y-capacidad-de-control-remoto-para-verificar-el-dni-digital-en-las-mesas-electorales-del-29n/",
+    "circula": "Mensajes que aseguraban que el Gobierno preparaba un fraude electoral con los móviles que se iban a poner en las mesas para leer el DNI digital, porque tenían internet y se podían manejar a distancia.",
+    "explica": "Interior contrató unos 61.600 móviles que solo sirven para leer el código QR de la aplicación MiDNI y comprobar la identidad de quien vota, sin conexión a otras redes. Los expertos consultados explican que poder gestionar a distancia los aparatos de una organización es lo habitual.",
+    "datos": "Los votos se cuentan a mano en cada mesa, en público y delante de interventores de los partidos. El resultado oficial sale de las actas firmadas por la mesa, no de ningún aparato.",
+    "fdatos": {
+     "t": "Ley Orgánica del Régimen Electoral General, artículos 95 y siguientes",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a95"
+    },
+    "pista": "Pregúntate qué hace de verdad el aparato. Comprobar quién eres no cambia tu voto, que sigue siendo una papeleta dentro de una urna."
+   },
+   {
+    "id": "residencias",
+    "fecha": "2026-11-25",
+    "veredicto": "sinpruebas",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261125/trabajadores-de-residencias-de-mayores-y-comedores-sociales-alertan-del-reparto-de-papeletas-del-pp-y-vox-acompanado-de-regalos-electorales-a-personas-vulnerables/",
+    "circula": "Un mensaje, atribuido a trabajadores de residencias y comedores sociales de Sevilla, denunciaba que PP y Vox repartían papeletas con regalos a personas mayores y vulnerables.",
+    "explica": "La Junta Electoral Provincial no tenía ninguna denuncia y la foto que acompañaba el mensaje era de una visita de 2023.",
+    "datos": "Pagar, regalar algo o presionar a alguien para que vote a un partido es delito según la ley electoral. Quien lo vea puede denunciarlo ante la Junta Electoral o la policía.",
+    "fdatos": {
+     "t": "Ley Orgánica del Régimen Electoral General, artículo 146",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a146"
+    },
+    "pista": "Una foto real puede ser antigua. Haz una búsqueda inversa de la imagen, por ejemplo con Google Lens, para ver cuándo apareció por primera vez."
+   },
+   {
+    "id": "audio-linares",
+    "fecha": "2026-11-21",
+    "veredicto": "manipulado",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261121/cazan-al-secretario-general-del-psoe-en-linares-yendo-a-mezquitas-en-busca-del-voto-marroqui-e-instruyendoles-sobre-los-mecanismos-para-acceder-a-ayudas-sociales/",
+    "circula": "Un vídeo en el que, supuestamente, el secretario general del PSOE de Linares (Jaén) iba a mezquitas a pedir el voto de personas marroquíes a cambio de ayudas sociales.",
+    "explica": "El audio tiene cortes y frases repetidas. El propio político explicó que se había reunido con la comunidad pakistaní de la ciudad.",
+    "datos": "En unas elecciones generales solo votan las personas con nacionalidad española. Un extranjero que vive en España no puede votar en ellas.",
+    "fdatos": {
+     "t": "Ley Orgánica del Régimen Electoral General, artículo 2",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a2"
+    },
+    "pista": "Escucha con atención: los cortes, los saltos o las frases que se repiten son señales de un audio montado."
+   },
+   {
+    "id": "lona-ia",
+    "fecha": "2026-11-22",
+    "veredicto": "ia",
+    "verificador": "Maldita.es",
+    "url": "https://maldita.es/desinfo/20261122/vox-cuelga-una-lona-electoral-en-valencia-con-el-mensaje-que-espana-quieres-que-regrese-el-miedo-o-que-nos-invada-la-alegria/",
+    "circula": "La foto de una supuesta lona electoral de Vox colgada en Valencia con un mensaje sobre el miedo.",
+    "explica": "La imagen está hecha con inteligencia artificial: una herramienta de detección encontró su marca y hay letras incompletas.",
+    "pista": "Fíjate en los textos dentro de la imagen. La inteligencia artificial suele dejar letras deformes, incompletas o sin sentido."
+   }
+  ]
+ },
+ "vuelven": [
+  {
+   "id": "voto-correo",
+   "veredicto": "falso",
+   "verificador": "Maldita.es",
+   "url": "https://maldita.es/desinfo/20261006/para-asegurar-el-voto-por-correo-hay-que-ir-a-votar-a-la-mesa-electoral-tambien/",
+   "circula": "«Si has votado por correo, ve también a tu mesa para asegurarte de que tu voto cuenta». Vuelve en cada elección.",
+   "explica": "Si pediste el voto por correo y te llegó la documentación, ya no puedes votar en tu mesa, aunque no lo hayas enviado. La mesa tiene anotado que lo solicitaste.",
+   "datos": "Lo fija la ley electoral: quien pide el voto por correo vota por esa vía.",
+   "fdatos": {
+    "t": "Ley Orgánica del Régimen Electoral General, artículo 73",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a73"
+   },
+   "pista": "Las instrucciones para votar están en la web oficial de las elecciones del Ministerio del Interior. Si una cadena dice otra cosa, compruébalo allí."
+  },
+  {
+   "id": "recuento",
+   "veredicto": "falso",
+   "verificador": "Maldita.es",
+   "url": "https://maldita.es/malditobulo/20230726/bulos-pucherazo-campana-electoral-23-j",
+   "circula": "«Faltan votos», «una empresa cuenta los votos y los cambia», «es un pucherazo». Aparece después de cada noche electoral.",
+   "explica": "Los verificadores han desmentido decenas de versiones. Las cuentas de «votos que faltan» suelen olvidar el voto de quienes viven en el extranjero, que se suma días después, y la empresa contratada solo difunde los datos provisionales.",
+   "datos": "Los votos se cuentan en cada mesa, en público y con interventores de los partidos. El resultado oficial lo fijan las juntas electorales con las actas, en el escrutinio general que empieza tres días después de la votación.",
+   "fdatos": {
+    "t": "Ley Orgánica del Régimen Electoral General, artículo 103",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#a103"
+   },
+   "pista": "Compara con el resultado definitivo del escrutinio general, no con los datos provisionales de la noche electoral."
+  },
+  {
+   "id": "ayudas",
+   "veredicto": "falso",
+   "verificador": "Maldita.es",
+   "url": "https://maldita.es/malditobulo/20191113/un-rastreo-de-las-ayudas-sociales-desmonta-el-discurso-de-que-los-inmigrantes-tienen-mas-facilidades-de-acceso-que-los-espanoles-3/",
+   "circula": "«Los inmigrantes tienen más facilidades para cobrar ayudas que los españoles» o «vienen a vivir de las paguitas».",
+   "explica": "Maldita.es preguntó a las consejerías de servicios sociales de todas las comunidades y al ministerio: las ayudas dependen de los ingresos y la situación de cada persona, no de su origen.",
+   "datos": "Más del 80% de quienes cobran el Ingreso Mínimo Vital son españoles. Un extranjero necesita al menos un año de residencia legal para pedirlo.",
+   "fdatos": {
+    "t": "Maldita.es, con datos del Ingreso Mínimo Vital (2026)",
+    "url": "https://maldita.es/prebunking/20260710/ingreso-minimo-vital-espa%C3%B1oles-extranjeros/"
+   },
+   "pista": "Pregunta qué ayuda concreta es y mira sus requisitos en la web oficial. Casi todas exigen residencia legal y dependen de lo que gana cada hogar."
+  },
+  {
+   "id": "multitudes",
+   "veredicto": "falso",
+   "verificador": "Maldita.es",
+   "url": "https://maldita.es/desinfo/20261014/svideos-muestran-manifestaciones-en-toda-espana-en-apoyo-a-pedro-sanchez/",
+   "circula": "Vídeos de grandes multitudes o de disturbios que se presentan como si acabaran de pasar en España, a favor o en contra de un partido.",
+   "explica": "En octubre de 2026 circularon vídeos de supuestas manifestaciones en toda España a favor de Pedro Sánchez: eran imágenes de otras protestas, de fiestas o hechas con inteligencia artificial. Pasa lo mismo con vídeos de disturbios grabados en otros países.",
+   "pista": "Busca de dónde sale el vídeo con capturas de pantalla y fíjate en carteles, idioma, matrículas o el tiempo que hace: suelen delatar otro lugar u otra fecha."
+  }
+ ],
+ "guia": [
+  {
+   "t": "¿Quién lo dice?",
+   "txt": "Si no tiene autor ni fuente, o es solo una captura de pantalla, desconfía."
+  },
+  {
+   "t": "Busca el original",
+   "txt": "Entra en la web del medio, del organismo o de la empresa que se cita. Si allí no aparece, probablemente no existe."
+  },
+  {
+   "t": "Mira la fecha y el lugar",
+   "txt": "Muchas fotos y vídeos son antiguos o de otro país. La búsqueda inversa de imágenes te dice dónde aparecieron antes."
+  },
+  {
+   "t": "Ojo con la inteligencia artificial",
+   "txt": "Manos raras, letras deformes, voces que no encajan con los labios o imágenes demasiado perfectas."
+  },
+  {
+   "t": "Si te enfada mucho, para",
+   "txt": "Los bulos están hechos para que los compartas sin pensar. Comprueba antes de reenviar."
+  },
+  {
+   "t": "Pregunta a un verificador",
+   "txt": "Maldita.es, Newtral, EFE Verifica y Verificat revisan los mensajes que circulan. Varios tienen un número de WhatsApp al que puedes reenviarles lo que te llegue."
+  }
+ ]
+}

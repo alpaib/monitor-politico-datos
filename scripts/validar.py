@@ -224,6 +224,103 @@ def validar_glosario(gs):
             aviso(f"{d}: grupo no previsto «{g.get('g')}»")
 
 
+FORMULAS = {"mayoria", "coalicion", "minoria"}
+TIPOS_PROV = {"diputacion", "foral", "cabildo", "consell", "comunidad"}
+VEREDICTOS = {"falso", "enganoso", "sinpruebas", "manipulado", "ia"}
+
+
+def validar_gobiernos(g):
+    par = g.get("partidos", {})
+    for k, v in par.items():
+        if not re.match(r"^#[0-9a-fA-F]{6}$", v.get("c", "")):
+            err(f"gobiernos.partidos[{k}]: color #rrggbb")
+        texto(v.get("n"), f"gobiernos.partidos[{k}].n")
+    ids = [c.get("id") for c in g.get("ccaa", [])]
+    if sorted(ids) != sorted(list(CCAA) + ["ceuta", "melilla"]):
+        err("gobiernos: deben estar las 17 comunidades más Ceuta y Melilla, una vez cada una")
+    for c in g.get("ccaa", []):
+        d = f"gobiernos[{c.get('id')}]"
+        texto(c.get("presidencia"), d + ".presidencia")
+        if c.get("partido") not in par:
+            err(f"{d}: partido «{c.get('partido')}» no está en partidos")
+        if c.get("formula") not in FORMULAS:
+            err(f"{d}: formula debe ser {sorted(FORMULAS)}")
+        socios = c.get("socios", [])
+        if c.get("formula") == "coalicion" and not socios:
+            err(f"{d}: una coalición necesita socios")
+        if c.get("formula") != "coalicion" and socios:
+            err(f"{d}: solo las coaliciones tienen socios")
+        esc = c.get("escanos", [])
+        en = [e[0] for e in esc]
+        for e in esc:
+            if e[0] not in par or not isinstance(e[1], int) or e[1] < 0:
+                err(f"{d}.escanos: {e} no válido")
+        for s in [c.get("partido")] + socios:
+            if s not in en:
+                err(f"{d}: {s} gobierna pero no tiene escaños anotados")
+        total = sum(e[1] for e in esc)
+        if c.get("total") != total:
+            err(f"{d}: total ({c.get('total')}) no coincide con la suma de escaños ({total})")
+        gob = sum(e[1] for e in esc if e[0] in [c.get("partido")] + socios)
+        may = total // 2 + 1
+        if c.get("formula") == "mayoria" and gob < may:
+            err(f"{d}: dice mayoría absoluta pero tiene {gob} de {may} necesarios")
+        if c.get("formula") == "minoria" and gob >= may:
+            aviso(f"{d}: dice minoría pero suma mayoría ({gob} de {total})")
+        if not FECHA.match(c.get("elecciones", "")):
+            err(f"{d}: elecciones con formato AAAA-MM-DD")
+        texto(c.get("proximas"), d + ".proximas")
+        if not isinstance(c.get("poblacion"), int):
+            err(f"{d}: poblacion debe ser un número entero")
+    vistos = set()
+    for p in g.get("provincias", []):
+        d = f"gobiernos.provincias[{p.get('id')}]"
+        if p.get("id") in vistos:
+            err(f"{d}: id repetido")
+        vistos.add(p.get("id"))
+        if p.get("tipo") not in TIPOS_PROV:
+            err(f"{d}: tipo debe ser {sorted(TIPOS_PROV)}")
+        if p.get("partido") not in par:
+            err(f"{d}: partido no está en partidos")
+        if p.get("ccaa") not in ids:
+            err(f"{d}: ccaa no válida")
+        if not isinstance(p.get("poblacion"), int):
+            err(f"{d}: poblacion debe ser un número entero")
+    if not FECHA.match(g.get("actualizado", "")):
+        err("gobiernos.actualizado: formato AAAA-MM-DD")
+
+
+def validar_bulos(b):
+    if not FECHA.match(b.get("actualizado", "")):
+        err("bulos.actualizado: formato AAAA-MM-DD")
+    texto(b.get("criterio"), "bulos.criterio")
+    vistos = set()
+    sem = b.get("semana", {})
+    for lista, nombre in ((sem.get("items", []), "semana"), (b.get("vuelven", []), "vuelven")):
+        for x in lista:
+            d = f"bulos.{nombre}[{x.get('id')}]"
+            if not x.get("id") or x["id"] in vistos:
+                err(f"{d}: id vacío o repetido")
+            vistos.add(x.get("id"))
+            if nombre == "semana" and not FECHA.match(x.get("fecha", "")):
+                err(f"{d}: fecha AAAA-MM-DD")
+            if x.get("veredicto") not in VEREDICTOS:
+                err(f"{d}: veredicto debe ser {sorted(VEREDICTOS)}")
+            for k in ("circula", "explica", "pista", "verificador"):
+                texto(x.get(k), f"{d}.{k}")
+            url_ok(x.get("url"), d)
+            if "datos" in x:
+                texto(x["datos"], d + ".datos")
+            if "fdatos" in x:
+                texto(x["fdatos"].get("t"), d + ".fdatos.t")
+                url_ok(x["fdatos"].get("url"), d + ".fdatos")
+            if x.get("verificador") not in ("Maldita.es", "Newtral", "EFE Verifica", "Verificat"):
+                err(f"{d}: solo verificadores IFCN: Maldita.es, Newtral, EFE Verifica o Verificat")
+    for j, gx in enumerate(b.get("guia", [])):
+        texto(gx.get("t"), f"bulos.guia[{j}].t")
+        texto(gx.get("txt"), f"bulos.guia[{j}].txt")
+
+
 def guardar(nombre, datos, por_linea=True):
     p = DATOS / f"{nombre}.json"
     if por_linea:
@@ -234,7 +331,8 @@ def guardar(nombre, datos, por_linea=True):
 
 
 def main():
-    datos = {n: cargar(n) for n in ["barridos", "presupuestos", "fechas", "glosario", "pendientes", "congreso"]}
+    datos = {n: cargar(n) for n in ["barridos", "presupuestos", "fechas", "glosario", "pendientes", "congreso",
+                                    "gobiernos", "bulos"]}
     if not errores:
         validar_barridos(datos["barridos"])
         validar_presupuestos(datos["presupuestos"])
@@ -242,6 +340,8 @@ def main():
         validar_glosario(datos["glosario"])
         validar_pendientes(datos["pendientes"])
         validar_congreso(datos["congreso"])
+        validar_gobiernos(datos["gobiernos"])
+        validar_bulos(datos["bulos"])
     for a in avisos:
         print("AVISO:", a)
     for e in errores:
@@ -251,7 +351,8 @@ def main():
     guardar("barridos", datos["barridos"], por_linea=False)
     for n in ["presupuestos", "fechas", "glosario", "pendientes"]:
         guardar(n, datos[n])
-    guardar("congreso", datos["congreso"], por_linea=False)
+    for n in ["congreso", "gobiernos", "bulos"]:
+        guardar(n, datos[n], por_linea=False)
     print(f"OK: {len(datos['barridos'])} barridos, {len(datos['glosario'])} términos.")
 
 

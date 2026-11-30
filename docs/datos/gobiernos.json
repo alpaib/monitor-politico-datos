@@ -1,0 +1,1385 @@
+{
+ "actualizado": "2026-11-30",
+ "nota": "Escaños según el resultado de las últimas elecciones; si algún diputado cambió después de grupo, no se refleja. Diputaciones, cabildos y consells: presidencia salida de las municipales de 2023, con los cambios posteriores (Formentera en 2024, Lugo en 2026).",
+ "fuentes": [
+  {
+   "t": "Composición de los parlamentos autonómicos (Wikipedia), contrastada con los resultados de 2025 y 2026",
+   "url": "https://en.wikipedia.org/wiki/Composition_of_the_Spanish_autonomous_parliaments"
+  },
+  {
+   "t": "Cifras oficiales de población a 1 de enero de 2025, Real Decreto 1117/2025 (BOE)",
+   "url": "https://www.boe.es/eli/es/rd/2025/12/03/1117"
+  },
+  {
+   "t": "Gobiernos de PP y Vox en Extremadura, Aragón, Castilla y León y Andalucía (2026)",
+   "url": "https://es.ara.cat/politica/pp-vox-gobernaran-castilla-leon_1_5756603.html"
+  }
+ ],
+ "partidos": {
+  "pp": {
+   "n": "PP",
+   "c": "#1d7fd4"
+  },
+  "psoe": {
+   "n": "PSOE",
+   "c": "#e1251b"
+  },
+  "vox": {
+   "n": "Vox",
+   "c": "#5aae2e"
+  },
+  "pnv": {
+   "n": "PNV",
+   "c": "#2b7f46"
+  },
+  "cc": {
+   "n": "Coalición Canaria",
+   "c": "#e8c400"
+  },
+  "bildu": {
+   "n": "EH Bildu",
+   "c": "#a3c43c"
+  },
+  "erc": {
+   "n": "ERC",
+   "c": "#f2ae00"
+  },
+  "junts": {
+   "n": "Junts",
+   "c": "#1fb5ad"
+  },
+  "bng": {
+   "n": "BNG",
+   "c": "#7ab3dc"
+  },
+  "compromis": {
+   "n": "Compromís",
+   "c": "#e0782c"
+  },
+  "upn": {
+   "n": "UPN",
+   "c": "#2f4f9e"
+  },
+  "aa": {
+   "n": "Adelante Andalucía",
+   "c": "#3aa776"
+  },
+  "porand": {
+   "n": "Por Andalucía",
+   "c": "#8a5aa6"
+  },
+  "mm": {
+   "n": "Más Madrid",
+   "c": "#2c9b85"
+  },
+  "sumar": {
+   "n": "Sumar",
+   "c": "#c0417d"
+  },
+  "iu": {
+   "n": "IU",
+   "c": "#b3243b"
+  },
+  "podemos": {
+   "n": "Podemos",
+   "c": "#6b2e83"
+  },
+  "comuns": {
+   "n": "Comuns",
+   "c": "#c0417d"
+  },
+  "cup": {
+   "n": "CUP",
+   "c": "#d4b400"
+  },
+  "ac": {
+   "n": "Aliança Catalana",
+   "c": "#2a3a5c"
+  },
+  "cha": {
+   "n": "CHA",
+   "c": "#2b8fc9"
+  },
+  "existe": {
+   "n": "Teruel Existe",
+   "c": "#4c8c4a"
+  },
+  "upl": {
+   "n": "UPL",
+   "c": "#9b2335"
+  },
+  "sy": {
+   "n": "Soria ¡Ya!",
+   "c": "#7a9a3a"
+  },
+  "xav": {
+   "n": "Por Ávila",
+   "c": "#7c6a9e"
+  },
+  "prc": {
+   "n": "PRC",
+   "c": "#8bb22d"
+  },
+  "nc": {
+   "n": "Nueva Canarias",
+   "c": "#e07b39"
+  },
+  "asg": {
+   "n": "ASG",
+   "c": "#1b9bd1"
+  },
+  "ahi": {
+   "n": "AHI",
+   "c": "#c49a00"
+  },
+  "mes": {
+   "n": "Més per Mallorca",
+   "c": "#d7562b"
+  },
+  "mxme": {
+   "n": "Més per Menorca",
+   "c": "#e2894f"
+  },
+  "saunio": {
+   "n": "Sa Unió",
+   "c": "#4f86c6"
+  },
+  "gbai": {
+   "n": "Geroa Bai",
+   "c": "#d1442f"
+  },
+  "contigo": {
+   "n": "Contigo Navarra",
+   "c": "#8e4d9e"
+  },
+  "do": {
+   "n": "Democracia Ourensana",
+   "c": "#8a8a8a"
+  },
+  "foro": {
+   "n": "Foro Asturias",
+   "c": "#4a6fa5"
+  },
+  "unidas": {
+   "n": "Unidas por Extremadura",
+   "c": "#8a5aa6"
+  },
+  "podemosiu": {
+   "n": "Podemos-IU",
+   "c": "#7a3a7a"
+  },
+  "mdyc": {
+   "n": "MDyC",
+   "c": "#6aa84f"
+  },
+  "ceutaya": {
+   "n": "Ceuta Ya!",
+   "c": "#5b8fb9"
+  },
+  "cpm": {
+   "n": "Coalición por Melilla",
+   "c": "#3b9c6b"
+  },
+  "sml": {
+   "n": "Somos Melilla",
+   "c": "#8a8a8a"
+  }
+ },
+ "ccaa": [
+  {
+   "id": "andalucia",
+   "nombre": "Andalucía",
+   "presidencia": "Juan Manuel Moreno",
+   "partido": "pp",
+   "desde": "2019",
+   "formula": "coalicion",
+   "socios": [
+    "vox"
+   ],
+   "desde_formula": "julio de 2026",
+   "escanos": [
+    [
+     "pp",
+     53
+    ],
+    [
+     "psoe",
+     28
+    ],
+    [
+     "vox",
+     15
+    ],
+    [
+     "aa",
+     8
+    ],
+    [
+     "porand",
+     5
+    ]
+   ],
+   "elecciones": "2026-05-17",
+   "proximas": "como tarde en 2030",
+   "poblacion": 8666412,
+   "total": 109
+  },
+  {
+   "id": "aragon",
+   "nombre": "Aragón",
+   "presidencia": "Jorge Azcón",
+   "partido": "pp",
+   "desde": "2023",
+   "formula": "coalicion",
+   "socios": [
+    "vox"
+   ],
+   "desde_formula": "abril de 2026",
+   "escanos": [
+    [
+     "pp",
+     26
+    ],
+    [
+     "psoe",
+     18
+    ],
+    [
+     "vox",
+     14
+    ],
+    [
+     "cha",
+     6
+    ],
+    [
+     "existe",
+     2
+    ],
+    [
+     "iu",
+     1
+    ]
+   ],
+   "elecciones": "2026-02-08",
+   "proximas": "como tarde en 2030",
+   "poblacion": 1358812,
+   "total": 67
+  },
+  {
+   "id": "asturias",
+   "nombre": "Asturias",
+   "presidencia": "Adrián Barbón",
+   "partido": "psoe",
+   "desde": "2019",
+   "formula": "coalicion",
+   "socios": [
+    "iu"
+   ],
+   "apoyos": "Le falta un escaño para la mayoría y cuenta con el apoyo de Podemos.",
+   "escanos": [
+    [
+     "psoe",
+     19
+    ],
+    [
+     "pp",
+     17
+    ],
+    [
+     "vox",
+     4
+    ],
+    [
+     "iu",
+     3,
+     "Convocatoria por Asturies (IU)"
+    ],
+    [
+     "podemos",
+     1
+    ],
+    [
+     "foro",
+     1
+    ]
+   ],
+   "elecciones": "2023-05-28",
+   "proximas": "mayo de 2027",
+   "poblacion": 1013529,
+   "total": 45
+  },
+  {
+   "id": "baleares",
+   "nombre": "Illes Balears",
+   "presidencia": "Marga Prohens",
+   "partido": "pp",
+   "desde": "2023",
+   "formula": "minoria",
+   "apoyos": "Gobierna sola y depende sobre todo de Vox para sacar adelante sus leyes y presupuestos.",
+   "escanos": [
+    [
+     "pp",
+     25
+    ],
+    [
+     "psoe",
+     18
+    ],
+    [
+     "vox",
+     8
+    ],
+    [
+     "mes",
+     4
+    ],
+    [
+     "mxme",
+     2
+    ],
+    [
+     "podemos",
+     1,
+     "Unidas Podemos"
+    ],
+    [
+     "saunio",
+     1
+    ]
+   ],
+   "elecciones": "2023-05-28",
+   "proximas": "mayo de 2027",
+   "poblacion": 1237480,
+   "total": 59
+  },
+  {
+   "id": "canarias",
+   "nombre": "Canarias",
+   "presidencia": "Fernando Clavijo",
+   "partido": "cc",
+   "desde": "2023",
+   "formula": "coalicion",
+   "socios": [
+    "pp"
+   ],
+   "apoyos": "Cuentan además con el apoyo de AHI y de ASG, con los que superan la mayoría.",
+   "escanos": [
+    [
+     "psoe",
+     23
+    ],
+    [
+     "cc",
+     19
+    ],
+    [
+     "pp",
+     15
+    ],
+    [
+     "nc",
+     5
+    ],
+    [
+     "vox",
+     4
+    ],
+    [
+     "asg",
+     3
+    ],
+    [
+     "ahi",
+     1
+    ]
+   ],
+   "elecciones": "2023-05-28",
+   "proximas": "mayo de 2027",
+   "poblacion": 2249976,
+   "total": 70
+  },
+  {
+   "id": "cantabria",
+   "nombre": "Cantabria",
+   "presidencia": "María José Sáenz de Buruaga",
+   "partido": "pp",
+   "desde": "2023",
+   "formula": "minoria",
+   "apoyos": "Gobierna sola y negocia cada votación importante con otros grupos.",
+   "escanos": [
+    [
+     "pp",
+     15
+    ],
+    [
+     "prc",
+     8
+    ],
+    [
+     "psoe",
+     8
+    ],
+    [
+     "vox",
+     4
+    ]
+   ],
+   "elecciones": "2023-05-28",
+   "proximas": "mayo de 2027",
+   "poblacion": 593964,
+   "total": 35
+  },
+  {
+   "id": "castillalamancha",
+   "nombre": "Castilla-La Mancha",
+   "presidencia": "Emiliano García-Page",
+   "partido": "psoe",
+   "desde": "2015",
+   "formula": "mayoria",
+   "escanos": [
+    [
+     "psoe",
+     17
+    ],
+    [
+     "pp",
+     12
+    ],
+    [
+     "vox",
+     4
+    ]
+   ],
+   "elecciones": "2023-05-28",
+   "proximas": "mayo de 2027",
+   "poblacion": 2119234,
+   "total": 33
+  },
+  {
+   "id": "castillayleon",
+   "nombre": "Castilla y León",
+   "presidencia": "Alfonso Fernández Mañueco",
+   "partido": "pp",
+   "desde": "2019",
+   "formula": "coalicion",
+   "socios": [
+    "vox"
+   ],
+   "desde_formula": "junio de 2026",
+   "escanos": [
+    [
+     "pp",
+     33
+    ],
+    [
+     "psoe",
+     30
+    ],
+    [
+     "vox",
+     14
+    ],
+    [
+     "upl",
+     3
+    ],
+    [
+     "sy",
+     1
+    ],
+    [
+     "xav",
+     1
+    ]
+   ],
+   "elecciones": "2026-03-15",
+   "proximas": "como tarde en 2030",
+   "poblacion": 2398500,
+   "total": 82
+  },
+  {
+   "id": "cataluna",
+   "nombre": "Cataluña",
+   "presidencia": "Salvador Illa",
+   "partido": "psoe",
+   "marca": "PSC",
+   "desde": "2024",
+   "formula": "minoria",
+   "apoyos": "Gobierna solo. ERC y los Comuns le votaron en la investidura y negocia con ellos leyes y presupuestos.",
+   "escanos": [
+    [
+     "psoe",
+     42,
+     "PSC"
+    ],
+    [
+     "junts",
+     35
+    ],
+    [
+     "erc",
+     20
+    ],
+    [
+     "pp",
+     15
+    ],
+    [
+     "vox",
+     11
+    ],
+    [
+     "comuns",
+     6
+    ],
+    [
+     "cup",
+     4
+    ],
+    [
+     "ac",
+     2
+    ]
+   ],
+   "elecciones": "2024-05-12",
+   "proximas": "como tarde en 2028",
+   "poblacion": 8146265,
+   "total": 135
+  },
+  {
+   "id": "valenciana",
+   "nombre": "Comunitat Valenciana",
+   "presidencia": "Juanfran Pérez Llorca",
+   "partido": "pp",
+   "desde": "2025",
+   "formula": "minoria",
+   "apoyos": "Gobierna solo con el apoyo de Vox desde fuera del gobierno.",
+   "escanos": [
+    [
+     "pp",
+     40
+    ],
+    [
+     "psoe",
+     31
+    ],
+    [
+     "compromis",
+     15
+    ],
+    [
+     "vox",
+     13
+    ]
+   ],
+   "elecciones": "2023-05-28",
+   "proximas": "mayo de 2027",
+   "poblacion": 5415843,
+   "total": 99
+  },
+  {
+   "id": "extremadura",
+   "nombre": "Extremadura",
+   "presidencia": "María Guardiola",
+   "partido": "pp",
+   "desde": "2023",
+   "formula": "coalicion",
+   "socios": [
+    "vox"
+   ],
+   "desde_formula": "abril de 2026",
+   "escanos": [
+    [
+     "pp",
+     29
+    ],
+    [
+     "psoe",
+     18
+    ],
+    [
+     "vox",
+     11
+    ],
+    [
+     "unidas",
+     7
+    ]
+   ],
+   "elecciones": "2025-12-21",
+   "proximas": "como tarde en 2030",
+   "poblacion": 1051638,
+   "total": 65
+  },
+  {
+   "id": "galicia",
+   "nombre": "Galicia",
+   "presidencia": "Alfonso Rueda",
+   "partido": "pp",
+   "desde": "2022",
+   "formula": "mayoria",
+   "escanos": [
+    [
+     "pp",
+     40
+    ],
+    [
+     "bng",
+     25
+    ],
+    [
+     "psoe",
+     9,
+     "PSdeG"
+    ],
+    [
+     "do",
+     1
+    ]
+   ],
+   "elecciones": "2024-02-18",
+   "proximas": "como tarde en 2028",
+   "poblacion": 2713169,
+   "total": 75
+  },
+  {
+   "id": "madrid",
+   "nombre": "Comunidad de Madrid",
+   "presidencia": "Isabel Díaz Ayuso",
+   "partido": "pp",
+   "desde": "2019",
+   "formula": "mayoria",
+   "escanos": [
+    [
+     "pp",
+     70
+    ],
+    [
+     "mm",
+     27
+    ],
+    [
+     "psoe",
+     27
+    ],
+    [
+     "vox",
+     11
+    ]
+   ],
+   "elecciones": "2023-05-28",
+   "proximas": "mayo de 2027",
+   "poblacion": 7137031,
+   "total": 135
+  },
+  {
+   "id": "murcia",
+   "nombre": "Región de Murcia",
+   "presidencia": "Fernando López Miras",
+   "partido": "pp",
+   "desde": "2017",
+   "formula": "minoria",
+   "apoyos": "Gobierna solo desde que Vox salió del gobierno en 2024; necesita a Vox para aprobar leyes y presupuestos.",
+   "escanos": [
+    [
+     "pp",
+     21
+    ],
+    [
+     "psoe",
+     13
+    ],
+    [
+     "vox",
+     9
+    ],
+    [
+     "podemosiu",
+     2
+    ]
+   ],
+   "elecciones": "2023-05-28",
+   "proximas": "mayo de 2027",
+   "poblacion": 1589138,
+   "total": 45
+  },
+  {
+   "id": "navarra",
+   "nombre": "Navarra",
+   "presidencia": "María Chivite",
+   "partido": "psoe",
+   "marca": "PSN",
+   "desde": "2019",
+   "formula": "coalicion",
+   "socios": [
+    "gbai",
+    "contigo"
+   ],
+   "apoyos": "Juntos no llegan a la mayoría: EH Bildu facilitó la investidura con su abstención.",
+   "escanos": [
+    [
+     "upn",
+     15
+    ],
+    [
+     "psoe",
+     11,
+     "PSN"
+    ],
+    [
+     "bildu",
+     9
+    ],
+    [
+     "gbai",
+     7
+    ],
+    [
+     "contigo",
+     3
+    ],
+    [
+     "pp",
+     3
+    ],
+    [
+     "vox",
+     2
+    ]
+   ],
+   "elecciones": "2023-05-28",
+   "proximas": "mayo de 2027",
+   "poblacion": 683500,
+   "total": 50
+  },
+  {
+   "id": "paisvasco",
+   "nombre": "País Vasco",
+   "presidencia": "Imanol Pradales",
+   "partido": "pnv",
+   "desde": "2024",
+   "formula": "coalicion",
+   "socios": [
+    "psoe"
+   ],
+   "escanos": [
+    [
+     "pnv",
+     27
+    ],
+    [
+     "bildu",
+     27
+    ],
+    [
+     "psoe",
+     12,
+     "PSE-EE"
+    ],
+    [
+     "pp",
+     7
+    ],
+    [
+     "sumar",
+     1
+    ],
+    [
+     "vox",
+     1
+    ]
+   ],
+   "elecciones": "2024-04-21",
+   "proximas": "como tarde en 2028",
+   "poblacion": 2242342,
+   "total": 75
+  },
+  {
+   "id": "larioja",
+   "nombre": "La Rioja",
+   "presidencia": "Gonzalo Capellán",
+   "partido": "pp",
+   "desde": "2023",
+   "formula": "mayoria",
+   "escanos": [
+    [
+     "pp",
+     17
+    ],
+    [
+     "psoe",
+     12
+    ],
+    [
+     "vox",
+     2
+    ],
+    [
+     "podemosiu",
+     2
+    ]
+   ],
+   "elecciones": "2023-05-28",
+   "proximas": "mayo de 2027",
+   "poblacion": 327286,
+   "total": 33
+  },
+  {
+   "id": "ceuta",
+   "nombre": "Ceuta",
+   "ciudad": true,
+   "presidencia": "Juan Jesús Vivas",
+   "partido": "pp",
+   "desde": "2001",
+   "formula": "minoria",
+   "apoyos": "Gobierna solo y pacta según la votación.",
+   "escanos": [
+    [
+     "pp",
+     9
+    ],
+    [
+     "psoe",
+     6
+    ],
+    [
+     "vox",
+     5
+    ],
+    [
+     "mdyc",
+     3
+    ],
+    [
+     "ceutaya",
+     2
+    ]
+   ],
+   "elecciones": "2023-05-28",
+   "proximas": "mayo de 2027",
+   "poblacion": 83595,
+   "total": 25
+  },
+  {
+   "id": "melilla",
+   "nombre": "Melilla",
+   "ciudad": true,
+   "presidencia": "Juan José Imbroda",
+   "partido": "pp",
+   "desde": "2023",
+   "formula": "mayoria",
+   "escanos": [
+    [
+     "pp",
+     14
+    ],
+    [
+     "cpm",
+     5
+    ],
+    [
+     "psoe",
+     3
+    ],
+    [
+     "vox",
+     2
+    ],
+    [
+     "sml",
+     1
+    ]
+   ],
+   "elecciones": "2023-05-28",
+   "proximas": "mayo de 2027",
+   "poblacion": 86780,
+   "total": 25
+  }
+ ],
+ "provincias": [
+  {
+   "id": "almeria",
+   "nombre": "Almería",
+   "ccaa": "andalucia",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 773577
+  },
+  {
+   "id": "cadiz",
+   "nombre": "Cádiz",
+   "ccaa": "andalucia",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 1257041
+  },
+  {
+   "id": "cordoba",
+   "nombre": "Córdoba",
+   "ccaa": "andalucia",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 772153
+  },
+  {
+   "id": "granada",
+   "nombre": "Granada",
+   "ccaa": "andalucia",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 942618
+  },
+  {
+   "id": "huelva",
+   "nombre": "Huelva",
+   "ccaa": "andalucia",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 535703
+  },
+  {
+   "id": "jaen",
+   "nombre": "Jaén",
+   "ccaa": "andalucia",
+   "tipo": "diputacion",
+   "partido": "psoe",
+   "poblacion": 617604
+  },
+  {
+   "id": "malaga",
+   "nombre": "Málaga",
+   "ccaa": "andalucia",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 1791092
+  },
+  {
+   "id": "sevilla",
+   "nombre": "Sevilla",
+   "ccaa": "andalucia",
+   "tipo": "diputacion",
+   "partido": "psoe",
+   "poblacion": 1976624
+  },
+  {
+   "id": "huesca",
+   "nombre": "Huesca",
+   "ccaa": "aragon",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 230624
+  },
+  {
+   "id": "teruel",
+   "nombre": "Teruel",
+   "ccaa": "aragon",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 136197
+  },
+  {
+   "id": "zaragoza",
+   "nombre": "Zaragoza",
+   "ccaa": "aragon",
+   "tipo": "diputacion",
+   "partido": "psoe",
+   "poblacion": 991991
+  },
+  {
+   "id": "asturias",
+   "nombre": "Asturias",
+   "ccaa": "asturias",
+   "tipo": "comunidad",
+   "partido": "psoe",
+   "poblacion": 1013529
+  },
+  {
+   "id": "mallorca",
+   "nombre": "Mallorca",
+   "ccaa": "baleares",
+   "tipo": "consell",
+   "partido": "pp",
+   "poblacion": 960270
+  },
+  {
+   "id": "menorca",
+   "nombre": "Menorca",
+   "ccaa": "baleares",
+   "tipo": "consell",
+   "partido": "pp",
+   "poblacion": 101794
+  },
+  {
+   "id": "eivissa",
+   "nombre": "Eivissa",
+   "ccaa": "baleares",
+   "tipo": "consell",
+   "partido": "pp",
+   "poblacion": 163755
+  },
+  {
+   "id": "formentera",
+   "nombre": "Formentera",
+   "ccaa": "baleares",
+   "tipo": "consell",
+   "partido": "saunio",
+   "poblacion": 11661,
+   "marca": "Sa Unió (PP y Compromís amb Formentera)"
+  },
+  {
+   "id": "grancanaria",
+   "nombre": "Gran Canaria",
+   "ccaa": "canarias",
+   "tipo": "cabildo",
+   "partido": "nc",
+   "poblacion": 870608
+  },
+  {
+   "id": "lanzarote",
+   "nombre": "Lanzarote",
+   "ccaa": "canarias",
+   "tipo": "cabildo",
+   "partido": "cc",
+   "poblacion": 167406
+  },
+  {
+   "id": "fuerteventura",
+   "nombre": "Fuerteventura",
+   "ccaa": "canarias",
+   "tipo": "cabildo",
+   "partido": "cc",
+   "poblacion": 129541
+  },
+  {
+   "id": "tenerife",
+   "nombre": "Tenerife",
+   "ccaa": "canarias",
+   "tipo": "cabildo",
+   "partido": "cc",
+   "poblacion": 961745
+  },
+  {
+   "id": "lapalma",
+   "nombre": "La Palma",
+   "ccaa": "canarias",
+   "tipo": "cabildo",
+   "partido": "cc",
+   "poblacion": 86194
+  },
+  {
+   "id": "lagomera",
+   "nombre": "La Gomera",
+   "ccaa": "canarias",
+   "tipo": "cabildo",
+   "partido": "asg",
+   "poblacion": 22442
+  },
+  {
+   "id": "elhierro",
+   "nombre": "El Hierro",
+   "ccaa": "canarias",
+   "tipo": "cabildo",
+   "partido": "psoe",
+   "poblacion": 12040
+  },
+  {
+   "id": "cantabria",
+   "nombre": "Cantabria",
+   "ccaa": "cantabria",
+   "tipo": "comunidad",
+   "partido": "pp",
+   "poblacion": 593964
+  },
+  {
+   "id": "albacete",
+   "nombre": "Albacete",
+   "ccaa": "castillalamancha",
+   "tipo": "diputacion",
+   "partido": "psoe",
+   "poblacion": 390406
+  },
+  {
+   "id": "ciudadreal",
+   "nombre": "Ciudad Real",
+   "ccaa": "castillalamancha",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 494407
+  },
+  {
+   "id": "cuenca",
+   "nombre": "Cuenca",
+   "ccaa": "castillalamancha",
+   "tipo": "diputacion",
+   "partido": "psoe",
+   "poblacion": 198216
+  },
+  {
+   "id": "guadalajara",
+   "nombre": "Guadalajara",
+   "ccaa": "castillalamancha",
+   "tipo": "diputacion",
+   "partido": "psoe",
+   "poblacion": 285390
+  },
+  {
+   "id": "toledo",
+   "nombre": "Toledo",
+   "ccaa": "castillalamancha",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 750815
+  },
+  {
+   "id": "avila",
+   "nombre": "Ávila",
+   "ccaa": "castillayleon",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 159887
+  },
+  {
+   "id": "burgos",
+   "nombre": "Burgos",
+   "ccaa": "castillayleon",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 361556
+  },
+  {
+   "id": "leon",
+   "nombre": "León",
+   "ccaa": "castillayleon",
+   "tipo": "diputacion",
+   "partido": "psoe",
+   "poblacion": 446771
+  },
+  {
+   "id": "palencia",
+   "nombre": "Palencia",
+   "ccaa": "castillayleon",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 158687
+  },
+  {
+   "id": "salamanca",
+   "nombre": "Salamanca",
+   "ccaa": "castillayleon",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 328779
+  },
+  {
+   "id": "segovia",
+   "nombre": "Segovia",
+   "ccaa": "castillayleon",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 158470
+  },
+  {
+   "id": "soria",
+   "nombre": "Soria",
+   "ccaa": "castillayleon",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 90234
+  },
+  {
+   "id": "valladolid",
+   "nombre": "Valladolid",
+   "ccaa": "castillayleon",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 528841
+  },
+  {
+   "id": "zamora",
+   "nombre": "Zamora",
+   "ccaa": "castillayleon",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 165275
+  },
+  {
+   "id": "barcelona",
+   "nombre": "Barcelona",
+   "ccaa": "cataluna",
+   "tipo": "diputacion",
+   "partido": "psoe",
+   "poblacion": 5983325,
+   "marca": "PSC"
+  },
+  {
+   "id": "girona",
+   "nombre": "Girona",
+   "ccaa": "cataluna",
+   "tipo": "diputacion",
+   "partido": "junts",
+   "poblacion": 832026
+  },
+  {
+   "id": "lleida",
+   "nombre": "Lleida",
+   "ccaa": "cataluna",
+   "tipo": "diputacion",
+   "partido": "erc",
+   "poblacion": 456106
+  },
+  {
+   "id": "tarragona",
+   "nombre": "Tarragona",
+   "ccaa": "cataluna",
+   "tipo": "diputacion",
+   "partido": "erc",
+   "poblacion": 874808
+  },
+  {
+   "id": "alicante",
+   "nombre": "Alicante",
+   "ccaa": "valenciana",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 2030037
+  },
+  {
+   "id": "castellon",
+   "nombre": "Castellón",
+   "ccaa": "valenciana",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 627173
+  },
+  {
+   "id": "valencia",
+   "nombre": "Valencia",
+   "ccaa": "valenciana",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 2758633
+  },
+  {
+   "id": "badajoz",
+   "nombre": "Badajoz",
+   "ccaa": "extremadura",
+   "tipo": "diputacion",
+   "partido": "psoe",
+   "poblacion": 663886
+  },
+  {
+   "id": "caceres",
+   "nombre": "Cáceres",
+   "ccaa": "extremadura",
+   "tipo": "diputacion",
+   "partido": "psoe",
+   "poblacion": 387752
+  },
+  {
+   "id": "acoruna",
+   "nombre": "A Coruña",
+   "ccaa": "galicia",
+   "tipo": "diputacion",
+   "partido": "psoe",
+   "poblacion": 1135612
+  },
+  {
+   "id": "lugo",
+   "nombre": "Lugo",
+   "ccaa": "galicia",
+   "tipo": "diputacion",
+   "partido": "psoe",
+   "poblacion": 325759
+  },
+  {
+   "id": "ourense",
+   "nombre": "Ourense",
+   "ccaa": "galicia",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 305573
+  },
+  {
+   "id": "pontevedra",
+   "nombre": "Pontevedra",
+   "ccaa": "galicia",
+   "tipo": "diputacion",
+   "partido": "pp",
+   "poblacion": 946225
+  },
+  {
+   "id": "madrid",
+   "nombre": "Madrid",
+   "ccaa": "madrid",
+   "tipo": "comunidad",
+   "partido": "pp",
+   "poblacion": 7137031
+  },
+  {
+   "id": "murcia",
+   "nombre": "Murcia",
+   "ccaa": "murcia",
+   "tipo": "comunidad",
+   "partido": "pp",
+   "poblacion": 1589138
+  },
+  {
+   "id": "navarra",
+   "nombre": "Navarra",
+   "ccaa": "navarra",
+   "tipo": "comunidad",
+   "partido": "psoe",
+   "poblacion": 683500,
+   "marca": "PSN"
+  },
+  {
+   "id": "alava",
+   "nombre": "Álava",
+   "ccaa": "paisvasco",
+   "tipo": "foral",
+   "partido": "pnv",
+   "poblacion": 342161
+  },
+  {
+   "id": "bizkaia",
+   "nombre": "Bizkaia",
+   "ccaa": "paisvasco",
+   "tipo": "foral",
+   "partido": "pnv",
+   "poblacion": 1166816
+  },
+  {
+   "id": "gipuzkoa",
+   "nombre": "Gipuzkoa",
+   "ccaa": "paisvasco",
+   "tipo": "foral",
+   "partido": "pnv",
+   "poblacion": 733365
+  },
+  {
+   "id": "larioja",
+   "nombre": "La Rioja",
+   "ccaa": "larioja",
+   "tipo": "comunidad",
+   "partido": "pp",
+   "poblacion": 327286
+  },
+  {
+   "id": "ceuta",
+   "nombre": "Ceuta",
+   "ccaa": "ceuta",
+   "tipo": "comunidad",
+   "partido": "pp",
+   "poblacion": 83595
+  },
+  {
+   "id": "melilla",
+   "nombre": "Melilla",
+   "ccaa": "melilla",
+   "tipo": "comunidad",
+   "partido": "pp",
+   "poblacion": 86780
+  }
+ ]
+}

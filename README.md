@@ -11,6 +11,9 @@ Web: https://alpaib.github.io/monitor-politico-datos/ (proyecto en pruebas).
 - `docs/datos/presupuestos.json`: situación de los presupuestos del Estado y de las 17 comunidades.
 - `docs/datos/fechas.json`: próximas fechas.
 - `docs/datos/glosario.json`: los términos que la página enlaza y explica.
+- `docs/datos/gobiernos.json`: quién preside cada comunidad, con qué socios y escaños, y quién preside cada diputación, cabildo y consell, con la población oficial (INE, 1 de enero de 2025).
+- `docs/datos/bulos.json`: bulos ya desmentidos por verificadores (Maldita.es, Newtral, EFE Verifica o Verificat), resumidos y enlazados.
+- `docs/mapa-ccaa.json` y `docs/mapa-provincias.json`: mapas del IGN (CC BY 4.0) vía es-atlas.
 
 Antes de subir cambios a los datos: `python scripts/validar.py` (comprueba el formato y los ordena).
 
