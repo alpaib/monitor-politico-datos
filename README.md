@@ -1,0 +1,11 @@
+# Datos del Monitor político
+
+Cada mañana de lunes a sábado, un proceso de GitHub Actions descarga el sumario del Boletín Oficial del Estado desde su [API de datos abiertos](https://www.boe.es/datosabiertos/) y lo guarda en `data/boe/`:
+
+- `AAAA-MM-DD.json`: el sumario completo, tal como lo da la API.
+- `AAAA-MM-DD-resumen.json`: solo las disposiciones generales (sección I), con título, identificador y enlaces.
+- `ultimo-resumen.json`: el resumen más reciente.
+
+Los textos del BOE son disposiciones oficiales sin derechos de autor (art. 13 de la Ley de Propiedad Intelectual). El texto que vale es siempre el publicado en boe.es.
+
+Para descargar un día concreto: pestaña *Actions* → *Sumario diario del BOE* → *Run workflow* y escribe la fecha.
