@@ -7,7 +7,9 @@ data/ccaa/descubrimiento.json para elegir las fuentes de scripts/boletines.json.
 """
 import json
 import re
+import ssl
 import sys
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -38,6 +40,21 @@ PORTADAS = {
     "larioja": ["https://web.larioja.org/bor-portada", "https://ias1.larioja.org/boletin/Bor_Boletin_visor_Servlet"],
 }
 PISTA = re.compile(r"rss|atom|feed|\.xml|sindica|syndic", re.I)
+# páginas intermedias que suelen listar las fuentes
+PUENTE = re.compile(r"rss|feed|sindica|suscri|subscri|datos.?abiertos|dades.?obertes|open.?data|ultimo|último|sumario|sumari", re.I)
+URL_EN_TEXTO = re.compile(r"""(https?://[^"'\s<>]+?(?:\.rss|\.xml|/rss[^"'\s<>]*|rss\.do[^"'\s<>]*|feed[^"'\s<>]*))["'\s<]""", re.I)
+HOY = datetime.now(timezone.utc).strftime("%Y%m%d")
+CONJETURAS = {
+    "aragon": [f"https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERLST&BASE=BOLE&DOCS=1-100&SEC=OPENDATABOAXML&OUTPUTMODE=XML&SEPARADOR=&PUBL-C={HOY}",
+               f"https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERLST&BASE=BOLE&DOCS=1-100&SEC=OPENDATABOAJSON&OUTPUTMODE=JSON&SEPARADOR=&PUBL-C={HOY}"],
+    "valenciana": ["https://dogv.gva.es/es/rss", "https://dogv.gva.es/rss", "https://dogv.gva.es/es/web/dogv/rss"],
+    "cataluna": ["https://dogc.gencat.cat/ca/rss/", "https://dogc.gencat.cat/es/rss/", "https://portaldogc.gencat.cat/utilsEADOP/PDF/rss.xml"],
+    "galicia": ["https://www.xunta.gal/diario-oficial-galicia/rss/Sumario_es.rss", "https://www.xunta.gal/diario-oficial-galicia/rss/Sumario_gl.rss"],
+    "navarra": ["https://bon.navarra.es/es/rss", "https://bon.navarra.es/rss"],
+    "castillalamancha": ["https://docm.jccm.es/docm/rss.do", "https://docm.jccm.es/docm/rss"],
+    "larioja": ["https://web.larioja.org/bor-rss", "https://web.larioja.org/rss/bor"],
+    "murcia": ["https://www.borm.es/rss", "https://www.borm.es/services/rss"],
+}
 
 
 class Enlaces(HTMLParser):
@@ -53,10 +70,33 @@ class Enlaces(HTMLParser):
                 self.hrefs.append(a["href"])
 
 
-def bajar(url, limite=3_000_000):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        return r.status, r.headers.get("Content-Type", ""), r.read(limite)
+CTX_VIEJO = ssl.create_default_context()
+CTX_VIEJO.set_ciphers("DEFAULT@SECLEVEL=1")
+
+
+def bajar(url, limite=3_000_000, timeout=40):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*", "Accept-Language": "es-ES,es;q=0.9"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.status, r.headers.get("Content-Type", ""), r.read(limite)
+    except urllib.error.URLError as e:
+        if "SSL" not in str(e):
+            raise
+        with urllib.request.urlopen(req, timeout=timeout, context=CTX_VIEJO) as r:
+            return r.status, r.headers.get("Content-Type", ""), r.read(limite)
+
+
+def enlaces_de(url, datos):
+    html = datos.decode("utf-8", "replace")
+    parser = Enlaces()
+    parser.feed(html)
+    out = {urljoin(url, h.strip()) for h in parser.hrefs}
+    out |= {m.group(1) for m in URL_EN_TEXTO.finditer(html)}
+    puentes = set()
+    for m in re.finditer(r"""<a\b[^>]*href=["']([^"']+)["'][^>]*>(.*?)</a>""", html, re.I | re.S):
+        if PUENTE.search(m.group(1) + " " + re.sub("<[^>]+>", " ", m.group(2))):
+            puentes.add(urljoin(url, m.group(1).strip()))
+    return {u for u in out if u.startswith("http")}, {u for u in puentes if u.startswith("http")}
 
 
 def leer_fuente(datos):
@@ -92,19 +132,27 @@ def main():
             continue
         res = {"portadas": [], "candidatas": []}
         vistos = set()
+        puentes = set()
         for p in portadas:
             try:
                 st, ct, datos = bajar(p)
                 res["portadas"].append({"url": p, "estado": st})
-                parser = Enlaces()
-                parser.feed(datos.decode("utf-8", "replace"))
-                for h in parser.hrefs:
-                    u = urljoin(p, h.strip())
-                    if u.startswith("http") and u not in vistos:
-                        vistos.add(u)
+                fe, pu = enlaces_de(p, datos)
+                vistos |= fe
+                puentes |= pu
             except Exception as e:  # noqa: BLE001
                 res["portadas"].append({"url": p, "error": str(e)[:200]})
-        for u in list(vistos)[:40]:
+        res["puentes"] = []
+        for p in sorted(puentes - set(portadas))[:12]:
+            try:
+                st, ct, datos = bajar(p)
+                fe, _ = enlaces_de(p, datos)
+                res["puentes"].append({"url": p, "estado": st, "enlaces": len(fe)})
+                vistos |= fe
+            except Exception as e:  # noqa: BLE001
+                res["puentes"].append({"url": p, "error": str(e)[:120]})
+        vistos |= set(CONJETURAS.get(ccaa, []))
+        for u in sorted(vistos)[:60]:
             c = {"url": u}
             try:
                 st, ct, datos = bajar(u, 1_500_000)
@@ -112,6 +160,8 @@ def main():
                 f = leer_fuente(datos)
                 if f:
                     c["fuente"] = {"formato": f[0], "titulo": f[1][:140], "items": f[2], "muestra": f[3]}
+                elif datos.lstrip()[:1] in (b"<", b"{", b"["):
+                    c["inicio"] = datos[:300].decode("utf-8", "replace")
             except Exception as e:  # noqa: BLE001
                 c["error"] = str(e)[:200]
             res["candidatas"].append(c)
