@@ -1,0 +1,3 @@
+Atkinson Hyperlegible Next, de Braille Institute of America.
+Licencia: SIL Open Font License 1.1 (https://openfontlicense.org).
+Se incluye aquí para generar las imágenes y vídeos de redes con la misma letra que la web.

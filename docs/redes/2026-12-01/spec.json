@@ -1,0 +1,71 @@
+{
+ "fecha": "Martes, 1 de diciembre",
+ "portada": {
+  "titular": "Sánchez deja de liderar el PSOE. El PP prepara su negociación con Vox",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto."
+ },
+ "claves": [
+  {
+   "icono": "gobierno",
+   "etq": "PSOE",
+   "titular": "Sánchez dimite como líder del PSOE",
+   "txt": "Deja de ser secretario general del partido después de perder las elecciones del 29 de noviembre.",
+   "claro": "Sigue siendo presidente del Gobierno en funciones: solo se ocupa del día a día hasta que haya un Gobierno nuevo.",
+   "fuente": "Euronews"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "PSOE",
+   "titular": "El partido tendrá una gestora",
+   "txt": "Es una dirección provisional. Llevará el PSOE hasta que elija a su nuevo líder.",
+   "fuente": "Euronews"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Formar Gobierno",
+   "titular": "PP y Vox preparan su negociación",
+   "txt": "Feijóo reúne hoy a los dirigentes del PP. Juntos, PP y Vox tienen más de la mitad de los diputados.",
+   "claro": "Si llegan a un acuerdo, Feijóo puede ser elegido presidente en la investidura.",
+   "fuente": "EFE y elDiario.es"
+  },
+  {
+   "icono": "lupa",
+   "etq": "Elecciones",
+   "titular": "El recuento oficial empieza el viernes",
+   "txt": "El 4 de diciembre empieza el escrutinio oficial de los votos del 29 de noviembre.",
+   "claro": "Todavía puede cambiar algún escaño.",
+   "fuente": "Ley electoral (LOREG, art. 103)"
+  },
+  {
+   "icono": "educacion",
+   "etq": "Galicia",
+   "titular": "Galicia limita los móviles en clase",
+   "txt": "Publica su ley de educación digital: limita el uso de pantallas y móviles en el aula según la edad.",
+   "claro": "Afecta a los colegios e institutos de Galicia.",
+   "fuente": "Diario Oficial de Galicia"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "variante": "color",
+ "instagram": {
+  "texto": "Sánchez deja la dirección del PSOE y el PP prepara su negociación con Vox. Te lo contamos en un minuto.\n\nFuentes y más detalle en la web (enlace en la biografía). Contenido elaborado con IA a partir de fuentes públicas.\n\n#política #España #elecciones #actualidad",
+  "alt": [
+   "Portada: Sánchez deja de liderar el PSOE. El PP prepara su negociación con Vox.",
+   "Sánchez dimite como líder del PSOE. Sigue siendo presidente en funciones.",
+   "El PSOE tendrá una gestora hasta elegir nuevo líder.",
+   "PP y Vox preparan su negociación. Juntos tienen más de la mitad de los diputados.",
+   "El recuento oficial empieza el viernes 4 de diciembre.",
+   "Galicia limita los móviles en clase con su ley de educación digital.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Sánchez deja el liderazgo del PSOE y el PP prepara su negociación con Vox",
+  "texto": "Lo de hoy en política, en un minuto. Hecho con IA a partir de fuentes públicas. #política #España #actualidad"
+ }
+}

@@ -1,0 +1,46 @@
+name: Imágenes y vídeos de redes
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - docs/redes/*/spec.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redes-render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar
+        run: |
+          pip install -q playwright
+          which google-chrome || python -m playwright install --with-deps chromium
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Generar
+        run: |
+          CAMBIADAS=$(git diff --name-only HEAD~1 HEAD -- 'docs/redes/*/spec.json' | xargs -r -n1 dirname | xargs -r -n1 basename)
+          echo "Carpetas: $CAMBIADAS"
+          python scripts/redes/render.py $CAMBIADAS
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/redes
+          git diff --cached --quiet || git commit -m "Redes: imágenes y vídeo"
+          git pull --rebase
+          git push
