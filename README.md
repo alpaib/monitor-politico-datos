@@ -14,6 +14,7 @@ Web: https://alpaib.github.io/monitor-politico-datos/ (proyecto en pruebas).
 - `docs/datos/gobiernos.json`: quién preside cada comunidad, con qué socios y escaños, y quién preside cada diputación, cabildo y consell, con la población oficial (INE, 1 de enero de 2025).
 - `docs/datos/bulos.json`: bulos ya desmentidos por verificadores (Maldita.es, Newtral, EFE Verifica o Verificat), resumidos y enlazados.
 - `docs/datos/balance.json`: balance de legislaturas. `anterior`: promesas de la XV legislatura con su estado (`cumplida`, `a-medias`, `no`), qué pasó, por qué y la fuente. `actual`: propuestas de PP y Vox por temas; cada propuesta puede llevar `estado` (`programa`, `acuerdo`, `en-marcha`, `aprobada`, `descartada`) para seguir su cumplimiento.
+- `docs/datos/votaciones-xv.json`: todas las votaciones del Pleno de la XV legislatura (2023-2026), generado desde los datos abiertos del Congreso. No se edita a mano. Cada votación: `[id, fecha, tipo, texto, detalle, resultado (a/r/e), [sí, no, abst., no vota], votos por partido en el orden de «partidos» (o null si fue por llamamiento)]`.
 - `docs/mapa-ccaa.json` y `docs/mapa-provincias.json`: mapas del IGN (CC BY 4.0) vía es-atlas.
 
 Antes de subir cambios a los datos: `python scripts/validar.py` (comprueba el formato y los ordena).

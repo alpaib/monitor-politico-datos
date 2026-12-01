@@ -366,6 +366,57 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 .ojo{margin-top:28px;padding:16px 18px;border-radius:16px;border-left:5px solid var(--anv);background:var(--anw);max-width:820px}
 .ojo h3{margin-bottom:6px}
 
+/* votaciones de la XV legislatura */
+.vx{margin-top:56px;border-top:1px solid var(--rule);padding-top:30px}
+.vx>h2{font-size:clamp(24px,4vw,30px);line-height:1.2;max-width:820px}
+.vx h3{font-size:21px;margin-top:38px}
+.vx h3+p{margin-top:6px;max-width:720px}
+.pchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pchip{font:inherit;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 13px;border-radius:99px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+.pchip i{width:11px;height:11px;border-radius:3px;background:var(--c);flex:none}
+.pchip[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.afin,.gana{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:9px;max-width:760px}
+.afin li,.gana li{display:grid;grid-template-columns:118px minmax(0,1fr) 52px;align-items:center;gap:12px;font-size:15px}
+.afin .n,.gana .n{display:flex;align-items:center;gap:7px;font-weight:700;min-width:0}
+.afin .n i,.gana .n i{width:11px;height:11px;border-radius:3px;background:var(--c);flex:none}
+.afin .bar,.gana .bar{height:16px;border-radius:5px;background:var(--panel);overflow:hidden;display:flex}
+.afin .bar i{display:block;height:100%;background:var(--c)}
+.afin b,.gana b{text-align:right;font-variant-numeric:tabular-nums}
+.gana .g1{background:var(--tq)}.gana .g2{background:repeating-linear-gradient(135deg,var(--tq) 0 3px,var(--tqw) 3px 7px)}.gana .g3{background:color-mix(in srgb,var(--mute) 40%,var(--bg))}
+.vx .vkey{margin-top:10px}
+.vx .vkey i{border-radius:3px}
+.vxf{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:10px 12px;align-items:end;margin-top:16px;max-width:980px}
+.vxf label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:700}
+.vxf input{font:inherit;font-size:17px;padding:10px 14px;min-height:46px;border:1.5px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink)}
+.sugs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center;font-size:15px}
+.sugs button{font:inherit;font-size:15px;color:var(--an);background:none;border:0;padding:4px 2px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.vxn{margin-top:16px;font-size:16px}
+.vxl{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:10px;max-width:980px}
+.vxi{border:1px solid var(--rule);border-radius:14px}
+.vxi>summary{list-style:none;cursor:pointer;padding:12px 16px 14px;display:grid;gap:5px}
+.vxi>summary::-webkit-details-marker{display:none}
+.vxi>summary:hover .tt{text-decoration:underline;text-underline-offset:3px}
+.vxi .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14px;color:var(--mute)}
+.vxi .tt{font-weight:700;font-size:17px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.vxi[open] .tt{display:block}
+.vxi .dd2{font-size:15px;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vxi[open] .dd2{display:block}
+.mini{display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--panel);max-width:440px;margin-top:4px}
+.mini .v-si{background:var(--tqv)}.mini .v-ab{background:color-mix(in srgb,var(--anv) 40%,var(--bg))}.mini .v-no{background:var(--ink)}
+.cuenta{font-size:14px;color:var(--mute)}
+.pill.r-a{background:var(--tq);color:var(--bg)}.pill.r-r{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.pill.r-e{color:var(--mute);border:1.5px dashed var(--mute)}
+.pill.tp{background:var(--panel);color:var(--ink);font-weight:600}
+.vxd{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px 32px;padding:4px 16px 16px;align-items:start}
+.vxt{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.vxt th{font-size:13px;color:var(--mute);font-weight:700;text-align:right;padding:4px 6px;border-bottom:1px solid var(--rule)}
+.vxt th:first-child,.vxt td:first-child{text-align:left}
+.vxt td{padding:5px 6px;text-align:right;border-bottom:1px solid var(--rule)}
+.vxt td:first-child{font-weight:700;white-space:nowrap}
+.vxt td i{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:6px}
+.vxt td.max{background:var(--tqw);font-weight:700}
+.vxd .fuente{margin-top:10px}
+.mas{margin-top:14px}
+
 /* balance */
 .bal-cab{margin-top:26px;max-width:820px}
 .bal-cab p{margin-top:8px}
@@ -424,7 +475,10 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 .portada-in{grid-template-columns:minmax(0,1fr)}
 .hoy{grid-template-columns:minmax(0,1fr);grid-template-areas:"lista" "mia" "prox";gap:28px}
 .rail{display:contents}.h-mia{grid-area:mia}.h-prox{grid-area:prox}
-.dos,.hc-zona,.metodo,.gcols,.pres-zona,.gob-zona{grid-template-columns:minmax(0,1fr)}
+.dos,.hc-zona,.metodo,.gcols,.pres-zona,.gob-zona,.vxd{grid-template-columns:minmax(0,1fr)}
+.vxf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.vxf label:first-child{grid-column:1/-1}
+.afin li,.gana li{grid-template-columns:92px minmax(0,1fr) 46px;gap:8px}
+.vxd{padding:4px 12px 14px}
 .pgrid,.guia{grid-template-columns:repeat(2,minmax(0,1fr))}
 .comp thead{display:none}.comp,.comp tbody,.comp tr,.comp th,.comp td{display:block}.comp tr{padding:10px 0;border-bottom:1px solid var(--rule)}.comp th,.comp td{border:0;padding:4px 10px}.comp tbody th{width:auto;padding-left:0;font-size:17px}.comp td::before{content:attr(data-l);display:block;font-size:13px;font-weight:700;color:var(--mute)}.comp td.cc{border-radius:8px}
 .cards{grid-template-columns:minmax(0,1fr)}
@@ -516,6 +570,10 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <div class="hc-top" id="hctools"></div>
 <div class="hc-zona"><div id="hcfig"></div><div id="hcside"></div></div>
 <p class="nota-pie" id="hcnote"></p>
+<div class="vx" id="vx">
+<h2>Cómo se votó en la legislatura anterior (2023-2026)</h2>
+<div id="vx-cuerpo"><p class="vacio">Cargando las votaciones…</p></div>
+</div>
 </div>
 </section>
 
@@ -604,12 +662,13 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <div>
 <p>Lo redacta cada mañana, de lunes a sábado, una inteligencia artificial (Claude) a partir de fuentes públicas. Cada noticia enlaza a su fuente y dice de qué tipo es: <b>fuente oficial</b> si sale del BOE, de un boletín autonómico, del Gobierno o de un parlamento; <b>prensa</b> si sale de un medio de comunicación. Si un resumen y la fuente oficial no coinciden, vale la fuente oficial.</p>
 <p>Está escrito para quien no sigue la política: frases cortas, palabras corrientes y, debajo de cada noticia, qué significa en la práctica. Cuenta lo que se aprueba y lo que cambia, sin opinar. Los sábados añade un resumen de la semana.</p>
-<p>Los colores de la web, turquesa y añil, se eligieron porque no se asocian a ningún partido. Solo el Congreso, los mapas de gobiernos y las columnas de PP y Vox del balance usan los colores habituales de cada partido, para reconocerlos de un vistazo. En el gráfico del Congreso los partidos se ordenan de forma aproximada de izquierda a derecha, como suelen hacerlo los medios; es solo una convención para dibujarlo.</p><p>El balance de legislaturas compara lo prometido con lo que de verdad se aprobó y enlaza la fuente de cada medida. Las propuestas de PP y Vox se resumen de sus programas, sin valorarlas.</p><p>La sección de bulos solo recoge lo que ya han revisado verificadores independientes (Maldita.es, Newtral, EFE Verifica y Verificat). Se resume con palabras propias y se enlaza siempre la verificación completa.</p>
+<p>Los colores de la web, turquesa y añil, se eligieron porque no se asocian a ningún partido. Solo el Congreso, los mapas de gobiernos y las columnas de PP y Vox del balance usan los colores habituales de cada partido, para reconocerlos de un vistazo. En el gráfico del Congreso los partidos se ordenan de forma aproximada de izquierda a derecha, como suelen hacerlo los medios; es solo una convención para dibujarlo.</p><p>El balance de legislaturas compara lo prometido con lo que de verdad se aprobó y enlaza la fuente de cada medida. Las propuestas de PP y Vox se resumen de sus programas, sin valorarlas.</p><p>Las votaciones de la legislatura anterior salen de los datos abiertos del Congreso. Para comparar partidos se toma lo que votó la mayoría de cada uno en cada votación; los diputados del Grupo Mixto se cuentan con su partido.</p><p>La sección de bulos solo recoge lo que ya han revisado verificadores independientes (Maldita.es, Newtral, EFE Verifica y Verificat). Se resume con palabras propias y se enlaza siempre la verificación completa.</p>
 </div>
 <div>
 <h3>Fuentes</h3>
 <ul>
 <li><a href="https://www.boe.es/">Boletín Oficial del Estado</a> y los boletines de las comunidades autónomas, que se descargan cada mañana.</li>
+<li><a href="https://www.congreso.es/es/opendata/votaciones">Datos abiertos de votaciones del Congreso</a>: todas las votaciones del Pleno de la legislatura anterior, con el voto de cada diputado.</li>
 <li><a href="https://laadministracionaldia.inap.es/">La Administración al Día</a>, del Instituto Nacional de Administración Pública.</li>
 <li><a href="https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/index.aspx">Referencias del Consejo de Ministros</a>.</li>
 <li><a href="https://www.congreso.es/">Congreso</a>, <a href="https://www.senado.es/">Senado</a> y parlamentos autonómicos.</li>
@@ -970,6 +1029,65 @@ const gs=GRUPOS.filter(g=>sel.has(g.id));const n=gs.reduce((a,g)=>a+g.escanos,0)
 el.innerHTML=`<p class="cifra ${ok?"si":""}">${n} escaños</p><p>${gs.map(g=>esc(g.nombre)).join(" + ")}</p><p><b>${ok?"Suman mayoría absoluta.":`Les faltan ${MAYORIA-n} para la mayoría absoluta.`}</b></p><button type="button" class="btn" data-limpiar>Quitar la selección</button>`}
 function marcaSel(){const svg=hcFig.querySelector("svg");if(!svg)return;svg.classList.toggle("dim",sel.size>0);svg.querySelectorAll("g").forEach(g=>g.classList.toggle("on",sel.has(g.dataset.k)));hcSide.querySelectorAll("button[data-g]").forEach(b=>b.setAttribute("aria-pressed",sel.has(b.dataset.g)));if(vista==="comp")pintaSuma()}
 
+/* votaciones de la XV legislatura */
+let VX=null,vxCargando=false,vxP="psoe",vxQ="",vxTipo="",vxRes="",vxAnio="",vxN=30,vxSolo="",vxAbierto="";
+const VXDIA=f=>`https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=${f.slice(8)}/${f.slice(5,7)}/${f.slice(0,4)}`;
+const RES={a:["Aprobada","r-a"],r:["Rechazada","r-r"],e:["Empate","r-e"]};
+const norm=s=>String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+function cargaVX(){if(VX||vxCargando)return;vxCargando=true;get("votaciones-xv").then(d=>{
+const P=d.partidos,T=d.textos;
+const votos=d.votos.map(a=>{const v={id:a[0],f:a[1],tp:a[2],t:T[a[3]]||"",d:a[4]>=0?T[a[4]]:"",r:a[5],tot:a[6],p:a[7],ll:a[8]||0};v.q=norm(v.t+" "+v.d);
+v.pos=v.p?v.p.map(x=>{if(!x)return null;const m=Math.max(x[0],x[1],x[2]);if(!m)return null;const k=[0,1,2].filter(i=>x[i]===m);return k.length>1?"d":"sna"[k[0]]}):null;return v});
+VX={...d,votos,P,PI:Object.fromEntries(P.map((p,i)=>[p.id,i]))};
+/* coincidencias y votaciones ganadas */
+const n=P.length,igual=[...Array(n)].map(()=>Array(n).fill(0)),ambos=[...Array(n)].map(()=>Array(n).fill(0)),gan=P.map(()=>[0,0,0]);
+votos.forEach(v=>{if(!v.pos)return;for(let i=0;i<n;i++){const a=v.pos[i];if(!a||a==="d")continue;
+if(v.r!=="e")gan[i][a==="a"?1:((a==="s")===(v.r==="a")?0:2)]++;
+for(let j=0;j<n;j++){const b=v.pos[j];if(!b||b==="d")continue;ambos[i][j]++;if(a===b)igual[i][j]++}}});
+VX.igual=igual;VX.ambos=ambos;VX.gan=gan;
+pintaVX();if(vxSolo)abreVX(vxSolo)}).catch(()=>{document.getElementById("vx-cuerpo").innerHTML=`<p class="vacio">No se han podido cargar las votaciones. Prueba a recargar la página.</p>`}).finally(()=>{vxCargando=false})}
+const sw=p=>`<i style="--c:${esc(p.c)}"></i>`;
+function pintaVX(){
+const c=document.getElementById("vx-cuerpo");if(!VX)return;
+const P=VX.P,V=VX.votos,nd=V.filter(v=>v.p).length,anios=[...new Set(V.map(v=>v.f.slice(0,4)))];
+c.innerHTML=`<div class="auto blk lectura"><p class="intro">Todas las votaciones del Pleno del Congreso entre septiembre de 2023 y octubre de 2026: <b>${V.length.toLocaleString("es")}</b>. Busca una para ver qué votó cada partido, o mira con quién coincidió cada uno.</p></div>
+<h3>¿Con quién votó cada partido?</h3><p>Elige un partido para ver en qué porcentaje de votaciones hizo lo mismo que cada uno de los demás: votar sí, no o abstenerse.</p>
+<div class="pchips" role="group" aria-label="Elige un partido">${P.map(p=>`<button type="button" class="pchip" data-vxp="${esc(p.id)}" aria-pressed="${p.id===vxP}">${sw(p)}${esc(p.n)}</button>`).join("")}</div>
+<ul class="afin" id="vx-afin"></ul><p class="cuenta" id="vx-afin-n" style="margin-top:10px"></p>
+<h3>¿Quién ganó más votaciones?</h3><p>Porcentaje de votaciones en las que cada partido votó lo mismo que salió: sí en lo que se aprobó o no en lo que se rechazó.</p>
+<ul class="vkey"><li><i class="g1" style="background:var(--tq)"></i>Votó lo que salió</li><li><i style="background:repeating-linear-gradient(135deg,var(--tq) 0 3px,var(--tqw) 3px 7px)"></i>Se abstuvo</li><li><i style="background:color-mix(in srgb,var(--mute) 40%,var(--bg))"></i>Votó lo que no salió</li></ul>
+<ul class="gana">${P.map((p,i)=>({p,i,g:VX.gan[i]})).sort((x,y)=>y.g[0]/(y.g[0]+y.g[1]+y.g[2]||1)-x.g[0]/(x.g[0]+x.g[1]+x.g[2]||1)).map(({p,g})=>{const t=g[0]+g[1]+g[2];if(!t)return"";const pc=x=>Math.round(100*x/t);return `<li><span class="n">${sw(p)}${esc(p.n)}</span><span class="bar" role="img" aria-label="${esc(p.n)}: votó lo que salió en el ${pc(g[0])}%, se abstuvo en el ${pc(g[1])}% y votó lo que no salió en el ${pc(g[2])}% de ${t} votaciones"><span class="g1" style="flex:${g[0]}"></span><span class="g2" style="flex:${g[1]}"></span><span class="g3" style="flex:${g[2]}"></span></span><b>${pc(g[0])}%</b></li>`}).join("")}</ul>
+<h3 id="vx-buscar">Busca una votación</h3>
+<div class="vxf"><label>Qué buscas<input type="search" id="vxq" value="${esc(vxQ)}" placeholder="Por ejemplo: vivienda" autocomplete="off"></label>
+<label>Tipo<select id="vxtipo"><option value="">Todas</option>${VX.tipos.map((t,i)=>`<option value="${i}"${String(i)===vxTipo?" selected":""}>${esc(t)}</option>`).join("")}</select></label>
+<label>Resultado<select id="vxres"><option value="">Todos</option>${Object.entries(RES).map(([k,r])=>`<option value="${k}"${k===vxRes?" selected":""}>${r[0]}</option>`).join("")}</select></label>
+<label>Año<select id="vxanio"><option value="">Todos</option>${anios.map(a=>`<option${a===vxAnio?" selected":""}>${a}</option>`).join("")}</select></label></div>
+<p class="sugs">Prueba con: ${["amnistía","vivienda","presupuestos","pensiones","Palestina","financiación autonómica"].map(x=>`<button type="button" data-vxs="${esc(x)}">${esc(x)}</button>`).join("")}</p>
+<p class="vxn" id="vx-n" aria-live="polite"></p><ul class="vxl" id="vx-lista"></ul><div id="vx-mas"></div>
+<p class="nota-pie"><span class="blk">${L(`${VX.votos.filter(v=>v.ll===1).length} votaciones fueron por llamamiento (las investiduras, la amnistía y algunas más): para esas, los datos abiertos del Congreso solo dan el total, no el voto de cada diputado. En las votaciones secretas, como los suplicatorios, solo se publica el total, y las elecciones de cargos por papeleta no se incluyen. Los diputados del Grupo Mixto aparecen con su partido. «Aprobada» o «rechazada» se calcula con los votos: más síes que noes, o 176 síes cuando una ley orgánica exige mayoría absoluta.`,new Set())}</span> Fuente: ${enlace(VX.fuente.t,VX.fuente.url)}, descargado el ${esc(fechaLarga(VX.descargado))}.</p>`;
+pintaAfin();pintaListaVX();
+}
+function pintaAfin(){const P=VX.P,i=VX.PI[vxP];if(i===undefined)return;
+const filas=P.map((p,j)=>({p,j,a:VX.ambos[i][j],pc:VX.ambos[i][j]?100*VX.igual[i][j]/VX.ambos[i][j]:null})).filter(x=>x.j!==i&&x.a>0).sort((x,y)=>y.pc-x.pc);
+document.getElementById("vx-afin").innerHTML=filas.map(x=>`<li><span class="n">${sw(x.p)}${esc(x.p.n)}</span><span class="bar" role="img" aria-label="${esc(P[i].n)} votó igual que ${esc(x.p.n)} en el ${Math.round(x.pc)}% de ${x.a} votaciones"><i style="--c:${esc(x.p.c)};width:${x.pc.toFixed(1)}%"></i></span><b>${Math.round(x.pc)}%</b></li>`).join("");
+const pocas=filas.filter(x=>x.a<VX.ambos[i][i]*.6).map(x=>x.p.n);
+document.getElementById("vx-afin-n").textContent=`Sobre ${VX.ambos[i][i].toLocaleString("es")} votaciones de ${P[i].n}.${pocas.length?` ${pocas.length>1?pocas.slice(0,-1).join(", ")+" y "+pocas.at(-1):pocas[0]} ${pocas.length>1?"estuvieron":"estuvo"} menos tiempo en el Congreso con ese grupo, así que se comparan menos votaciones.`:""}`;
+document.querySelectorAll("[data-vxp]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.vxp===vxP)))}
+function filtraVX(){if(vxSolo)return VX.votos.filter(v=>v.id===vxSolo);const w=norm(vxQ).split(/\s+/).filter(Boolean);
+return VX.votos.filter(v=>(!vxTipo||String(v.tp)===vxTipo)&&(!vxRes||v.r===vxRes)&&(!vxAnio||v.f.startsWith(vxAnio))&&w.every(x=>v.q.includes(x))).sort((a,b)=>b.f.localeCompare(a.f)||b.id.localeCompare(a.id,undefined,{numeric:true}))}
+function pintaListaVX(){const l=filtraVX(),n=document.getElementById("vx-n");
+n.innerHTML=vxSolo?`Una votación. <button type="button" class="btn" data-vxtodas style="margin-left:8px;min-height:36px">Ver todas</button>`:`${l.length.toLocaleString("es")} ${l.length===1?"votación":"votaciones"}${l.length>vxN?`, de la más reciente a la más antigua`:""}.`;
+document.getElementById("vx-lista").innerHTML=l.slice(0,vxN).map(v=>{const t=v.tot,s=t[0]+t[1]+t[2]||1;return `<li><details class="vxi" id="vx-${esc(v.id)}" data-vx="${esc(v.id)}"${v.id===vxAbierto?" open":""}><summary><span class="meta"><time datetime="${esc(v.f)}">${esc(fechaLarga(v.f))}</time><span class="pill tp">${esc(VX.tipos[v.tp])}</span><span class="pill ${RES[v.r][1]}">${RES[v.r][0]}</span></span><span class="tt">${esc(v.t)}</span>${v.d?`<span class="dd2">${esc(v.d)}</span>`:""}<span class="mini" aria-hidden="true"><span class="v-si" style="flex:${t[0]}"></span><span class="v-ab" style="flex:${t[2]}"></span><span class="v-no" style="flex:${t[1]}"></span></span><span class="cuenta">${t[0]} a favor, ${t[1]} en contra y ${t[2]} ${t[2]===1?"abstención":"abstenciones"}</span></summary><div class="vxd">${v.id===vxAbierto?detalleVX(v):""}</div></details></li>`}).join("")||`<li class="vacio">No hay ninguna votación con esos filtros. Prueba con otra palabra o quita algún filtro.</li>`;
+document.getElementById("vx-mas").innerHTML=!vxSolo&&l.length>vxN?`<button type="button" class="btn mas" data-vxmas>Ver ${Math.min(30,l.length-vxN)} más</button>`:"";}
+function detalleVX(v){const P=VX.P,t=v.tot,bloques=[],cls=[["v-si","sí",0],["v-ab","abstención",2],["v-no","no",1],["v-nv","no vota",3]];
+if(v.p)P.forEach((p,i)=>{const x=v.p[i];if(!x)return;cls.forEach(([c,lab,k])=>{if(x[k])bloques.push({k:p.id,n:x[k],cls:c,label:`${p.n}: ${x[k]} ${lab}`})})});
+else cls.forEach(([c,lab,k])=>{if(t[k])bloques.push({k:"todos",n:t[k],cls:c,label:`${t[k]} ${lab}`})});
+const fig=hemiciclo(bloques,350,`Votación: ${v.t}. Sí ${t[0]}, no ${t[1]}, abstención ${t[2]}, no votan ${t[3]}`,176);
+const key=`<ul class="vkey"><li><i style="background:var(--tqv)"></i>Sí</li><li><i style="background:color-mix(in srgb,var(--anv) 40%,var(--bg))"></i>Abstención</li><li><i style="background:var(--ink)"></i>No</li><li><i style="border:1.2px solid var(--mute)"></i>No vota</li></ul>`;
+const tabla=v.p?`<table class="vxt"><thead><tr><th scope="col">Partido</th><th scope="col">Sí</th><th scope="col">No</th><th scope="col">Abst.</th><th scope="col">No vota</th></tr></thead><tbody>${P.map((p,i)=>{const x=v.p[i];if(!x)return"";const m=Math.max(x[0],x[1],x[2]);return `<tr><td>${sw(p)}${esc(p.n)}</td>${[0,1,2,3].map(k=>`<td${k<3&&x[k]&&x[k]===m?' class="max"':""}>${x[k]}</td>`).join("")}</tr>`}).join("")}</tbody></table>`:`<p class="claro blk">${v.ll===2?"Votación secreta: el Congreso solo publica el total.":L("Votación por llamamiento: el Congreso no publica en datos abiertos el voto de cada diputado, solo el total.",new Set())}</p>`;
+return `<div>${fig}${key}</div><div>${tabla}<p class="fuente">${enlace("Ver esta votación en la web del Congreso",VXDIA(v.f))}</p></div>`}
+function abreVX(id){vxSolo=id;vxAbierto=id;if(!VX){cargaVX();return}pintaListaVX();const el=document.getElementById("vx-"+id);if(el)requestAnimationFrame(()=>el.scrollIntoView({block:"start"}))}
+
 /* presupuestos */
 function pintaPresupuestos(){
 cabezaSec("cab-pres","dinero","Presupuestos de 2027");
@@ -1022,8 +1140,10 @@ let v=VISTAS.includes(h)?h:"hoy",destino=null,t="";
 if(h.startsWith("tema-")&&TEMAS[h.slice(5)]){v="hoy";t=h.slice(5)}
 if(h.startsWith("g-")||h==="glosario"||h==="metodo"){v="aprende";destino=h}
 else if(h.startsWith("p-")){v="presupuestos";destino=h}
+else if(h.startsWith("vx-")){v="congreso";abreVX(h.slice(3))}
 else if(h.startsWith("gob-")){v="gobiernos";destino=h;if(gNivel!=="ccaa"){gNivel="ccaa";gSel="";pintaGobiernos()}}
 if(v==="hoy"&&t!==tema){tema=t;pintaLista()}
+if(v==="congreso")cargaVX();
 VISTAS.forEach(x=>{document.getElementById("v-"+x).hidden=x!==v});
 document.querySelector("main.otras").hidden=v==="hoy";
 const nh=document.getElementById("nav-hoy");if(v==="hoy")nh.setAttribute("aria-current","page");else nh.removeAttribute("aria-current");document.getElementById("sum-mas").classList.toggle("activo",v!=="hoy");
@@ -1036,7 +1156,7 @@ if(destino.startsWith("g-")&&!document.getElementById(destino)){document.getElem
 const el=document.getElementById(destino);
 if(el){if(el.tagName==="DETAILS")el.open=true;if(el.classList.contains("gterm"))el.classList.add("marcado");requestAnimationFrame(()=>el.scrollIntoView({block:"start"}))}
 }else if(v==="hoy"&&tema){requestAnimationFrame(()=>document.getElementById("hlista").scrollIntoView({block:"start"}))}
-else window.scrollTo(0,0);
+else if(!h.startsWith("vx-"))window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",ir);
 
@@ -1066,6 +1186,12 @@ const reg=e.target.closest(".mapa path.r");
 if(reg){const k=reg.dataset.cc;if(reg.closest(".mapa-mia"))eligeMia(k===mia?"":k);else{location.hash="p-"+k}return}
 const gp=e.target.closest(".gmapa path.g");
 if(gp){const k=gp.dataset.gid;if(gNivel==="ccaa"){if(location.hash==="#gob-"+k)ir();else location.hash="gob-"+k}else{gSel=k;infoProv(k)}return}
+const vp=e.target.closest("[data-vxp]");
+if(vp){vxP=vp.dataset.vxp;pintaAfin();return}
+const vs=e.target.closest("[data-vxs]");
+if(vs){vxQ=vs.dataset.vxs;vxSolo="";vxN=30;document.getElementById("vxq").value=vxQ;pintaListaVX();return}
+if(e.target.closest("[data-vxmas]")){vxN+=30;pintaListaVX();return}
+if(e.target.closest("[data-vxtodas]")){vxSolo="";vxAbierto="";if(location.hash.startsWith("#vx-"))history.replaceState(null,"","#congreso");pintaListaVX();return}
 const bl=e.target.closest("[data-bleg]");
 if(bl){if(bLeg!==bl.dataset.bleg){bLeg=bl.dataset.bleg;pintaBalance()}return}
 const bf=e.target.closest("[data-bfil]");
@@ -1075,14 +1201,17 @@ if(gn){if(gNivel!==gn.dataset.gnivel){gNivel=gn.dataset.gnivel;gSel="";pintaGobi
 if(e.target.closest("[data-limpiar]")){sel.clear();marcaSel();return}
 const vb=e.target.closest("[data-vista]");
 if(vb){vista=vb.dataset.vista;sel.clear();pintaCongreso();return}
-const gb=e.target.closest("button[data-g]")||e.target.closest(".hc g");
+const gb=e.target.closest("button[data-g]")||e.target.closest("#hcfig .hc g");
 if(gb){const k=gb.dataset.g||gb.dataset.k;sel.has(k)?sel.delete(k):sel.add(k);marcaSel();return}
 });
 document.addEventListener("change",e=>{
 if(e.target===ccSel){eligeMia(ccSel.value);return}
+if(["vxtipo","vxres","vxanio"].includes(e.target.id)){vxTipo=document.getElementById("vxtipo").value;vxRes=document.getElementById("vxres").value;vxAnio=document.getElementById("vxanio").value;vxSolo="";vxN=30;pintaListaVX();return}
 if(e.target.id==="vsel"){vista=e.target.value===""?"comp":"v"+e.target.value;sel.clear();pintaCongreso()}
 });
 document.getElementById("gq").addEventListener("input",e=>pintaGlosario(e.target.value));
+let vxT;document.addEventListener("input",e=>{if(e.target.id!=="vxq")return;clearTimeout(vxT);vxT=setTimeout(()=>{vxQ=e.target.value;vxSolo="";vxN=30;pintaListaVX()},200)});
+document.addEventListener("toggle",e=>{const d=e.target;if(!d.matches||!d.matches("details.vxi")||!d.open||!VX)return;const v=VX.votos.find(x=>x.id===d.dataset.vx);const b=d.querySelector(".vxd");if(v&&b&&!b.innerHTML)b.innerHTML=detalleVX(v)},true);
 
 pintaMenus();pintaPortada();pintaLista();pintaMapaMia();pintaMia();pintaProx();pintaMarcha();pintaCongreso();pintaPresupuestos();pintaBalance();pintaGobiernos();pintaBulos();pintaGlosario();pintaArchivo();
 ir();

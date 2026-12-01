@@ -372,6 +372,40 @@ def validar_balance(b):
                     url_ok(x["url"], f"{d}.{k}")
 
 
+def validar_votaciones_xv(d):
+    """Archivo generado (votaciones de la XV legislatura): solo se comprueba, no se reescribe."""
+    if d is None:
+        return
+    ps = d.get("partidos", [])
+    ids = [x.get("id") for x in ps]
+    if len(ids) != len(set(ids)):
+        err("votaciones-xv: ids de partido repetidos")
+    nt, ntp = len(d.get("textos", [])), len(d.get("tipos", []))
+    vistos = set()
+    for v in d.get("votos", []):
+        if len(v) not in (8, 9):
+            err(f"votaciones-xv: votación mal formada {v[:2]}")
+            continue
+        i, f, tp, t, det, r, tot, partes = v[:8]
+        dn = f"votaciones-xv[{i}]"
+        if i in vistos:
+            err(f"{dn}: id repetido")
+        vistos.add(i)
+        if not FECHA.match(f):
+            err(f"{dn}: fecha AAAA-MM-DD")
+        if not (0 <= tp < ntp) or not (0 <= t < nt) or not (-1 <= det < nt):
+            err(f"{dn}: índice de tipo o texto fuera de rango")
+        if r not in ("a", "r", "e"):
+            err(f"{dn}: resultado a, r o e")
+        if len(tot) != 4 or sum(tot) > 350:
+            err(f"{dn}: totales")
+        if partes is not None:
+            if len(partes) != len(ps):
+                err(f"{dn}: un dato por partido")
+            elif [sum(x[k] for x in partes if x) for k in range(3)] != tot[:3]:
+                aviso(f"{dn}: los votos por partido no suman los totales")
+
+
 def guardar(nombre, datos, por_linea=True):
     p = DATOS / f"{nombre}.json"
     if por_linea:
@@ -394,6 +428,8 @@ def main():
         validar_gobiernos(datos["gobiernos"])
         validar_bulos(datos["bulos"])
         validar_balance(datos["balance"])
+        if (DATOS / "votaciones-xv.json").exists():
+            validar_votaciones_xv(cargar("votaciones-xv"))
     for a in avisos:
         print("AVISO:", a)
     for e in errores:
