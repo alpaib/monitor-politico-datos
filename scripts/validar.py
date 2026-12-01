@@ -451,6 +451,47 @@ def validar_votaciones_xv(d):
                 aviso(f"{dn}: los votos por partido no suman los totales")
 
 
+def validar_economia(d):
+    """Archivo generado por scripts/economia.py: solo se comprueba, no se reescribe."""
+    series = d.get("series") or {}
+    if not series:
+        err("economia: no hay series")
+    if not FECHA.match(d.get("actualizado", "")):
+        err("economia.actualizado: fecha AAAA-MM-DD")
+    for k, s in series.items():
+        dn = f"economia[{k}]"
+        texto(s.get("t"), dn + ".t")
+        if s.get("per") not in ("A", "T"):
+            err(f"{dn}.per: A o T")
+        for f in ("fuente", "fuente2"):
+            if f in s:
+                texto(s[f].get("t"), f"{dn}.{f}.t")
+                url_ok(s[f].get("url"), f"{dn}.{f}.url")
+        if "fuente" not in s:
+            err(f"{dn}: falta la fuente")
+        for n, pts in (s.get("s") or {}).items():
+            if not pts:
+                err(f"{dn}.{n}: serie vacía")
+                continue
+            claves = []
+            for p in pts:
+                if len(p) != 2 or not isinstance(p[1], (int, float)) or isinstance(p[1], bool):
+                    err(f"{dn}.{n}: punto mal formado {p}")
+                    break
+                per = p[0]
+                if isinstance(per, int):
+                    claves.append(per)
+                elif isinstance(per, str) and re.match(r"^\d{4}-T[1-4]$", per):
+                    claves.append(int(per[:4]) * 10 + int(per[-1]))
+                else:
+                    err(f"{dn}.{n}: periodo {per!r}: año o AAAA-Tn")
+                    break
+            if claves != sorted(set(claves)):
+                err(f"{dn}.{n}: periodos desordenados o repetidos")
+    for a in d.get("avisos", []):
+        aviso("economia: " + a)
+
+
 def guardar(nombre, datos, por_linea=True):
     p = DATOS / f"{nombre}.json"
     if por_linea:
@@ -479,6 +520,8 @@ def main():
             guardar("internacional", datos["internacional"], por_linea=False)
         if (DATOS / "votaciones-xv.json").exists():
             validar_votaciones_xv(cargar("votaciones-xv"))
+        if (DATOS / "economia.json").exists():
+            validar_economia(cargar("economia"))
     for a in avisos:
         print("AVISO:", a)
     for e in errores:

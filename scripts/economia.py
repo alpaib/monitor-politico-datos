@@ -154,8 +154,8 @@ def sueldos():
     m, act = eurostat("earn_mw_cur", geo="ES", currency="EUR")
     s, act2 = eurostat("nama_10_fte", geo="ES", unit="EUR")
     return {"t": "Salario mínimo y sueldo medio", "u": "euros brutos", "per": "A", "act": max(act, act2),
-            "fuente": {"t": "Eurostat, salario mínimo (earn_mw_cur) y sueldo medio por asalariado a jornada completa equivalente (nama_10_fte)", "url": ES("earn_mw_cur")},
-            "fuente2": {"t": "nama_10_fte", "url": ES("nama_10_fte")},
+            "fuente": {"t": "Eurostat, salario mínimo (earn_mw_cur)", "url": ES("earn_mw_cur")},
+            "fuente2": {"t": "Eurostat, sueldo medio por asalariado a jornada completa equivalente (nama_10_fte)", "url": ES("nama_10_fte")},
             "s": {"minimo_mes12": semestre_2(m), "medio_anual": serie(s)}}
 
 

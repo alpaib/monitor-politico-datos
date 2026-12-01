@@ -417,6 +417,46 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 .vxd .fuente{margin-top:10px}
 .mas{margin-top:14px}
 
+/* economía en gráficos */
+.eco-blq{max-width:880px}
+.eco-blq .intro{font-size:17px}
+.eco-ley{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}
+.eco-ley i{display:inline-block;width:18px;height:4px;border-radius:2px;background:var(--c);vertical-align:middle;margin-right:7px}
+.eco-ley i.bar{width:12px;height:12px;border-radius:3px}
+.eco-ley i.dash{background:repeating-linear-gradient(90deg,var(--c) 0 6px,transparent 6px 9px)}
+.eco-g{position:relative;margin-top:6px;min-height:200px}
+.eco-g svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y;cursor:crosshair}
+.eco-g svg:focus-visible{outline:3px solid var(--anv);outline-offset:4px}
+.eco-g text{font-family:var(--f);font-size:11.5px;fill:var(--mute)}
+.eco-g .eco-banda{fill:var(--panel)}
+.eco-g .eco-bt{font-size:11.5px;font-weight:700;fill:var(--mute)}
+.eco-g .eco-rej{stroke:var(--rule);stroke-width:1}
+.eco-g .eco-cero{stroke:var(--mute);stroke-width:1.2}
+.eco-g .eco-crisis{stroke:var(--mute);stroke-width:1.2;stroke-dasharray:2 3}
+.eco-g .eco-mc circle{fill:var(--bg);stroke:var(--mute);stroke-width:1.2}
+.eco-g .eco-mc text{font-size:11px;font-weight:700;fill:var(--ink)}
+.eco-num{display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;border:1.2px solid var(--mute);font-size:11px;font-weight:700;margin-right:6px;vertical-align:1px}
+.eco-lc{color:var(--mute)}
+.eco-g .eco-ref{stroke:var(--an);stroke-width:1.4;stroke-dasharray:6 4}
+.eco-g .eco-rt{fill:var(--an);font-weight:700}
+.eco-g .eco-guia{stroke:var(--ink);stroke-width:1}
+.eco-tip{position:absolute;top:26px;pointer-events:none;background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:7px 11px;font-size:14px;line-height:1.4;box-shadow:0 6px 18px rgb(0 0 0/.14);white-space:nowrap;z-index:3;display:flex;flex-direction:column}
+.eco-tip i{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:6px}
+.eco-datos{margin-top:10px}
+.eco-datos summary{cursor:pointer;font-size:15px;font-weight:700;color:var(--an);min-height:32px;display:flex;align-items:center}
+.eco-datos .scroll{max-height:320px;overflow:auto;margin-top:6px;border:1px solid var(--rule);border-radius:12px}
+.eco-datos table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+.eco-datos th,.eco-datos td{padding:5px 12px;text-align:right;border-bottom:1px solid var(--rule)}
+.eco-datos th:first-child,.eco-datos td:first-child{text-align:left}
+.eco-datos thead th{position:sticky;top:0;background:var(--panel)}
+.eco-fuente{font-size:14px;color:var(--mute);margin-top:8px}
+.eco-fuente a{color:inherit}
+.eco-nac{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:16px;font-weight:700}
+.eco-nac select{font:inherit;font-size:18px;font-weight:700;min-height:44px;padding:0 12px;border-radius:12px;border:2px solid var(--an);background:var(--bg);color:var(--ink)}
+.eco-res{font-size:18px;margin-top:14px;max-width:720px}
+.eco-cards .v.sube{color:var(--tq)}
+.eco-cards .c{color:var(--mute)}
+
 /* internacional */
 .ind{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:16px;max-width:1100px;list-style:none;padding:0}
 .ind li{border:1px solid var(--rule);border-radius:16px;padding:14px 16px 14px;display:flex;flex-direction:column;gap:4px}
@@ -626,6 +666,15 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 </div>
 </section>
 
+<section class="vista" id="v-economia" data-titulo="La economía en gráficos" hidden>
+<div class="wrap">
+<div class="cabeza-sec" id="cab-eco"></div>
+<div class="auto blk lectura"><p class="intro">Cómo han cambiado la economía y el bolsillo desde mediados de los años 90, con datos oficiales del INE y de Eurostat. Toca o pasa el ratón por un gráfico para ver el dato de cada año.</p><p class="intro">Las franjas de fondo marcan quién presidía el Gobierno y las líneas de puntos, crisis que vinieron de fuera. Un gráfico no dice quién tiene el mérito o la culpa: mucho depende de la economía mundial, de Europa o de decisiones tomadas años antes.</p></div>
+<div id="eco-cuerpo"><p class="vacio">Cargando los datos…</p></div>
+<p class="nota-pie" id="eco-nota"></p>
+</div>
+</section>
+
 <section class="vista" id="v-internacional" data-titulo="Internacional" hidden>
 <div class="wrap">
 <div class="cabeza-sec" id="cab-int"></div>
@@ -703,7 +752,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <div>
 <p>Lo redacta cada mañana, de lunes a sábado, una inteligencia artificial (Claude) a partir de fuentes públicas. Cada noticia enlaza a su fuente y dice de qué tipo es: <b>fuente oficial</b> si sale del BOE, de un boletín autonómico, del Gobierno o de un parlamento; <b>prensa</b> si sale de un medio de comunicación. Si un resumen y la fuente oficial no coinciden, vale la fuente oficial.</p>
 <p>Está escrito para quien no sigue la política: frases cortas, palabras corrientes y, debajo de cada noticia, qué significa en la práctica. Cuenta lo que se aprueba y lo que cambia, sin opinar. Los sábados añade un resumen de la semana.</p>
-<p>Los colores de la web, turquesa y añil, se eligieron porque no se asocian a ningún partido. Solo el Congreso, los mapas de gobiernos y las columnas de PP y Vox del balance usan los colores habituales de cada partido, para reconocerlos de un vistazo. En el gráfico del Congreso los partidos se ordenan de forma aproximada de izquierda a derecha, como suelen hacerlo los medios; es solo una convención para dibujarlo.</p><p>El balance de legislaturas compara lo prometido con lo que de verdad se aprobó y enlaza la fuente de cada medida. Las propuestas de PP y Vox se resumen de sus programas, sin valorarlas.</p><p>La sección internacional solo recoge lo que tiene efecto en España y explica cuál. Los precios de la gasolina y el diésel son medias de las gasolineras que publica el Ministerio para la Transición Ecológica.</p><p>Las votaciones de la legislatura anterior salen de los datos abiertos del Congreso. Para comparar partidos se toma lo que votó la mayoría de cada uno en cada votación; los diputados del Grupo Mixto se cuentan con su partido.</p><p>La sección de bulos solo recoge lo que ya han revisado verificadores independientes (Maldita.es, Newtral, EFE Verifica y Verificat). Se resume con palabras propias y se enlaza siempre la verificación completa.</p>
+<p>Los colores de la web, turquesa y añil, se eligieron porque no se asocian a ningún partido. Solo el Congreso, los mapas de gobiernos y las columnas de PP y Vox del balance usan los colores habituales de cada partido, para reconocerlos de un vistazo. En el gráfico del Congreso los partidos se ordenan de forma aproximada de izquierda a derecha, como suelen hacerlo los medios; es solo una convención para dibujarlo.</p><p>El balance de legislaturas compara lo prometido con lo que de verdad se aprobó y enlaza la fuente de cada medida. Las propuestas de PP y Vox se resumen de sus programas, sin valorarlas.</p><p>La sección de economía usa series oficiales del INE y de Eurostat, que se descargan solas dos veces al mes. Las franjas de los gráficos marcan quién presidía el Gobierno y sirven solo para situarse en el tiempo: no atribuyen los datos a ningún Gobierno. Los sueldos «descontando la subida de precios» se calculan con el IPC armonizado.</p><p>La sección internacional solo recoge lo que tiene efecto en España y explica cuál. Los precios de la gasolina y el diésel son medias de las gasolineras que publica el Ministerio para la Transición Ecológica.</p><p>Las votaciones de la legislatura anterior salen de los datos abiertos del Congreso. Para comparar partidos se toma lo que votó la mayoría de cada uno en cada votación; los diputados del Grupo Mixto se cuentan con su partido.</p><p>La sección de bulos solo recoge lo que ya han revisado verificadores independientes (Maldita.es, Newtral, EFE Verifica y Verificat). Se resume con palabras propias y se enlaza siempre la verificación completa.</p>
 </div>
 <div>
 <h3>Fuentes</h3>
@@ -784,10 +833,11 @@ mundo:'<circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3c-3 3.5-3
 escudo:'<path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path class="b" d="M9 11.5h6v2H9z"/>',
 ue:'<circle cx="12" cy="12" r="9"/><g class="b"><circle cx="12" cy="6.6" r="1.1"/><circle cx="17.4" cy="12" r="1.1"/><circle cx="12" cy="17.4" r="1.1"/><circle cx="6.6" cy="12" r="1.1"/><circle cx="15.8" cy="8.2" r="1.1"/><circle cx="15.8" cy="15.8" r="1.1"/><circle cx="8.2" cy="15.8" r="1.1"/><circle cx="8.2" cy="8.2" r="1.1"/></g>',
 bulo:'<path d="M4 4.5h16v11.5H10l-6 4.5z"/><path class="b" d="M10.8 6.8h2.4l-.4 5h-1.6zM10.8 12.8h2.4v2.2h-2.4z"/>',
+grafico:'<path d="M4 4v16h16"/><path d="M7.5 15.5l3.5-4.5 3 2.5 5-6.5"/><circle class="b" cx="7.5" cy="15.5" r="1.8"/><circle class="b" cx="11" cy="11" r="1.8"/><circle class="b" cx="14" cy="13.5" r="1.8"/><circle class="b" cx="19" cy="7" r="1.8"/>',
 documento:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path class="b" d="M9 11h7v2H9zM9 15h5v2H9z"/>'};
 const icono=(k,cls="")=>`<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${IC[k]||IC.documento}</svg>`;
 const SECCION_IC={"Gobierno de España":"gobierno","Congreso y Senado":"congreso","Comunidades autónomas":"ccaa","Presupuestos":"dinero","Lo que no hemos podido comprobar":"lupa"};
-const SECCIONES=[["en-marcha","En marcha","Pasos hasta el nuevo Gobierno, decretos pendientes y calendario","marcha"],["congreso","Congreso","Quién tiene cada escaño y cómo votan","congreso"],["balance","Balance","Qué se cumplió y qué proponen PP y Vox","balance"],["gobiernos","Gobiernos","Quién gobierna cada comunidad y provincia, en porcentajes","ccaa"],["internacional","Internacional","Lo que pasa fuera y cómo afecta a España","mundo"],["presupuestos","Presupuestos","El Estado y las 17 comunidades, en un mapa","dinero"],["bulos","Bulos","Lo que circula y es falso, explicado con datos","bulo"],["aprende","Aprende","Quién decide qué y glosario","aprende"],["archivo","Archivo","Días anteriores y buscador","archivo"]];
+const SECCIONES=[["en-marcha","En marcha","Pasos hasta el nuevo Gobierno, decretos pendientes y calendario","marcha"],["congreso","Congreso","Quién tiene cada escaño y cómo votan","congreso"],["balance","Balance","Qué se cumplió y qué proponen PP y Vox","balance"],["gobiernos","Gobiernos","Quién gobierna cada comunidad y provincia, en porcentajes","ccaa"],["internacional","Internacional","Lo que pasa fuera y cómo afecta a España","mundo"],["economia","Economía","PIB, paro, alquiler, sueldos y deuda en gráficos","grafico"],["presupuestos","Presupuestos","El Estado y las 17 comunidades, en un mapa","dinero"],["bulos","Bulos","Lo que circula y es falso, explicado con datos","bulo"],["aprende","Aprende","Quién decide qué y glosario","aprende"],["archivo","Archivo","Días anteriores y buscador","archivo"]];
 
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cap=s=>String(s||"").charAt(0).toLocaleUpperCase("es")+String(s||"").slice(1);
@@ -965,6 +1015,125 @@ const vu=B.vuelven||[];
 document.getElementById("bul-vuelven").innerHTML=vu.length?`<h2>Bulos que vuelven</h2><p class="intro">Aparecen una y otra vez, sobre todo en elecciones. Conviene reconocerlos.</p><div class="bulos">${vu.map(x=>buloHTML(x,false)).join("")}</div>`:"";
 const gu=B.guia||[];
 document.getElementById("bul-guia").innerHTML=gu.length?`<h2>Cómo detectar un bulo</h2><ul class="guia">${gu.map(x=>`<li><b>${esc(x.t)}</b>${esc(x.txt)}</li>`).join("")}</ul>`:"";
+}
+
+/* economía en gráficos */
+let ECO=null,ecoCargando=false,ecoNac=2000,ecoReal=false;const GRAFS={};
+/* quién presidía el Gobierno (toma de posesión) y crisis que vinieron de fuera: solo para situarse en el tiempo */
+const PRES=[["González",1982.92,1996.34],["Aznar",1996.34,2004.29],["Zapatero",2004.29,2011.97],["Rajoy",2011.97,2018.42],["Sánchez",2018.42,2100]];
+const CRISIS=[[2008.71,"Crisis financiera"],[2020.2,"Pandemia"],[2022.15,"Guerra de Ucrania"]];
+const ORD=["1.er","2.º","3.er","4.º"];
+const ex=p=>typeof p==="number"?p+.5:+p.slice(0,4)+(+p.slice(6)-1)/4+.125;
+const per=p=>typeof p==="number"?String(p):`${ORD[+p.slice(6)-1]} trimestre de ${p.slice(0,4)}`;
+const perC=p=>typeof p==="number"?String(p):`${p.slice(6)}T ${p.slice(0,4)}`;
+const anyo=p=>typeof p==="number"?p:+p.slice(0,4);
+const nf=(v,d=1)=>{const n=Number(v),[e,f]=Math.abs(n).toFixed(d).split(".");return (n<0&&+Math.abs(n).toFixed(d)?"−":"")+e.replace(/\B(?=(\d{3})+(?!\d))/g,".")+(f?","+f:"")};
+const pc=(v,d=1)=>nf(v,d)+"%";
+const eur=v=>nf(Math.round(v),0)+" €";
+const mil=v=>Math.abs(v)>=1000?nf(v/1000,v%1000?1:0)+" mil":nf(v,0);
+const ultimo=a=>a[a.length-1];
+const maxP=(a,f=()=>true)=>a.filter(f).reduce((m,p)=>p[1]>m[1]?p:m);
+const minP=(a,f=()=>true)=>a.filter(f).reduce((m,p)=>p[1]<m[1]?p:m);
+function escala(lo,hi,n=4){if(lo===hi){hi+=1;lo-=1}const r=(hi-lo)/n,m=10**Math.floor(Math.log10(r)),s=[1,2,5,10].map(k=>k*m).find(k=>k>=r-1e-9);return {lo:Math.floor(lo/s+1e-9)*s,hi:Math.ceil(hi/s-1e-9)*s,s}}
+function cargaECO(){if(ECO||ecoCargando)return;ecoCargando=true;get("economia").then(d=>{ECO=d;pintaECO()}).catch(()=>{document.getElementById("eco-cuerpo").innerHTML=`<p class="vacio">No se han podido cargar los datos. Prueba a recargar la página.</p>`}).finally(()=>{ecoCargando=false})}
+const rango=S=>[Math.min(...S.map(s=>Math.floor(ex(s.pts[0][0])))),Math.max(...S.map(s=>{const p=ultimo(s.pts)[0];return typeof p==="number"?p+1:ex(p)+.125}))];
+/* leyenda, gráfico, tabla de datos y fuente de un gráfico */
+function bloqueGraf(id,g){const S=g.series.filter(s=>s.pts&&s.pts.length);
+const [r0,r1]=rango(S);const ley=`<ul class="eco-ley">${S.map(s=>`<li><i class="${s.tipo==="barras"?"bar":s.dash?"dash":""}" style="--c:${s.c}"></i>${esc(s.n)}</li>`).join("")}${g.crisis===false?"":CRISIS.map(([a,n],i)=>a>=r0&&a<=r1?`<li class="eco-lc"><span class="eco-num" aria-hidden="true">${i+1}</span>${esc(n)}</li>`:"").join("")}</ul>`;
+const ps=[...new Set(S.flatMap(s=>s.pts.map(p=>p[0])))].sort((a,b)=>ex(b)-ex(a));const M=S.map(s=>new Map(s.pts));
+const tabla=`<details class="eco-datos"><summary>Ver los datos</summary><div class="scroll"><table><thead><tr><th scope="col">${typeof ps[0]==="number"?"Año":"Trimestre"}</th>${S.map(s=>`<th scope="col">${esc(s.n)}</th>`).join("")}</tr></thead><tbody>${ps.map(p=>`<tr><th scope="row">${esc(perC(p))}</th>${M.map(m=>`<td>${m.has(p)?esc(g.fv(m.get(p))):"–"}</td>`).join("")}</tr>`).join("")}</tbody></table></div></details>`;
+return `${ley}<div class="eco-g" id="${id}"></div>${tabla}`}
+function pintaGraf(id,forzar){const g=GRAFS[id],c=document.getElementById(id);if(!g||!c||!c.isConnected)return;const W=Math.max(280,Math.round(c.clientWidth||0));if(!c.clientWidth)return;if(!forzar&&+c.dataset.w===W&&c.firstChild)return;c.dataset.w=W;
+const S=g.series.filter(s=>s.pts&&s.pts.length),H=g.alto||(W<520?250:310),M={l:g.ml||46,r:14,t:26,b:26},iw=W-M.l-M.r,ih=H-M.t-M.b;
+const [x0,x1]=rango(S);
+const X=v=>M.l+(v-x0)/(x1-x0)*iw;
+const vals=S.flatMap(s=>s.pts.map(p=>p[1]));if(g.cero!==false)vals.push(0);if(g.ref!=null)vals.push(g.ref);
+const e=escala(Math.min(...vals),Math.max(...vals)),Y=v=>M.t+(e.hi-v)/(e.hi-e.lo)*ih;const f2=v=>Math.round(v*10)/10;
+let o=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" tabindex="0" aria-label="${esc(g.aria)}">`;
+PRES.forEach(([n,a,b],i)=>{const a2=Math.max(a,x0),b2=Math.min(b,x1);if(b2<=a2)return;const xa=f2(X(a2)),w=f2(X(b2)-xa);
+if(i%2===0)o+=`<rect class="eco-banda" x="${xa}" y="${M.t-20}" width="${w}" height="${ih+20}"/>`;
+const t=w>=n.length*7+8?n:w>=34?n.slice(0,3)+".":"";if(t)o+=`<text class="eco-bt" x="${f2(xa+5)}" y="${M.t-6}">${esc(t)}</text>`});
+for(let v=e.lo;v<=e.hi+e.s/2;v+=e.s){const y=f2(Y(v)),vv=Math.round(v*1e6)/1e6;o+=`<line class="${vv===0?"eco-cero":"eco-rej"}" x1="${M.l}" x2="${W-M.r}" y1="${y}" y2="${y}"/><text x="${M.l-6}" y="${f2(y+4)}" text-anchor="end">${esc((g.fy||g.fv)(vv))}</text>`}
+const paso=[1,2,5,10,20].find(q=>(x1-x0)/q<=Math.floor(iw/58))||20;for(let a=Math.ceil(x0/paso)*paso;a<=x1;a+=paso){const x=f2(X(a));o+=`<line class="eco-rej" x1="${x}" x2="${x}" y1="${M.t+ih}" y2="${M.t+ih+5}"/><text x="${x}" y="${H-6}" text-anchor="middle">${a}</text>`}
+let marcas="";if(g.crisis!==false)CRISIS.forEach(([a,n],i)=>{if(a<x0||a>x1)return;const x=f2(X(a));o+=`<line class="eco-crisis" x1="${x}" x2="${x}" y1="${M.t}" y2="${M.t+ih}"/>`;marcas+=`<g class="eco-mc"><title>${esc(n)}</title><circle cx="${x}" cy="${M.t+10}" r="8.5"/><text x="${x}" y="${M.t+14}" text-anchor="middle">${i+1}</text></g>`});
+if(g.ref!=null){const y=f2(Y(g.ref));o+=`<line class="eco-ref" x1="${M.l}" x2="${W-M.r}" y1="${y}" y2="${y}"/><text class="eco-rt" x="${W-M.r}" y="${f2(y-6)}" text-anchor="end">${esc(g.refT||"")}</text>`}
+const bs=S.filter(s=>s.tipo==="barras"),hueco=(X(1)-X(0))*.74;
+bs.forEach((s,i)=>s.pts.forEach(([p,v])=>{const cx=X(ex(p)),w=Math.max(1.5,hueco/bs.length-(bs.length>1?1:0)),x=cx-hueco/2+i*hueco/bs.length,y=Math.min(Y(0),Y(v)),h=Math.max(1,Math.abs(Y(v)-Y(0)));o+=`<rect x="${f2(x)}" y="${f2(y)}" width="${f2(w)}" height="${f2(h)}" rx="1.5" style="fill:${s.c}"/>`}));
+S.filter(s=>s.tipo!=="barras").forEach(s=>{o+=`<path d="${s.pts.map(([p,v],k)=>`${k?"L":"M"}${f2(X(ex(p)))} ${f2(Y(v))}`).join("")}" style="fill:none;stroke:${s.c}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"${s.dash?' stroke-dasharray="7 5"':""}/>`;if(s.pts.length<=16)o+=s.pts.map(([p,v])=>`<circle cx="${f2(X(ex(p)))}" cy="${f2(Y(v))}" r="3.4" style="fill:${s.c}"/>`).join("")});
+o+=marcas+`<line class="eco-guia" x1="0" x2="0" y1="${M.t}" y2="${M.t+ih}" style="display:none"/><g class="eco-marcas"></g></svg><div class="eco-tip" hidden></div>`;
+c.innerHTML=o;
+/* interacción: tocar, pasar el ratón o usar las flechas del teclado */
+const P=[...new Set(S.flatMap(s=>s.pts.map(p=>p[0])))].sort((a,b)=>ex(a)-ex(b)).map(p=>({p,sx:X(ex(p)),v:S.map(s=>[s,(s.pts.find(q=>q[0]===p)||[])[1]]).filter(x=>x[1]!=null)}));
+const svg=c.querySelector("svg"),tip=c.querySelector(".eco-tip"),gl=svg.querySelector(".eco-guia"),mk=svg.querySelector(".eco-marcas");let k=-1;
+const muestra=i=>{k=Math.max(0,Math.min(P.length-1,i));const q=P[k],x=f2(q.sx);gl.setAttribute("x1",x);gl.setAttribute("x2",x);gl.style.display="";
+mk.innerHTML=q.v.filter(([s])=>s.tipo!=="barras").map(([s,v])=>`<circle cx="${x}" cy="${f2(Y(v))}" r="5" style="fill:${s.c};stroke:var(--bg)" stroke-width="2"/>`).join("");
+tip.innerHTML=`<b>${esc(per(q.p))}</b>`+q.v.map(([s,v])=>`<span><i style="--c:${s.c}"></i>${esc(s.n)}: <b>${esc(g.fv(v))}</b></span>`).join("");tip.hidden=false;
+const r=svg.getBoundingClientRect(),z=r.width/W,tw=tip.offsetWidth;let left=q.sx*z+14;if(left+tw>r.width)left=q.sx*z-tw-14;tip.style.left=Math.max(0,left)+"px"};
+const oculta=()=>{tip.hidden=true;gl.style.display="none";mk.innerHTML="";k=-1};
+const cerca=ev=>{const r=svg.getBoundingClientRect(),x=(ev.clientX-r.left)*W/r.width;let b=0;P.forEach((q,i)=>{if(Math.abs(q.sx-x)<Math.abs(P[b].sx-x))b=i});return b};
+svg.addEventListener("pointermove",ev=>muestra(cerca(ev)));svg.addEventListener("pointerdown",ev=>muestra(cerca(ev)));
+svg.addEventListener("pointerleave",ev=>{if(ev.pointerType==="mouse")oculta()});svg.addEventListener("blur",oculta);
+svg.addEventListener("keydown",ev=>{if(ev.key==="ArrowRight"||ev.key==="ArrowLeft"){ev.preventDefault();muestra(k<0?P.length-1:k+(ev.key==="ArrowRight"?1:-1))}else if(ev.key==="Escape")oculta()});
+}
+const ecoRO=typeof ResizeObserver==="function"?new ResizeObserver(es=>es.forEach(x=>pintaGraf(x.target.id))):null;
+const descr=(t,S,fv)=>`${t}. `+S.filter(s=>s.pts.length).map(s=>{const a=s.pts[0],b=ultimo(s.pts);return `${s.n}: ${fv(a[1])} en ${per(a[0])} y ${fv(b[1])} en ${per(b[0])}`}).join(". ")+". Los datos completos están en la tabla que hay debajo.";
+const anual=a=>{const m=new Map();a.forEach(([p,v])=>{const y=anyo(p);if(!m.has(y))m.set(y,[]);m.get(y).push(v)});const trim=typeof a[0][0]!=="number";return [...m].filter(([,vs])=>!trim||vs.length===4).map(([y,vs])=>[y,vs.reduce((x,z)=>x+z,0)/vs.length])};
+function sueldosSeries(){const s=ECO.series.sueldos.s,I=new Map(ECO.series.precios?ECO.series.precios.s.ipc_i:[]),base=I.size?Math.max(...I.keys()):0;
+const r=a=>ecoReal?a.filter(([y])=>I.has(y)).map(([y,v])=>[y,Math.round(v*I.get(base)/I.get(y))]):a;
+const en=ecoReal?`, en euros de ${base}`:"";return {base,series:[{n:"Sueldo medio"+en,c:"var(--tq)",pts:r(s.medio_anual)},{n:"Salario mínimo"+en,c:"var(--an)",pts:r(s.minimo_mes12.map(([y,v])=>[y,v*12]))}]}}
+function grafSueldos(){const {base,series}=sueldosSeries();return {sueldos:true,series,fv:eur,fy:mil,ml:50,aria:descr(`Salario mínimo y sueldo medio al año, en euros brutos${ecoReal?` de ${base}`:" de cada año"}`,series,eur)}}
+function pintaNac(){const S=ECO.series,box=document.getElementById("eco-nac-res");if(!box)return;const y=ecoNac,u=new Set();
+const P=S.precios&&S.precios.s,fin=P?ultimo(P.ipc_i)[0]:2025;
+const met=[];const val=(a,yy)=>{const m=new Map(a);return m.get(yy)};
+const ratio=(n,a,nota,fmt,extra="")=>{if(!a||!a.length)return;const y0=Math.max(y,a[0][0]),yf=Math.min(fin,ultimo(a)[0]),v0=val(a,y0),vf=val(a,yf);if(v0==null||vf==null||yf<=y0)return;const d=(vf/v0-1)*100;
+met.push(`<li><span class="n">${esc(n)}</span><span class="v${d>0?" sube":""}">${d>0?"+":""}${nf(d,0)}%<small>de ${y0} a ${yf}${y0>y?`, primer dato`:""}</small></span>${fmt?`<span class="c">${esc(fmt(v0,vf,y0,yf))}</span>`:""}<span class="f">${esc(nota)}</span></li>`)};
+if(P){ratio("Alquiler",P.alquiler_i,"Lo que pagan de media quienes ya viven de alquiler. En los contratos nuevos ha subido más.");}
+if(S.vivienda)ratio("Comprar una vivienda",anual(S.vivienda.s.es),"Precio medio de compra de viviendas nuevas y usadas.");
+if(P)ratio("Precios en general",P.ipc_i,"Todo lo que se compra de media: comida, luz, transporte…");
+if(S.sueldos){ratio("Sueldo medio",S.sueldos.s.medio_anual,"Brutos al año, por empleo a jornada completa. Que suba la media no quiere decir que suba a todos.",(a,b)=>`De ${eur(a)} a ${eur(b)} al año`);
+ratio("Salario mínimo",S.sueldos.s.minimo_mes12,"Lo menos que se puede cobrar a jornada completa.",(a,b)=>`De ${eur(a)} a ${eur(b)} al mes, en 12 pagas`)}
+if(S.paro){const a=anual(S.paro.s.jovenes),y0=Math.max(y,a[0][0]),yf=Math.min(fin,ultimo(a)[0]),v0=val(a,y0),vf=val(a,yf);if(v0!=null&&vf!=null)met.push(`<li><span class="n">Paro de menores de 25 años</span><span class="v">${pc(vf)}<small>en ${yf}</small></span><span class="c">${esc(`En ${y0}${y0>y?" (primer dato)":""} era del ${pc(v0)}`)}</span><span class="f">Media de los cuatro trimestres del año.</span></li>`)}
+const r=P?(()=>{const y0=Math.max(y,P.ipc_i[0][0]);const v=100*val(P.ipc_i,fin)/val(P.ipc_i,y0);return `Lo que en ${y0} costaba 100 €, en ${fin} costaba ${nf(v,0)} €.`})():"";
+box.innerHTML=`${r?`<p class="eco-res blk">${L(r,u)}</p>`:""}<ul class="ind eco-cards">${met.join("")}</ul>`}
+function pintaECO(){const c=document.getElementById("eco-cuerpo");if(!ECO||!c)return;const S=ECO.series,u=new Set();
+Object.keys(GRAFS).forEach(k=>delete GRAFS[k]);if(ecoRO)ecoRO.disconnect();
+const B=[];const fu=s=>`<p class="eco-fuente">Fuente: ${enlace(s.fuente.t,s.fuente.url)}.${s.fuente2?` ${enlace(s.fuente2.t,s.fuente2.url)}.`:""}</p>`;
+const bloque=(h2,txt,graf,s,extra="")=>{const id="eg-"+(B.length+1);if(graf){graf.aria=graf.aria||descr(h2,graf.series,graf.fv);GRAFS[id]=graf}B.push(`<div class="bloque eco-blq"><h2>${esc(h2)}</h2>${txt.map(t=>`<p class="intro blk">${L(t,u)}</p>`).join("")}${extra}${graf?bloqueGraf(id,graf):""}${s?fu(s):""}</div>`)};
+/* desde que naciste */
+const anios=[];for(let a=1996;a<=2020;a++)anios.push(a);
+B.push(`<div class="bloque eco-blq"><h2>Desde el año en que naciste</h2><p class="intro">Elige un año y mira cuánto han cambiado algunas cosas desde entonces hasta el último año completo con datos.</p><label class="eco-nac">Año<select id="eco-nac">${anios.map(a=>`<option${a===ecoNac?" selected":""}>${a}</option>`).join("")}</select></label><div id="eco-nac-res"></div></div>`);
+/* PIB */
+if(S.pib){const es=S.pib.s.es,ue=S.pib.s.ue,l=ultimo(es),lu=ue.find(p=>p[0]===l[0]),m=minP(es);
+bloque("¿Cuánto crece la economía?",[`Cada barra es lo que creció el PIB de España ese año, ya descontada la subida de precios. La línea es la media de los países que hoy forman la UE.`,`En ${l[0]} la economía española creció un ${pc(l[1])}${lu?` y la de la UE, un ${pc(lu[1])}`:""}. El peor año fue ${m[0]}: ${pc(m[1])}.`],{series:[{n:"España",c:"var(--tqv)",tipo:"barras",pts:es},{n:"Media de la UE",c:"var(--an)",dash:true,pts:ue}],fv:v=>pc(v),fy:v=>pc(v,0)},S.pib)}
+if(S.renta){const es=S.renta.s.es,l=ultimo(es),mx=maxP(es),mn=minP(es);
+bloque("¿Más o menos ricos que la media europea?",[`Renta por habitante de España comparada con la media de la UE, que vale 100, teniendo en cuenta el poder de compra de cada país.`,`En ${l[0]} estaba en ${nf(l[1],0)}. Lo más alto fue ${nf(mx[1],0)}, en ${mx[0]}; lo más bajo, ${nf(mn[1],0)}, en ${mn[0]}.`],{series:[{n:"España",c:"var(--tq)",pts:es}],cero:false,ref:100,refT:"Media de la UE",fv:v=>nf(v,0),fy:v=>nf(v,0)},S.renta)}
+/* paro */
+if(S.paro){const t=S.paro.s.total,j=S.paro.s.jovenes,l=ultimo(t),lj=ultimo(j),mx=maxP(t),mxj=maxP(j),pu=S.paro_ue&&S.paro_ue.s;let ue="";
+if(pu){const a=ultimo(pu.es),b=pu.ue.find(p=>p[0]===a[0]);if(b)ue=` Con el criterio común de Eurostat, en ${a[0]} el paro fue del ${pc(a[1])} en España y del ${pc(b[1])} de media en la UE.`}
+bloque("Paro",[`La tasa de paro según la EPA, cada trimestre. Cambia con las estaciones: en verano suele haber menos.`,`En el ${per(l[0])} era del ${pc(l[1])} y, entre los menores de 25 años, del ${pc(lj[1])}. Lo más alto fue en el ${per(mx[0])}: ${pc(mx[1])} (${pc(mxj[1])} entre los jóvenes${mxj[0]===mx[0]?"":`, en el ${per(mxj[0])}`}).${ue}`],{series:[{n:"Todas las edades",c:"var(--tq)",pts:t},{n:"Menores de 25 años",c:"var(--an)",pts:j}],fv:v=>pc(v),fy:v=>pc(v,0)},S.paro)}
+/* alquiler */
+if(S.ipva){const t=S.ipva.s.tasa,n=S.ipva.s.nuevo,l=ultimo(t),ln=n.find(p=>p[0]===l[0]),pr=S.precios&&S.precios.s.alquiler,lp=pr&&ultimo(pr);
+bloque("Alquiler",[`Cuánto sube cada año el precio del alquiler según el INE, que lo calcula con las declaraciones de la renta. Por eso tarda: publica cada año con casi año y medio de retraso.`,`En ${l[0]} los alquileres subieron un ${pc(l[1])} de media${ln?`, pero en los contratos nuevos, un ${pc(ln[1])}`:""}. Los contratos nuevos solo se pueden separar desde ${n[0][0]}.${lp?` El IPC también mide el alquiler, sobre todo el de contratos antiguos, y por eso sube menos: un ${pc(lp[1])} en ${lp[0]}.`:""}`],{series:[{n:"Todos los alquileres",c:"var(--tqv)",tipo:"barras",pts:t},{n:"Contratos nuevos",c:"var(--an)",pts:n}],fv:v=>pc(v),fy:v=>pc(v,0)},S.ipva)}
+/* vivienda */
+if(S.vivienda){const v=S.vivienda.s.es,l=ultimo(v),pico=maxP(v,p=>anyo(p[0])<=2010),suelo=minP(v,p=>ex(p[0])>ex(pico[0])&&anyo(p[0])<=2016);
+bloque("Comprar una vivienda",[`Precio medio de las viviendas que se venden, nuevas y usadas. 100 es el precio de 2015: 200 quiere decir el doble.`,`Llegó a lo más alto en el ${per(pico[0])}. Con la crisis bajó un ${nf((1-suelo[1]/pico[1])*100,0)}% hasta el ${per(suelo[0])} y desde entonces ha subido un ${nf((l[1]/suelo[1]-1)*100,0)}%, hasta ${nf(l[1],0)} en el ${per(l[0])}.`],{series:[{n:"Precio de la vivienda",c:"var(--tq)",pts:v}],ref:100,refT:"Precio de 2015",fv:x=>nf(x,1),fy:x=>nf(x,0)},S.vivienda)}
+/* precios */
+if(S.precios){const i=S.precios.s.ipc,l=ultimo(i),mx=maxP(i);
+bloque("Precios",[`Cuánto subieron de media los precios cada año: es la inflación, medida con el IPC armonizado, el que usa toda la UE.`,`En ${l[0]} subieron un ${pc(l[1])}. El año de más subida fue ${mx[0]}, con un ${pc(mx[1])}.`],{series:[{n:"Subida de los precios",c:"var(--tqv)",tipo:"barras",pts:i}],fv:v=>pc(v),fy:v=>pc(v,0)},S.precios)}
+/* sueldos */
+if(S.sueldos){const m=ultimo(S.sueldos.s.minimo_mes12);const sw=`<div class="seg" role="group" aria-label="Cómo ver los sueldos"><button type="button" class="btn" data-ecoreal="0" aria-pressed="${!ecoReal}">En euros de cada año</button><button type="button" class="btn" data-ecoreal="1" aria-pressed="${ecoReal}">Descontando la subida de precios</button></div>`;
+bloque("Sueldos",[`Salario mínimo y sueldo medio al año, brutos. El sueldo medio es lo que se paga de media por un empleo a jornada completa; el salario mínimo, lo menos que se puede cobrar.`,`En ${m[0]} el salario mínimo es de ${eur(m[1])} al mes repartido en 12 pagas, que son ${eur(m[1]*12/14)} en 14 pagas. Con «Descontando la subida de precios» se ve si el sueldo alcanza para más o para menos que antes.`],grafSueldos(),S.sueldos,sw)}
+/* deuda y déficit */
+if(S.cuentas){const c=S.cuentas.s,d=ultimo(c.deuda_es),du=c.deuda_ue.find(p=>p[0]===d[0]),s=ultimo(c.saldo_es),su=c.saldo_ue.find(p=>p[0]===s[0]);
+bloque("Deuda pública",[`Lo que deben todas las administraciones, comparado con lo que produce el país en un año (el PIB).`,`En ${d[0]} la deuda pública de España era el ${pc(d[1])} del PIB${du?`; la media de la UE, el ${pc(du[1])}`:""}.`],{series:[{n:"España",c:"var(--tq)",pts:c.deuda_es},{n:"Media de la UE",c:"var(--an)",dash:true,pts:c.deuda_ue}],fv:v=>pc(v),fy:v=>pc(v,0)},S.cuentas);
+bloque("¿Se gasta más de lo que se ingresa?",[`Por debajo de cero, las administraciones gastaron ese año más de lo que ingresaron (déficit); por encima, ingresaron más (superávit). En porcentaje del PIB.`,`En ${s[0]} el ${s[1]<0?"déficit":"superávit"} de España fue del ${pc(Math.abs(s[1]))} del PIB${su?`; el de la media de la UE, del ${pc(Math.abs(su[1]))}`:""}.`],{series:[{n:"España",c:"var(--tqv)",tipo:"barras",pts:c.saldo_es},{n:"Media de la UE",c:"var(--an)",dash:true,pts:c.saldo_ue}],fv:v=>pc(v),fy:v=>pc(v,0)},S.cuentas)}
+c.innerHTML=B.join("");
+pintaNac();
+Object.keys(GRAFS).forEach(id=>{pintaGraf(id,true);if(ecoRO)ecoRO.observe(document.getElementById(id))});
+const av=(ECO.avisos||[]).length?` Esta vez no se han podido actualizar algunas series; se muestran los últimos datos descargados.`:"";
+document.getElementById("eco-nota").innerHTML=`<span class="blk">${L(`Las franjas de fondo marcan quién presidía el Gobierno y las líneas de puntos, crisis que vinieron de fuera; sirven para situarse en el tiempo, no para repartir méritos ni culpas. Los datos los publican el INE y Eurostat, y la web los descarga dos veces al mes.`,u)}${av} Descargados el ${esc(fechaLarga(ECO.actualizado))}.</span>`;
+c.onchange=ev=>{if(ev.target.id==="eco-nac"){ecoNac=+ev.target.value;pintaNac()}};
+c.onclick=ev=>{const b=ev.target.closest("[data-ecoreal]");if(!b)return;ecoReal=b.dataset.ecoreal==="1";c.querySelectorAll("[data-ecoreal]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));const id=Object.keys(GRAFS).find(k=>GRAFS[k].sueldos);if(id){GRAFS[id]=grafSueldos();const bl=document.getElementById(id).closest(".eco-blq");const tmp=document.createElement("div");tmp.innerHTML=bloqueGraf(id,GRAFS[id]);bl.querySelector(".eco-datos").replaceWith(tmp.querySelector(".eco-datos"));bl.querySelector(".eco-ley").replaceWith(tmp.querySelector(".eco-ley"));pintaGraf(id,true)}};
 }
 
 /* internacional */
@@ -1196,7 +1365,7 @@ res.innerHTML=hits.length?grupo("Resultados","lupa",hits.length,hits.map(h=>`<ar
 document.querySelectorAll(".auto").forEach(el=>{const u=new Set();el.querySelectorAll("p:not(.who)").forEach(p=>{if(!p.querySelector("a"))p.innerHTML=L(p.textContent,u)})});
 
 /* navegación */
-const VISTAS=["hoy","en-marcha","congreso","balance","gobiernos","internacional","presupuestos","bulos","aprende","archivo"];
+const VISTAS=["hoy","en-marcha","congreso","balance","gobiernos","internacional","economia","presupuestos","bulos","aprende","archivo"];
 const cierraMenus=()=>{document.querySelectorAll("details.dd[open]").forEach(x=>x.open=false);const pm=document.getElementById("panel-movil");if(!pm.hidden){pm.hidden=true;document.getElementById("btn-menu").setAttribute("aria-expanded","false")}};
 function ir(){
 let h=decodeURIComponent(location.hash.slice(1));if(h==="dias-anteriores")h="archivo";
@@ -1208,6 +1377,7 @@ else if(h.startsWith("vx-")){v="congreso";abreVX(h.slice(3))}
 else if(h.startsWith("gob-")){v="gobiernos";destino=h;if(gNivel!=="ccaa"){gNivel="ccaa";gSel="";pintaGobiernos()}}
 if(v==="hoy"&&t!==tema){tema=t;pintaLista()}
 if(v==="congreso")cargaVX();
+if(v==="economia"){cabezaSec("cab-eco","grafico","La economía en gráficos");cargaECO()}
 VISTAS.forEach(x=>{document.getElementById("v-"+x).hidden=x!==v});
 document.querySelector("main.otras").hidden=v==="hoy";
 const nh=document.getElementById("nav-hoy");if(v==="hoy")nh.setAttribute("aria-current","page");else nh.removeAttribute("aria-current");document.getElementById("sum-mas").classList.toggle("activo",v!=="hoy");
