@@ -122,6 +122,10 @@ def leer_xml_generico(datos, fuente, base):
                 seccion = v
             elif n in ("fecha", "date", "fechapublicacion") and not fecha:
                 fecha = v
+        if enlace and "<" in enlace:
+            # el BOA mete etiquetas <enlace> escapadas dentro del texto: se toma la primera URL bien formada
+            urls = re.findall(r"https?://[^<>\s\"']+", enlace)
+            enlace = urls[0] if urls else ""
         if titulo:
             f = fecha_de(fecha) or (date(int(fecha[:4]), int(fecha[4:6]), int(fecha[6:8])) if re.match(r"^\d{8}$", fecha) else None)
             out.append({"titulo": arregla(titulo)[:600], "url": urljoin(base, enlace) if enlace else None,
