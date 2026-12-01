@@ -42,5 +42,8 @@ Para descargar un día concreto: pestaña *Actions* → *Sumario diario del BOE*
   - `{"tipo":"cifra","valor":"20","unidad":"céntimos por litro","texto":"…"}`: una cifra clave sacada de una fuente oficial (valor de 6 caracteres como mucho, unidad de 30, texto de 70).
 - Al subir un `spec.json`, la acción «Imágenes y vídeos de redes» genera `carrusel-NN.png` (1080x1350) y `video.mp4` (1080x1920) en la misma carpeta. Se publican en `https://alpaib.github.io/monitor-politico-datos/redes/AAAA-MM-DD/`.
 - `python scripts/redes/render.py --validar AAAA-MM-DD` comprueba un spec sin generar nada.
-- `docs/redes/publicaciones.json`: registro de lo publicado (fecha, tipo y variante), para alternar las portadas.
+- `docs/redes/publicaciones.json`: registro de lo publicado (fecha, tipo y variante), para alternar las portadas. `tipo` es `diario`, `semana` (sábados), `bulo` (con el id del bulo en `bulo`) o `naciste` (con el año en `anio`).
+- Calendario: de martes a viernes, el resumen del día; los sábados, el de la semana; los lunes, una serie que alterna «El bulo de la semana» (de `docs/datos/bulos.json`) y «Si naciste en…».
+- `python scripts/redes/naciste.py --fecha AAAA-MM-DD --variante claro|color` escribe el spec de «Si naciste en…» con los datos de `docs/datos/economia.json` (los mismos cálculos que la calculadora de la web) y elige el siguiente año de la rotación.
+- En Instagram se publican el carrusel (10:00) y el vídeo como Reel (19:30, sin aparecer en la cuadrícula para no romper el damero). En TikTok, el vídeo llega a la app de Metricool para añadirle música a mano.
 

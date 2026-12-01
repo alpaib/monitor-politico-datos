@@ -75,9 +75,9 @@ def escena(d, i):
     if i == 0:
         p = d["portada"]
         dur = 4.5
-        cuerpo = (f'<div class="cuerpo"><span class="fecha a" style="animation-delay:.1s">{e(d["fecha"])}</span>'
-                  f'<h1 class="a" style="animation-delay:.35s">{e(p["titular"])}</h1>'
-                  f'<p class="sub a" style="animation-delay:1.1s">{e(p["sub"])}</p></div>'
+        cuerpo = (f'<div class="cuerpo"><span class="fecha a" style="animation-delay:.5s">{e(d["fecha"])}</span>'
+                  f'<h1 class="a" style="animation-delay:0s">{e(p["titular"])}</h1>'
+                  f'<p class="sub a" style="animation-delay:.9s">{e(p["sub"])}</p></div>'
                   + (f'<div class="vgraf">{GR.grafico(p["grafico"], "claro")}</div>' if p.get("grafico") else
                   '<svg class="arcos" viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#c8ebe6" stroke-width="3.6" stroke-linecap="round"/>'
                   '<path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#dddcf9" stroke-width="3.6" stroke-linecap="round"/></svg>'))
