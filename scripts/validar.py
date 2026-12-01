@@ -18,7 +18,7 @@ ESTADOS = {"aprobado", "proyecto", "elaboracion", "prorroga", "rechazado", "sinc
 TERRITORIOS = ["estado", "andalucia", "aragon", "asturias", "baleares", "canarias",
                "cantabria", "castillalamancha", "castillayleon", "cataluna", "valenciana",
                "extremadura", "galicia", "madrid", "murcia", "navarra", "paisvasco", "larioja"]
-GRUPOS = {"Instituciones", "Normas", "Dinero público", "Elecciones y gobierno"}
+GRUPOS = {"Instituciones", "Normas", "Dinero público", "Elecciones y gobierno", "Economía y mundo"}
 TEMAS = {"vivienda", "trabajo", "impuestos", "pensiones", "salud", "educacion", "cultura", "igualdad",
          "medioambiente", "energia", "transporte", "justicia", "dinero", "instituciones"}
 CCAA = set(TERRITORIOS) - {"estado"}
@@ -372,6 +372,51 @@ def validar_balance(b):
                     url_ok(x["url"], f"{d}.{k}")
 
 
+TEMAS_I = {"energia", "seguridad", "ue", "comercio", "migracion", "otros"}
+TENDENCIAS = {"sube", "baja", "igual"}
+
+
+def validar_internacional(d):
+    if d is None:
+        return
+    if not FECHA.match(d.get("actualizado", "")):
+        err("internacional: «actualizado» con fecha AAAA-MM-DD")
+    for x in d.get("indicadores", []):
+        n = f"internacional.indicadores[{x.get('id')}]"
+        for k in ("id", "n", "valor", "u", "fecha"):
+            if not x.get(k):
+                err(f"{n}: falta «{k}»")
+        if x.get("fecha") and not FECHA.match(x["fecha"]):
+            err(f"{n}: fecha AAAA-MM-DD")
+        if x.get("tend", "igual") not in TENDENCIAS:
+            err(f"{n}: tend debe ser sube, baja o igual")
+        if not (x.get("fuente") or {}).get("url", "").startswith("http"):
+            err(f"{n}: falta la fuente con url")
+    ids = set()
+    for x in d.get("noticias", []):
+        n = f"internacional.noticias[{x.get('id')}]"
+        if x.get("id") in ids:
+            err(f"{n}: id repetido")
+        ids.add(x.get("id"))
+        for k in ("id", "fecha", "tema", "titular", "txt", "claro", "src", "url"):
+            if not x.get(k):
+                err(f"{n}: falta «{k}»")
+        if x.get("fecha") and not FECHA.match(x["fecha"]):
+            err(f"{n}: fecha AAAA-MM-DD")
+        if x.get("tema") not in TEMAS_I:
+            err(f"{n}: tema no previsto «{x.get('tema')}»")
+        if x.get("tipo") not in ("oficial", "prensa"):
+            err(f"{n}: tipo oficial o prensa")
+        if x.get("url") and not x["url"].startswith("http"):
+            err(f"{n}: url no válida")
+    for x in d.get("cadenas", []):
+        if not x.get("titulo") or len(x.get("pasos", [])) < 2:
+            err(f"internacional.cadenas[{x.get('id')}]: título y al menos dos pasos")
+    for x in d.get("vigilar", []):
+        if not x.get("txt") or (x.get("fecha") and not FECHA.match(x["fecha"])):
+            err("internacional.vigilar: texto y fecha AAAA-MM-DD (o vacía)")
+
+
 def validar_votaciones_xv(d):
     """Archivo generado (votaciones de la XV legislatura): solo se comprueba, no se reescribe."""
     if d is None:
@@ -428,6 +473,10 @@ def main():
         validar_gobiernos(datos["gobiernos"])
         validar_bulos(datos["bulos"])
         validar_balance(datos["balance"])
+        if (DATOS / "internacional.json").exists():
+            datos["internacional"] = cargar("internacional")
+            validar_internacional(datos["internacional"])
+            guardar("internacional", datos["internacional"], por_linea=False)
         if (DATOS / "votaciones-xv.json").exists():
             validar_votaciones_xv(cargar("votaciones-xv"))
     for a in avisos:

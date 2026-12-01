@@ -1,0 +1,216 @@
+{
+ "actualizado": "2026-12-01",
+ "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
+ "indicadores": [
+  {
+   "id": "gasolina",
+   "n": "Gasolina 95",
+   "valor": "1,505",
+   "u": "€ por litro",
+   "fecha": "2026-11-27",
+   "cambio": "5,5 céntimos menos que una semana antes",
+   "tend": "baja",
+   "fuente": {
+    "t": "Ministerio para la Transición Ecológica, vía Demócrata",
+    "url": "https://www.democrata.es/economia/precio-gasolina-hoy-27-noviembre-2026/"
+   }
+  },
+  {
+   "id": "diesel",
+   "n": "Diésel",
+   "valor": "1,737",
+   "u": "€ por litro",
+   "fecha": "2026-11-27",
+   "cambio": "5,4 céntimos menos que una semana antes",
+   "tend": "baja",
+   "fuente": {
+    "t": "Ministerio para la Transición Ecológica, vía Demócrata",
+    "url": "https://www.democrata.es/economia/precio-gasolina-hoy-27-noviembre-2026/"
+   }
+  },
+  {
+   "id": "brent",
+   "n": "Petróleo Brent",
+   "valor": "95,66",
+   "u": "dólares por barril",
+   "fecha": "2026-11-30",
+   "cambio": "Más de un 13% menos que a finales de octubre",
+   "tend": "baja",
+   "fuente": {
+    "t": "EFE, vía Infobae",
+    "url": "https://www.infobae.com/america/agencias/2026/11/30/el-brent-cierra-noviembre-en-95-dolares-pero-firma-un-descenso-mensual-de-mas-del-13/"
+   }
+  },
+  {
+   "id": "rebaja",
+   "n": "Rebaja del impuesto de los carburantes",
+   "valor": "20",
+   "u": "céntimos por litro",
+   "fecha": "2026-12-01",
+   "cambio": "Hasta el 31 de diciembre. Para 2027 no hay nada aprobado",
+   "tend": "igual",
+   "fuente": {
+    "t": "Real Decreto-ley 25/2026, vía Tarifaluzhora",
+    "url": "https://tarifaluzhora.es/noticias/gasolina-diesel-2026-diciembre-rebaja-20-centimos"
+   }
+  },
+  {
+   "id": "ivaluz",
+   "n": "IVA de la luz",
+   "valor": "21",
+   "u": "%",
+   "fecha": "2026-12-01",
+   "cambio": "No baja al 10% en diciembre: la luz no subió lo bastante",
+   "tend": "igual",
+   "fuente": {
+    "t": "Roams, con datos del IPC del INE",
+    "url": "https://roams.es/actualidad/energia/iva-luz-gas-seguira-21-diciembre-suben-11-1-5-3-anual-menos-15/"
+   }
+  }
+ ],
+ "noticias": [
+  {
+   "id": "brent-noviembre",
+   "fecha": "2026-11-30",
+   "region": "Mundo",
+   "tema": "energia",
+   "titular": "El petróleo cierra noviembre más de un 13% más barato",
+   "txt": "El barril de Brent, el petróleo de referencia en Europa, terminó noviembre en 95,66 dólares, más de un 13% por debajo de finales de octubre. La OPEP+, el grupo de grandes productores que lideran Arabia Saudí y Rusia, decidió no cambiar cuánto petróleo saca al mercado en los próximos meses.",
+   "claro": "El petróleo más barato llega a las gasolineras con una o dos semanas de retraso. Por eso la gasolina y el diésel llevan varias semanas bajando. Aun así, el Brent sigue muy por encima de lo que costaba antes de la guerra de Irán.",
+   "src": "EFE, vía Infobae",
+   "url": "https://www.infobae.com/america/agencias/2026/11/30/el-brent-cierra-noviembre-en-95-dolares-pero-firma-un-descenso-mensual-de-mas-del-13/",
+   "tipo": "prensa"
+  },
+  {
+   "id": "ormuz-sigue-cerrado",
+   "fecha": "2026-11-28",
+   "region": "Oriente Próximo",
+   "tema": "seguridad",
+   "titular": "El estrecho de Ormuz sigue cerrado y las negociaciones entre Irán y Estados Unidos, atascadas",
+   "txt": "La guerra empezó en febrero con los ataques de Estados Unidos e Israel contra Irán. Irán bloquea el paso de barcos por el estrecho de Ormuz y Estados Unidos bloquea los puertos iraníes desde julio. Irán dice que reabriría el estrecho en dos días si Estados Unidos acepta sus condiciones, pero no hay acuerdo.",
+   "claro": "Por Ormuz pasa normalmente una quinta parte del petróleo del mundo. Mientras siga cerrado, el petróleo seguirá caro y cualquier noticia sobre un acuerdo, o sobre un nuevo ataque, moverá el precio de la gasolina.",
+   "src": "Euronews",
+   "url": "https://es.euronews.com/2026/11/28/estados-unidos-ataca-buque-bloqueo-iran-golfo-oman",
+   "tipo": "prensa"
+  },
+  {
+   "id": "carburantes-bajan",
+   "fecha": "2026-11-27",
+   "region": "España",
+   "tema": "energia",
+   "titular": "La gasolina y el diésel siguen bajando",
+   "txt": "El 27 de noviembre, el litro de gasolina 95 costaba de media 1,505 euros y el de diésel, 1,737 euros, unos 5 céntimos menos que una semana antes en los dos casos. Son medias de las gasolineras que publica el Ministerio para la Transición Ecológica.",
+   "claro": "Llenar un depósito de 55 litros de diésel cuesta unos 3 euros menos que hace una semana. El diésel sigue siendo más caro que la gasolina, algo poco habitual en España.",
+   "src": "Demócrata, con datos del Ministerio",
+   "url": "https://www.democrata.es/economia/precio-gasolina-hoy-27-noviembre-2026/",
+   "tipo": "prensa"
+  },
+  {
+   "id": "rebaja-diciembre",
+   "fecha": "2026-11-13",
+   "region": "España",
+   "tema": "energia",
+   "titular": "La rebaja de 20 céntimos en los carburantes se mantiene en diciembre y acaba el 31",
+   "txt": "El Gobierno rebajó el impuesto de los carburantes para compensar la subida del petróleo por la guerra de Irán. En diciembre la rebaja sigue en 20 céntimos por litro, y no en 13, porque en octubre la gasolina estaba un 20,7% más cara que un año antes y el diésel, un 36,2%. La norma acaba el 31 de diciembre y no prevé nada para 2027.",
+   "claro": "Si nadie la prorroga, el 1 de enero cada litro pagará 20 céntimos más de impuesto, unos 24 con el IVA: unos 13 euros más por depósito de 55 litros (cálculo propio). Con el Gobierno en funciones, prorrogarla exigiría un nuevo decreto.",
+   "src": "Tarifaluzhora",
+   "url": "https://tarifaluzhora.es/noticias/gasolina-diesel-2026-diciembre-rebaja-20-centimos",
+   "tipo": "prensa"
+  },
+  {
+   "id": "iva-luz-diciembre",
+   "fecha": "2026-11-13",
+   "region": "España",
+   "tema": "energia",
+   "titular": "El IVA de la luz y del gas sigue al 21% en diciembre",
+   "txt": "El decreto de medidas por la guerra de Irán preveía bajar el IVA de la luz y del gas al 10% en diciembre si sus precios subían más de un 15% en un año. En octubre la luz subió un 11,1% y el gas, un 5,3%, así que la rebaja no se activa.",
+   "claro": "La factura de diciembre no baja por impuestos. No es una subida: el IVA ya estaba al 21%.",
+   "src": "Roams, con datos del INE",
+   "url": "https://roams.es/actualidad/energia/iva-luz-gas-seguira-21-diciembre-suben-11-1-5-3-anual-menos-15/",
+   "tipo": "prensa"
+  },
+  {
+   "id": "ucrania-ue-mesa",
+   "fecha": "2026-11-12",
+   "region": "Ucrania",
+   "tema": "ue",
+   "titular": "La Unión Europea estará por primera vez en las negociaciones de paz de Ucrania",
+   "txt": "Zelenski anunció que la Unión Europea participará directamente en la próxima reunión entre Rusia y Ucrania con mediación de Estados Unidos. Hasta ahora, Europa no estaba en la mesa.",
+   "claro": "Europa, y con ella España, paga buena parte de la ayuda a Ucrania y debate cómo garantizar su seguridad después de la guerra. Estar en la mesa le da voz sobre unas condiciones que también le afectan.",
+   "src": "DW, vía Teletica",
+   "url": "https://www.teletica.com/internacional/zelenski-celebra-participacion-de-la-union-europea-en-las-negociaciones-por-la-paz-en-ucrania_421078",
+   "tipo": "prensa"
+  },
+  {
+   "id": "ucrania-canje",
+   "fecha": "2026-11-11",
+   "region": "Ucrania",
+   "tema": "seguridad",
+   "titular": "Rusia y Ucrania pactan un gran canje de prisioneros, pero no el fin de la guerra",
+   "txt": "Tras dos días de negociaciones en Abu Dabi, con mediación de Estados Unidos, Rusia y Ucrania acordaron un intercambio de prisioneros a gran escala. Siguen sin ponerse de acuerdo sobre los territorios ocupados ni sobre cómo acabar la guerra. Era la primera ronda tras más de ocho meses parados por la guerra de Irán.",
+   "claro": "De momento no cambia nada para España. La guerra de Ucrania pesa sobre el precio del gas en Europa y es uno de los motivos por los que los países de la OTAN, España incluida, gastan más en defensa.",
+   "src": "Euronews",
+   "url": "https://es.euronews.com/2026/11/11/ucrania-rusia-acuerdan-gran-intercambio-presos",
+   "tipo": "prensa"
+  }
+ ],
+ "cadenas": [
+  {
+   "id": "petroleo",
+   "titulo": "Del petróleo a la gasolinera",
+   "pasos": [
+    "Pasa algo en un país que produce petróleo o en una ruta por la que viaja: una guerra, un bloqueo, un recorte de producción.",
+    "Sube el Brent, el precio de referencia del barril en Europa. Se paga en dólares, así que si el euro se abarata frente al dólar, sube aún más para nosotros.",
+    "Las refinerías pagan más por el crudo y venden más caros la gasolina y el diésel.",
+    "Una o dos semanas después, sube el precio en la gasolinera."
+   ],
+   "nota": "Una parte grande de lo que pagas por un litro son impuestos: uno fijo por cada litro y el IVA. Por eso, si el petróleo sube un 10%, la gasolina sube bastante menos."
+  },
+  {
+   "id": "gas",
+   "titulo": "Del gas a la factura de la luz",
+   "pasos": [
+    "Sube el gas natural en Europa, por ejemplo porque llega menos de Rusia o de Oriente Próximo.",
+    "En el mercado eléctrico, la última central que hace falta para cubrir la demanda marca el precio de toda la luz de esa hora. Muchas horas esa central es de gas.",
+    "Sube el precio mayorista de la electricidad.",
+    "Lo notan enseguida quienes tienen la tarifa regulada (PVPC), que cambia cada hora. Con tarifa fija, se nota al renovar el contrato."
+   ],
+   "nota": "Cuantas más renovables hay en una hora, menos pesa el gas en el precio. Por eso la luz suele ser más barata a mediodía, cuando hay sol."
+  },
+  {
+   "id": "inflacion",
+   "titulo": "De los precios a la hipoteca",
+   "pasos": [
+    "La energía cara encarece casi todo: transporte, comida, fábricas.",
+    "Sube la inflación en la zona euro.",
+    "Si la inflación no baja, el Banco Central Europeo sube los tipos de interés, o deja de bajarlos.",
+    "Sube el euríbor y, con él, la cuota de las hipotecas variables cuando toca revisarlas."
+   ],
+   "nota": "Funciona igual al revés: si la energía se abarata y baja la inflación, los tipos y el euríbor tienden a bajar."
+  },
+  {
+   "id": "aranceles",
+   "titulo": "De un arancel a una fábrica española",
+   "pasos": [
+    "Un país, por ejemplo Estados Unidos, pone un impuesto a los productos que llegan de Europa: un arancel.",
+    "El aceite, el vino, el queso o las piezas de coche españolas cuestan más allí y se venden menos.",
+    "Las empresas que exportan venden menos o ganan menos, y pueden recortar empleo o buscar otros mercados."
+   ],
+   "nota": "La Unión Europea negocia los aranceles por todos sus países: España no puede pactarlos por su cuenta."
+  }
+ ],
+ "vigilar": [
+  {
+   "fecha": "2026-12-31",
+   "txt": "Acaba la rebaja de 20 céntimos por litro en los carburantes, salvo que se prorrogue."
+  },
+  {
+   "fecha": "",
+   "txt": "Negociaciones entre Irán y Estados Unidos: un acuerdo que reabra Ormuz abarataría el petróleo; un nuevo ataque lo encarecería."
+  },
+  {
+   "fecha": "",
+   "txt": "Próxima ronda de negociaciones sobre Ucrania, la primera con la Unión Europea en la mesa. Aún no tiene fecha."
+  }
+ ]
+}
