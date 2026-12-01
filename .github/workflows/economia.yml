@@ -1,0 +1,36 @@
+name: Datos económicos (INE y Eurostat)
+
+on:
+  schedule:
+    # dos veces al mes, en minutos poco usados: el INE y Eurostat publican cada pocas semanas
+    - cron: "23 6 4,19 * *"
+  push:
+    paths:
+      - scripts/economia.py
+      - .github/workflows/economia.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Descargar las series
+        run: python scripts/economia.py
+      - name: Comprobar
+        run: python scripts/validar.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/datos/economia.json
+          git diff --cached --quiet || git commit -m "Datos económicos $(date -u +%F)"
+          git pull --rebase
+          git push
