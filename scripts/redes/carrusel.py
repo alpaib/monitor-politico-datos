@@ -11,6 +11,8 @@ FUENTE = (AQUI / "fuentes" / "AtkinsonHyperlegibleNext.ttf").as_uri()
 CHROME = "/usr/bin/google-chrome" if os.path.exists("/usr/bin/google-chrome") else None
 
 IC = json.load(open(AQUI / "iconos.json"))
+sys.path.insert(0, str(AQUI))
+import grafico as GR
 LOGO = ('<svg viewBox="0 0 34 22" aria-hidden="true"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#13a89e" '
         'stroke-width="4" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#4c4acf" '
         'stroke-width="4" stroke-linecap="round"/><circle cx="17" cy="19" r="2.6" fill="#17191f"/></svg>')
@@ -46,6 +48,8 @@ h2{font-size:76px;line-height:1.08;font-weight:800;letter-spacing:-.015em;text-w
 .arcos{position:absolute;right:-150px;bottom:-60px;width:760px;height:492px}
 .port .cuerpo{justify-content:flex-start;padding-top:120px}
 .desliza{font-size:32px;font-weight:700;color:#0a6f69;position:relative}
+.port.con-graf .cuerpo{flex:0 0 auto;padding-top:56px}
+.port.con-graf .pie{margin-top:28px}
 .port.v-color{background:#e0f4f1}.port.v-color .fecha{background:#fff}
 .port.v-color .arcos{left:-150px;right:auto}
 .port.v-oscuro{background:#17191f;color:#fff}.port.v-oscuro .top{color:#fff}.port.v-oscuro .num{color:#a3a9b6}
@@ -70,9 +74,11 @@ def pagina(d):
     p = d["portada"]
     var = d.get("variante", "claro")
     arcos = {"claro": ("#c8ebe6", "#dddcf9"), "color": ("#ffffff", "#c8ebe6"), "oscuro": ("#0a6f69", "#3d3ab8")}[var]
-    out = [f'''<section class="s port v-{var}">{top(1, total, var == "oscuro")}<div class="cuerpo"><span class="fecha">{e(d["fecha"])}</span>
+    g = p.get("grafico")
+    deco = GR.grafico(g, var) if g else (f'''<svg class="arcos" viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="{arcos[0]}" stroke-width="3.6" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="{arcos[1]}" stroke-width="3.6" stroke-linecap="round"/></svg>''')
+    out = [f'''<section class="s port v-{var}{" con-graf" if g else ""}">{top(1, total, var == "oscuro")}<div class="cuerpo"><span class="fecha">{e(d["fecha"])}</span>
 <h1>{e(p["titular"])}</h1><p class="sub">{e(p["sub"])}</p></div>
-<svg class="arcos" viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="{arcos[0]}" stroke-width="3.6" stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="{arcos[1]}" stroke-width="3.6" stroke-linecap="round"/></svg>
+{deco}
 <div class="pie"><span class="desliza">Desliza para verlo</span></div></section>''']
     for i, c in enumerate(d["claves"], start=2):
         claro = f'<p class="claro"><b>{e(c.get("claro_t","Qué significa"))}:</b> {e(c["claro"])}</p>' if c.get("claro") else ""
@@ -86,7 +92,7 @@ def pagina(d):
     out.append(f'''<section class="s cierre">{top(total, total, True)}<div class="cuerpo" style="justify-content:flex-start;padding-top:140px">
 <h2>{e(ci["titular"])}</h2><p class="txt">{e(ci["txt"])}</p><p class="web">{e(ci["web"])}</p></div>
 <p class="aviso">{e(ci["aviso"])}</p></section>''')
-    return f'<!doctype html><html lang="es"><meta charset="utf-8"><style>{CSS.replace("FUENTE", FUENTE)}</style><body>{"".join(out)}</body></html>'
+    return f'<!doctype html><html lang="es"><meta charset="utf-8"><style>{CSS.replace("FUENTE", FUENTE)}{GR.CSS}</style><body>{"".join(out)}</body></html>'
 
 
 async def render(entrada, salida, prefijo=None):
@@ -103,7 +109,7 @@ async def render(entrada, salida, prefijo=None):
         await pg.evaluate("document.fonts.ready")
         slides = pg.locator("section.s")
         n = await slides.count()
-        desborde = await pg.evaluate("""[...document.querySelectorAll('section.s')].map((s,i)=>{const c=s.querySelector('.cuerpo'),p=s.querySelector('.pie,.aviso');const fin=Math.max(...[...c.children].map(x=>x.getBoundingClientRect().bottom));const lim=p?p.getBoundingClientRect().top:s.getBoundingClientRect().bottom;return fin>lim-8?i+1:0}).filter(Boolean)""")
+        desborde = await pg.evaluate("""[...document.querySelectorAll('section.s')].map((s,i)=>{const c=s.querySelector('.cuerpo'),p=s.querySelector('.pie,.aviso');const g=s.querySelector('.graf');const fin=Math.max(...[...c.children].map(x=>x.getBoundingClientRect().bottom));const lim=g?g.getBoundingClientRect().top:(p?p.getBoundingClientRect().top:s.getBoundingClientRect().bottom);const sb=s.getBoundingClientRect().bottom;return (fin>lim||(g&&g.getBoundingClientRect().height<290)||(p&&p.getBoundingClientRect().bottom>sb-40))?i+1:0}).filter(Boolean)""")
         if desborde:
             raise SystemExit(f"Texto demasiado largo en las imágenes {desborde}: acórtalo.")
         for i in range(n):

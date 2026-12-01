@@ -34,7 +34,11 @@ Para descargar un día concreto: pestaña *Actions* → *Sumario diario del BOE*
 
 ## Redes sociales
 
-- `docs/redes/AAAA-MM-DD/spec.json`: contenido de la publicación del día para Instagram y TikTok. Campos: `fecha` (texto, por ejemplo «Miércoles, 2 de diciembre»), `variante` (`claro`, `color` u `oscuro`; claro y color se alternan para que el feed haga damero, oscuro es el resumen del sábado), `portada` {titular, sub}, `claves` (3 a 6, cada una con icono, etq, titular, txt o lista, claro opcional con claro_t, fuente), `cierre` {titular, txt, web, aviso}, `instagram` {texto, alt: un texto por imagen} y `tiktok` {titulo, texto}. Límites de longitud en `scripts/redes/render.py`.
+- `docs/redes/AAAA-MM-DD/spec.json`: contenido de la publicación del día para Instagram y TikTok. Campos: `fecha` (texto, por ejemplo «Miércoles, 2 de diciembre»), `variante` (`claro`, `color` u `oscuro`; claro y color se alternan para que el feed haga damero, oscuro es el resumen del sábado), `portada` {titular, sub, grafico opcional}, `claves` (3 a 6, cada una con icono, etq, titular, txt o lista, claro opcional con claro_t, fuente), `cierre` {titular, txt, web, aviso}, `instagram` {texto, alt: un texto por imagen} y `tiktok` {titulo, texto}. Límites de longitud en `scripts/redes/render.py`.
+- `portada.grafico` (opcional) dibuja un gráfico de la noticia principal en la portada, en lugar de los arcos. No se usan fotos de personas. Tres tipos, definidos en `scripts/redes/grafico.py`:
+  - `{"tipo":"hemiciclo","si":179,"no":171,"abst":0,"novota":0,"mayoria":176}`: resultado de una votación con las cifras oficiales exactas. `total` es opcional (350 por defecto; otro número para el Senado o un parlamento autonómico).
+  - `{"tipo":"mapa","ccaa":"galicia"}`: comunidad autónoma destacada (identificadores de `docs/mapa-ccaa.json`).
+  - `{"tipo":"cifra","valor":"20","unidad":"céntimos por litro","texto":"…"}`: una cifra clave sacada de una fuente oficial (valor de 6 caracteres como mucho, unidad de 30, texto de 70).
 - Al subir un `spec.json`, la acción «Imágenes y vídeos de redes» genera `carrusel-NN.png` (1080x1350) y `video.mp4` (1080x1920) en la misma carpeta. Se publican en `https://alpaib.github.io/monitor-politico-datos/redes/AAAA-MM-DD/`.
 - `python scripts/redes/render.py --validar AAAA-MM-DD` comprueba un spec sin generar nada.
 - `docs/redes/publicaciones.json`: registro de lo publicado (fecha, tipo y variante), para alternar las portadas.

@@ -11,6 +11,8 @@ FUENTE = (AQUI / "fuentes" / "AtkinsonHyperlegibleNext.ttf").as_uri()
 CHROME = "/usr/bin/google-chrome" if os.path.exists("/usr/bin/google-chrome") else None
 
 IC = json.load(open(AQUI / "iconos.json"))
+sys.path.insert(0, str(AQUI))
+import grafico as GR
 LOGO = ('<svg viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#13a89e" stroke-width="4" '
         'stroke-linecap="round"/><path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#4c4acf" stroke-width="4" '
         'stroke-linecap="round"/><circle cx="17" cy="19" r="2.6" fill="{c}"/></svg>')
@@ -50,6 +52,8 @@ h2{font-size:92px;line-height:1.06;font-weight:800;letter-spacing:-.015em;text-w
 .fecha{display:inline-block;font-size:42px;font-weight:700;color:#3d3ab8;background:#ecebfc;border-radius:99px;padding:12px 30px;margin-bottom:44px}
 .sub{font-size:54px;line-height:1.3;margin-top:44px;color:#2b2f3a}
 .arcos{position:absolute;right:-170px;bottom:120px;width:860px;height:556px;opacity:0;animation:aparece 1.2s ease-out .6s both}
+.vgraf{position:relative;flex:0 0 360px;margin-top:64px;opacity:0;animation:aparece 1s ease-out 1.4s both}
+.vgraf .graf{position:absolute;inset:0;margin:0;min-height:0}
 @keyframes aparece{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
 .osc{background:#17191f;color:#fff}
 .osc .marca{color:#fff}.osc .barras i{background:#2b2f3a}.osc .barras i.hecha,.osc .barras i.ahora::after{background:#4fd6cb}
@@ -74,8 +78,9 @@ def escena(d, i):
         cuerpo = (f'<div class="cuerpo"><span class="fecha a" style="animation-delay:.1s">{e(d["fecha"])}</span>'
                   f'<h1 class="a" style="animation-delay:.35s">{e(p["titular"])}</h1>'
                   f'<p class="sub a" style="animation-delay:1.1s">{e(p["sub"])}</p></div>'
+                  + (f'<div class="vgraf">{GR.grafico(p["grafico"], "claro")}</div>' if p.get("grafico") else
                   '<svg class="arcos" viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#c8ebe6" stroke-width="3.6" stroke-linecap="round"/>'
-                  '<path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#dddcf9" stroke-width="3.6" stroke-linecap="round"/></svg>')
+                  '<path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#dddcf9" stroke-width="3.6" stroke-linecap="round"/></svg>'))
         clase = ""
     elif i <= len(claves):
         c = claves[i - 1]
@@ -102,7 +107,7 @@ def escena(d, i):
     if d.get("duraciones"):
         dur = d["duraciones"][i]
     color = "#ffffff" if clase else "#17191f"
-    page = (f'<!doctype html><html lang="es"><meta charset="utf-8"><style>{CSS.replace("FUENTE", FUENTE)}</style><body class="{clase}">'
+    page = (f'<!doctype html><html lang="es"><meta charset="utf-8"><style>{CSS.replace("FUENTE", FUENTE)}{GR.CSS}</style><body class="{clase}">'
             f'<section class="s {clase}">{barras(i, total, dur)}<div class="marca">{LOGO.format(c=color)}Monitor político</div>{cuerpo}</section></body></html>')
     return page, dur
 

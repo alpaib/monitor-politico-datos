@@ -7,6 +7,7 @@ Crea carrusel-01.png ... y video.mp4 junto a spec.json.
 import asyncio, json, pathlib, shutil, sys
 AQUI = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+import grafico as GR
 
 RAIZ = AQUI.parent.parent / "docs" / "redes"
 IC = json.load(open(AQUI / "iconos.json"))
@@ -24,6 +25,7 @@ def valida(d, nombre):
         err.append("variante: claro, color u oscuro")
     if len(d["portada"].get("titular", "")) > LIM["titular_portada"]:
         err.append("portada.titular demasiado largo")
+    err += GR.valida(d["portada"].get("grafico"))
     if not 3 <= len(d["claves"]) <= 6:
         err.append("entre 3 y 6 claves")
     for i, c in enumerate(d["claves"], 1):
