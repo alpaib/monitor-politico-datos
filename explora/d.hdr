@@ -1,0 +1,15 @@
+HTTP/1.1 403 Forbidden
+Mime-Version: 1.0
+Content-Type: text/html
+Content-Length: 399
+Expires: Tue, 01 Dec 2026 11:44:44 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Tue, 01 Dec 2026 11:44:44 GMT
+Connection: close
+Set-Cookie: GUEST_LANGUAGE_ID=es_ES; expires=Wed, 01-Dec-2027 11:44:44 GMT; path=/; secure; HttpOnly
+X-XSS-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=86400
+

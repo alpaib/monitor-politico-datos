@@ -1,4 +1,9 @@
-landing.html	ERROR	<HTTPError 403: 'Forbidden'>
-fecha_2023-11-16.html	ERROR	<HTTPError 403: 'Forbidden'>
-fecha_2026-10-02.html	ERROR	<HTTPError 403: 'Forbidden'>
-sesion203.zip	ERROR	<HTTPError 403: 'Forbidden'>
+a_curl_default	403	
+b_navegador	403	
+c_zip_navegador	403	
+d_http1	403	
+e_ip	20.106.53.58	
+a.html: 397 bytes; inicio: b'<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don\'t have permission to access "http&#58;&#47;&#47;www&#46;congreso&#46;es&#47;es&#47;opendata&#47;votaciones" on this server.<P>\nReference&#32;&#35;18&#46;8b1c2117&#46;1796125483&#46;552350f\n<P>https&#58;&#47;&#47'
+b.html: 399 bytes; inicio: b'<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don\'t have permission to access "http&#58;&#47;&#47;www&#46;congreso&#46;es&#47;es&#47;opendata&#47;votaciones" on this server.<P>\nReference&#32;&#35;18&#46;981c2117&#46;1796125483&#46;2def403c\n<P>https&#58;&#47;&#4'
+c.zip: 477 bytes; inicio: b'<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don\'t have permission to access "http&#58;&#47;&#47;www&#46;congreso&#46;es&#47;webpublica&#47;opendata&#47;votaciones&#47;Leg15&#47;Sesion203&#47;20261002&#47;VOT&#95;20261002180000&#46;zip" on this server.<P>\nRefe'
+d.html: 399 bytes; inicio: b'<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don\'t have permission to access "http&#58;&#47;&#47;www&#46;congreso&#46;es&#47;es&#47;opendata&#47;votaciones" on this server.<P>\nReference&#32;&#35;18&#46;981c2117&#46;1796125484&#46;2def44e5\n<P>https&#58;&#47;&#4'
