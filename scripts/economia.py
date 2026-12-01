@@ -22,7 +22,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "docs" / "datos" / "economia.json"
 EUROSTAT = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 INE = "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/"
-UA = {"User-Agent": "monitor-politico-datos (+https://github.com/alpaib/monitor-politico-datos)"}
+UA = {"User-Agent": "monitor-politico-datos (+https://github.com/monitorpolitico/monitor-politico-datos)"}
 
 
 def baja(url, intentos=3):

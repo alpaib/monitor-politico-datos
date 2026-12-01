@@ -2,7 +2,7 @@
 
 Lo que deciden cada día el Gobierno, el Congreso y el Senado y las comunidades autónomas, contado sin jerga y con enlace a la fuente de cada dato.
 
-Web: https://alpaib.github.io/monitor-politico-datos/ (proyecto en pruebas).
+Web: https://monitorpolitico.github.io/monitor-politico-datos/ (proyecto en pruebas).
 
 ## La web
 
@@ -40,7 +40,7 @@ Para descargar un día concreto: pestaña *Actions* → *Sumario diario del BOE*
   - `{"tipo":"hemiciclo","si":179,"no":171,"abst":0,"novota":0,"mayoria":176}`: resultado de una votación con las cifras oficiales exactas. `total` es opcional (350 por defecto; otro número para el Senado o un parlamento autonómico).
   - `{"tipo":"mapa","ccaa":"galicia"}`: comunidad autónoma destacada (identificadores de `docs/mapa-ccaa.json`).
   - `{"tipo":"cifra","valor":"20","unidad":"céntimos por litro","texto":"…"}`: una cifra clave sacada de una fuente oficial (valor de 6 caracteres como mucho, unidad de 30, texto de 70).
-- Al subir un `spec.json`, la acción «Imágenes y vídeos de redes» genera `carrusel-NN.png` (1080x1350) y `video.mp4` (1080x1920) en la misma carpeta. Se publican en `https://alpaib.github.io/monitor-politico-datos/redes/AAAA-MM-DD/`.
+- Al subir un `spec.json`, la acción «Imágenes y vídeos de redes» genera `carrusel-NN.png` (1080x1350) y `video.mp4` (1080x1920) en la misma carpeta. Se publican en `https://monitorpolitico.github.io/monitor-politico-datos/redes/AAAA-MM-DD/`.
 - `python scripts/redes/render.py --validar AAAA-MM-DD` comprueba un spec sin generar nada.
 - `docs/redes/publicaciones.json`: registro de lo publicado (fecha, tipo y variante), para alternar las portadas. `tipo` es `diario`, `semana` (sábados), `bulo` (con el id del bulo en `bulo`) o `naciste` (con el año en `anio`).
 - Calendario: de martes a viernes, el resumen del día; los sábados, el de la semana; los lunes, una serie que alterna «El bulo de la semana» (de `docs/datos/bulos.json`) y «Si naciste en…».
