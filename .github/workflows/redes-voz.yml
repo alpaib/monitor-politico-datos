@@ -1,0 +1,43 @@
+name: Narración de vídeos
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/redes/narracion/**
+      - scripts/redes/voz.py
+      - .github/workflows/redes-voz.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redes-voz
+  cancel-in-progress: false
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q piper-tts kokoro soundfile "misaki[es]"
+      - name: Narrar
+        run: |
+          for f in scripts/redes/narracion/*.json; do python scripts/redes/voz.py "$f"; done
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/redes
+          git diff --cached --quiet || git commit -m "Narración de vídeos"
+          git pull --rebase
+          git push
