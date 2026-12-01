@@ -321,6 +321,57 @@ def validar_bulos(b):
         texto(gx.get("txt"), f"bulos.guia[{j}].txt")
 
 
+ESTADOS_B = {"cumplida", "a-medias", "no"}
+TEMAS_B = {"vivienda", "trabajo", "impuestos", "proteccion", "sanidad", "educacion", "inmigracion",
+           "instituciones", "territorio", "transporte", "igualdad", "energia"}
+ESTADOS_P = {"programa", "acuerdo", "en-marcha", "aprobada", "descartada"}
+
+
+def validar_balance(b):
+    if not FECHA.match(b.get("actualizado", "")):
+        err("balance.actualizado: formato AAAA-MM-DD")
+    an = b.get("anterior", {})
+    for k in ("titulo", "gobierno", "fin", "metodo"):
+        texto(an.get(k), f"balance.anterior.{k}")
+    vistos = set()
+    for m in an.get("medidas", []):
+        d = f"balance.anterior[{m.get('id')}]"
+        if not m.get("id") or m["id"] in vistos:
+            err(f"{d}: id vacío o repetido")
+        vistos.add(m.get("id"))
+        if m.get("estado") not in ESTADOS_B:
+            err(f"{d}: estado debe ser {sorted(ESTADOS_B)}")
+        if m.get("tema") not in TEMAS_B:
+            err(f"{d}: tema debe ser {sorted(TEMAS_B)}")
+        for k in ("medida", "origen", "que"):
+            texto(m.get(k), f"{d}.{k}")
+        f = m.get("fuente") or {}
+        texto(f.get("t"), d + ".fuente.t")
+        url_ok(f.get("url"), d + ".fuente")
+    for x in an.get("miradas", []):
+        texto(x.get("txt"), "balance.anterior.miradas")
+        url_ok(x.get("url"), "balance.anterior.miradas")
+    ac = b.get("actual", {})
+    for k in ("titulo", "estado", "nota"):
+        texto(ac.get(k), f"balance.actual.{k}")
+    par = b.get("partidos", {})
+    for pg in ac.get("programas", []):
+        if pg.get("partido") not in par:
+            err(f"balance.actual.programas: partido {pg.get('partido')} no está en partidos")
+        url_ok(pg.get("url"), "balance.actual.programas")
+    for t in ac.get("temas", []):
+        d = f"balance.actual[{t.get('tema')}]"
+        if t.get("tema") not in TEMAS_B:
+            err(f"{d}: tema debe ser {sorted(TEMAS_B)}")
+        for k in par:
+            for x in t.get(k, []):
+                texto(x.get("txt"), f"{d}.{k}")
+                if x.get("estado", "programa") not in ESTADOS_P:
+                    err(f"{d}.{k}: estado debe ser {sorted(ESTADOS_P)}")
+                if "url" in x:
+                    url_ok(x["url"], f"{d}.{k}")
+
+
 def guardar(nombre, datos, por_linea=True):
     p = DATOS / f"{nombre}.json"
     if por_linea:
@@ -332,7 +383,7 @@ def guardar(nombre, datos, por_linea=True):
 
 def main():
     datos = {n: cargar(n) for n in ["barridos", "presupuestos", "fechas", "glosario", "pendientes", "congreso",
-                                    "gobiernos", "bulos"]}
+                                    "gobiernos", "bulos", "balance"]}
     if not errores:
         validar_barridos(datos["barridos"])
         validar_presupuestos(datos["presupuestos"])
@@ -342,6 +393,7 @@ def main():
         validar_congreso(datos["congreso"])
         validar_gobiernos(datos["gobiernos"])
         validar_bulos(datos["bulos"])
+        validar_balance(datos["balance"])
     for a in avisos:
         print("AVISO:", a)
     for e in errores:
@@ -351,7 +403,7 @@ def main():
     guardar("barridos", datos["barridos"], por_linea=False)
     for n in ["presupuestos", "fechas", "glosario", "pendientes"]:
         guardar(n, datos[n])
-    for n in ["congreso", "gobiernos", "bulos"]:
+    for n in ["congreso", "gobiernos", "bulos", "balance"]:
         guardar(n, datos[n], por_linea=False)
     print(f"OK: {len(datos['barridos'])} barridos, {len(datos['glosario'])} términos.")
 

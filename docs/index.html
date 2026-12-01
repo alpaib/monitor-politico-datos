@@ -17,7 +17,7 @@
    COLOR dos colores análogos fríos, turquesa #13a89e y añil #4c4acf, elegidos porque no se asocian a
          ningún partido (rojo, azul, verde, morado, naranja y amarillo sí). Turquesa para explicaciones y
          estados; añil para lo que se toca (enlaces, menús). Tinta #17191f sobre blanco.
-         Colores de partido solo en el hemiciclo.
+         Colores de partido solo en el hemiciclo, los mapas de gobiernos y el balance.
    TIPO  Atkinson Hyperlegible Next, una sola familia, por legibilidad. 46/34/22/18/17/15
    IMAGEN pictogramas por tema en cada noticia y un mapa real
           de España (IGN) para elegir comunidad y ver los presupuestos */
@@ -366,6 +366,40 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 .ojo{margin-top:28px;padding:16px 18px;border-radius:16px;border-left:5px solid var(--anv);background:var(--anw);max-width:820px}
 .ojo h3{margin-bottom:6px}
 
+/* balance */
+.bal-cab{margin-top:26px;max-width:820px}
+.bal-cab p{margin-top:8px}
+.bal-resumen{margin-top:22px;max-width:900px}
+.bbar{margin-top:12px}
+.bbar .e-si{background:var(--tq)}
+.bbar .e-med{background:repeating-linear-gradient(135deg,var(--tq) 0 4px,var(--tqw) 4px 9px)}
+.bbar .e-no{background:color-mix(in srgb,var(--mute) 40%,var(--bg))}
+.pill.e-si{background:var(--tq);color:var(--bg)}
+.pill.e-med{background:var(--tqw);color:var(--tq);box-shadow:inset 0 0 0 1.5px var(--tq)}
+.pill.e-no{color:var(--ink);border:1.5px dashed var(--mute)}
+.bfil{margin-top:16px}
+.btn .nb{font-weight:400}
+.bal-lista{margin-top:8px;max-width:900px}
+.medida h3{font-size:19px;line-height:1.35;margin:6px 0}
+.medida p+p{margin-top:8px}
+.medida .etq{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14px}
+.miradas{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px;max-width:820px}
+.miradas li{background:var(--panel);border-radius:12px;padding:12px 14px;font-size:16px}
+.miradas b{display:block}
+.progs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.prog{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:14px;border:1.5px solid var(--rule);font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
+.prog i,.pcol h4 i{width:12px;height:12px;border-radius:3px;background:var(--c);display:inline-block;flex:none}
+.ptemas{display:grid;gap:16px;margin-top:26px;max-width:1000px}
+.ptema{border:1px solid var(--rule);border-radius:18px;padding:16px 20px 18px}
+.ptema header{display:flex;align-items:center;gap:10px}
+.ptema header .ic{width:30px;height:30px;flex:none}
+.ptema header h3{font-size:19px}
+.ptema header h3{margin:0}
+.pcols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 32px;margin-top:10px}
+.pcol h4{display:flex;align-items:center;gap:8px;font-size:16px;margin-bottom:6px}
+.pcol ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:16px}
+.ptema .claro{margin-top:14px}
+
 /* bulos */
 .criterio{font-size:15px;color:var(--mute);max-width:760px;margin-top:12px}
 .bulos{display:grid;gap:16px;margin-top:18px;max-width:900px}
@@ -416,7 +450,9 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 .glist small{display:none}
 .glist button{padding:8px 4px;gap:8px;font-size:15px}
 .cal li{grid-template-columns:5.6em minmax(0,1fr)}
-.pgrid,.guia,.bulo-g{grid-template-columns:minmax(0,1fr)}
+.pgrid,.guia,.bulo-g,.pcols{grid-template-columns:minmax(0,1fr)}
+.ptema{padding:14px 14px 16px}
+.medida h3{font-size:18px}
 .bulo{padding:16px}
 .circula{font-size:17px}
 .hbar{grid-template-columns:6.8em minmax(0,1fr) 3.2em}
@@ -493,6 +529,16 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 </div>
 </section>
 
+<section class="vista" id="v-balance" data-titulo="Balance" hidden>
+<div class="wrap">
+<div class="cabeza-sec" id="cab-bal"></div>
+<div class="auto blk lectura"><p class="intro">Qué prometió el último Gobierno y qué hizo, y qué proponen los partidos que negocian el siguiente.</p></div>
+<div class="seg" role="group" aria-label="Qué legislatura ver"><button type="button" class="btn" data-bleg="anterior" aria-pressed="true">Legislatura anterior</button><button type="button" class="btn" data-bleg="actual" aria-pressed="false">Legislatura actual</button></div>
+<div id="bal-cuerpo"></div>
+<p class="nota-pie" id="bal-nota"></p>
+</div>
+</section>
+
 <section class="vista" id="v-gobiernos" data-titulo="Gobiernos" hidden>
 <div class="wrap">
 <div class="cabeza-sec" id="cab-gob"></div>
@@ -558,7 +604,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <div>
 <p>Lo redacta cada mañana, de lunes a sábado, una inteligencia artificial (Claude) a partir de fuentes públicas. Cada noticia enlaza a su fuente y dice de qué tipo es: <b>fuente oficial</b> si sale del BOE, de un boletín autonómico, del Gobierno o de un parlamento; <b>prensa</b> si sale de un medio de comunicación. Si un resumen y la fuente oficial no coinciden, vale la fuente oficial.</p>
 <p>Está escrito para quien no sigue la política: frases cortas, palabras corrientes y, debajo de cada noticia, qué significa en la práctica. Cuenta lo que se aprueba y lo que cambia, sin opinar. Los sábados añade un resumen de la semana.</p>
-<p>Los colores de la web, turquesa y añil, se eligieron porque no se asocian a ningún partido. Solo el Congreso y los mapas de gobiernos usan los colores habituales de cada partido, para reconocerlos de un vistazo. En el gráfico del Congreso los partidos se ordenan de forma aproximada de izquierda a derecha, como suelen hacerlo los medios; es solo una convención para dibujarlo.</p><p>La sección de bulos solo recoge lo que ya han revisado verificadores independientes (Maldita.es, Newtral, EFE Verifica y Verificat). Se resume con palabras propias y se enlaza siempre la verificación completa.</p>
+<p>Los colores de la web, turquesa y añil, se eligieron porque no se asocian a ningún partido. Solo el Congreso, los mapas de gobiernos y las columnas de PP y Vox del balance usan los colores habituales de cada partido, para reconocerlos de un vistazo. En el gráfico del Congreso los partidos se ordenan de forma aproximada de izquierda a derecha, como suelen hacerlo los medios; es solo una convención para dibujarlo.</p><p>El balance de legislaturas compara lo prometido con lo que de verdad se aprobó y enlaza la fuente de cada medida. Las propuestas de PP y Vox se resumen de sus programas, sin valorarlas.</p><p>La sección de bulos solo recoge lo que ya han revisado verificadores independientes (Maldita.es, Newtral, EFE Verifica y Verificat). Se resume con palabras propias y se enlaza siempre la verificación completa.</p>
 </div>
 <div>
 <h3>Fuentes</h3>
@@ -594,10 +640,10 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 (async()=>{
 /* los datos viven en docs/datos/*.json; la tarea diaria solo edita esos archivos */
 const get=(n,ruta)=>fetch(ruta||`datos/${n}.json`,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(n);return r.json()});
-let BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO,PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP;
+let BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO,PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP,BALANCE;
 try{
 [BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO]=await Promise.all(["barridos","presupuestos","fechas","glosario"].map(n=>get(n)));
-[PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP]=await Promise.all([get("pendientes").catch(()=>null),get("congreso").catch(()=>null),get("mapa","mapa-ccaa.json").catch(()=>null),get("gobiernos").catch(()=>null),get("bulos").catch(()=>null),get("mapap","mapa-provincias.json").catch(()=>null)]);
+[PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP,BALANCE]=await Promise.all([get("pendientes").catch(()=>null),get("congreso").catch(()=>null),get("mapa","mapa-ccaa.json").catch(()=>null),get("gobiernos").catch(()=>null),get("bulos").catch(()=>null),get("mapap","mapa-provincias.json").catch(()=>null),get("balance").catch(()=>null)]);
 }catch(e){document.getElementById("pcab").innerHTML='<h1 class="titular">No se han podido cargar los datos</h1><p class="intro">Comprueba la conexión y recarga la página.</p>';return}
 PENDIENTES=Array.isArray(PENDIENTES)?PENDIENTES:[];CONGRESO=CONGRESO||{};
 
@@ -632,11 +678,13 @@ lupa:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path cla
 marcha:'<path d="M4 20h16"/><path d="M6 20V10M12 20V6M18 20v-7"/><circle class="b" cx="6" cy="9" r="2"/><circle class="b" cx="12" cy="5" r="2"/><circle class="b" cx="18" cy="12" r="2"/>',
 aprende:'<path d="M3 5.5C6 4 9 4 12 6c3-2 6-2 9-.5V19c-3-1.5-6-1.5-9 .5-3-2-6-2-9-.5z"/><path d="M12 6v13.5"/><path class="b" d="M5.5 8.5c1.5-.5 3-.5 4.5.3v2c-1.5-.8-3-.8-4.5-.3zM5.5 12.5c1.5-.5 3-.5 4.5.3v2c-1.5-.8-3-.8-4.5-.3z"/>',
 archivo:'<rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v10h14V9"/><path class="b" d="M9.5 12.5h5v2h-5z"/>',
+balance:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M7.5 8.5l1.6 1.6L12 7.2M7.5 14l1.6 1.6 2.9-2.9M14.5 9h2.5M14.5 14.5h2.5"/><path class="b" d="M7.5 18h9v1.6h-9z"/>',
+inmigracion:'<circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17M12 3c-3 3.5-3 14.5 0 18M12 3c3 3.5 3 14.5 0 18"/><circle class="b" cx="12" cy="12" r="2.2"/>',
 bulo:'<path d="M4 4.5h16v11.5H10l-6 4.5z"/><path class="b" d="M10.8 6.8h2.4l-.4 5h-1.6zM10.8 12.8h2.4v2.2h-2.4z"/>',
 documento:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path class="b" d="M9 11h7v2H9zM9 15h5v2H9z"/>'};
 const icono=(k,cls="")=>`<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${IC[k]||IC.documento}</svg>`;
 const SECCION_IC={"Gobierno de España":"gobierno","Congreso y Senado":"congreso","Comunidades autónomas":"ccaa","Presupuestos":"dinero","Lo que no hemos podido comprobar":"lupa"};
-const SECCIONES=[["en-marcha","En marcha","Pasos hasta el nuevo Gobierno, decretos pendientes y calendario","marcha"],["congreso","Congreso","Quién tiene cada escaño y cómo votan","congreso"],["gobiernos","Gobiernos","Quién gobierna cada comunidad y provincia, en porcentajes","ccaa"],["presupuestos","Presupuestos","El Estado y las 17 comunidades, en un mapa","dinero"],["bulos","Bulos","Lo que circula y es falso, explicado con datos","bulo"],["aprende","Aprende","Quién decide qué y glosario","aprende"],["archivo","Archivo","Días anteriores y buscador","archivo"]];
+const SECCIONES=[["en-marcha","En marcha","Pasos hasta el nuevo Gobierno, decretos pendientes y calendario","marcha"],["congreso","Congreso","Quién tiene cada escaño y cómo votan","congreso"],["balance","Balance","Qué se cumplió y qué proponen PP y Vox","balance"],["gobiernos","Gobiernos","Quién gobierna cada comunidad y provincia, en porcentajes","ccaa"],["presupuestos","Presupuestos","El Estado y las 17 comunidades, en un mapa","dinero"],["bulos","Bulos","Lo que circula y es falso, explicado con datos","bulo"],["aprende","Aprende","Quién decide qué y glosario","aprende"],["archivo","Archivo","Días anteriores y buscador","archivo"]];
 
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cap=s=>String(s||"").charAt(0).toLocaleUpperCase("es")+String(s||"").slice(1);
@@ -816,6 +864,35 @@ const gu=B.guia||[];
 document.getElementById("bul-guia").innerHTML=gu.length?`<h2>Cómo detectar un bulo</h2><ul class="guia">${gu.map(x=>`<li><b>${esc(x.t)}</b>${esc(x.txt)}</li>`).join("")}</ul>`:"";
 }
 
+/* balance */
+const BAL=BALANCE&&BALANCE.anterior?BALANCE:null;
+const TEMAS_B={vivienda:["Vivienda","vivienda"],trabajo:["Trabajo y salarios","trabajo"],impuestos:["Impuestos","impuestos"],proteccion:["Pensiones y ayudas","pensiones"],sanidad:["Sanidad","salud"],educacion:["Educación","educacion"],inmigracion:["Inmigración","inmigracion"],instituciones:["Instituciones","instituciones"],territorio:["Comunidades autónomas","ccaa"],transporte:["Transporte","transporte"],igualdad:["Igualdad","igualdad"],energia:["Energía","energia"]};
+const EB={cumplida:["Cumplida","Cumplidas","e-si"],"a-medias":["A medias","A medias","e-med"],no:["Sin cumplir","Sin cumplir","e-no"]};
+const EP={acuerdo:"En el acuerdo de Gobierno","en-marcha":"En marcha",aprobada:"Aprobada",descartada:"Descartada"};
+let bLeg="anterior",bFiltro="";
+function pintaBalance(){
+cabezaSec("cab-bal","balance","Balance de legislaturas");
+document.querySelectorAll("[data-bleg]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.bleg===bLeg)));
+const c=document.getElementById("bal-cuerpo"),n=document.getElementById("bal-nota");
+if(!BAL){c.innerHTML=`<p class="vacio">Todavía no hay datos del balance.</p>`;n.innerHTML="";return}
+const u=new Set();
+if(bLeg==="anterior"){
+const a=BAL.anterior,ms=a.medidas||[],orden=["cumplida","a-medias","no"],cnt=k=>ms.filter(m=>m.estado===k).length;
+const lista=ms.filter(m=>!bFiltro||m.estado===bFiltro).sort((x,y)=>orden.indexOf(x.estado)-orden.indexOf(y.estado));
+c.innerHTML=`<div class="bal-cab blk"><h2>${esc(a.titulo)}</h2><p>${L(a.gobierno,u)}</p><p class="mute">${L(a.fin,u)}${a.fuente_fin?` ${enlace("Fuente",a.fuente_fin.url)}`:""}</p></div>
+<div class="bal-resumen"><p class="gcifra">De las <b>${ms.length}</b> promesas que repasamos, <b>${cnt("cumplida")}</b> se cumplieron, <b>${cnt("a-medias")}</b> se quedaron a medias y <b>${cnt("no")}</b> no se cumplieron.</p>
+<div class="pbar bbar" role="img" aria-label="${esc(orden.map(k=>`${EB[k][1]}: ${cnt(k)}`).join(", "))}">${orden.map(k=>`<span class="${EB[k][2]}" style="flex:${cnt(k)}" title="${esc(EB[k][1]+": "+cnt(k))}"></span>`).join("")}</div>
+<div class="seg bfil" role="group" aria-label="Filtrar por resultado">${[["","Todas",ms.length],...orden.map(k=>[k,EB[k][1],cnt(k)])].map(([k,t,nn])=>`<button type="button" class="btn" data-bfil="${k}" aria-pressed="${bFiltro===k}">${esc(t)} <span class="nb">${nn}</span></button>`).join("")}</div></div>
+<div class="bal-lista">${lista.map(m=>{const t=TEMAS_B[m.tema]||["Otros","documento"];return `<article class="nota medida blk"><div class="pict">${icono(t[1])}</div><div><p class="etq"><span class="pill ${EB[m.estado][2]}">${EB[m.estado][0]}</span><span class="mute">${esc(t[0])}. ${esc(m.origen)}</span></p><h3>${esc(m.medida)}</h3><p>${L(m.que,u)}</p>${m.porque?`<p class="claro"><b>Por qué:</b> ${L(m.porque,u)}</p>`:""}${m.fuente?`<p class="fuente">${enlace(m.fuente.t,m.fuente.url)}</p>`:""}</div></article>`}).join("")}</div>
+${(a.miradas||[]).length?`<div class="bloque"><h2>Otras miradas</h2><p class="intro">El mismo balance, contado por el Gobierno y por otros.</p><ul class="miradas">${a.miradas.map(x=>`<li><b>${esc(x.t)}</b>${esc(x.txt)} ${enlace("Ver",x.url)}</li>`).join("")}</ul></div>`:""}`;
+n.innerHTML=`<span class="blk">${L(a.metodo||"",u)} Revisado el ${esc(fechaLarga(BAL.actualizado))}.</span>`;
+}else{
+const ac=BAL.actual||{},PB=BAL.partidos||{};
+c.innerHTML=`<div class="bal-cab blk"><h2>${esc(ac.titulo||"")}</h2><p>${L(ac.estado||"",u)}</p><p class="mute">${L(ac.nota||"",u)}</p><p class="progs">${(ac.programas||[]).map(p=>`<a class="prog" href="${esc(p.url)}" rel="noopener"><i style="--c:${(PB[p.partido]||{}).c}"></i>${esc(p.t)}</a>`).join("")}</p></div>
+<div class="ptemas">${(ac.temas||[]).map(t=>{const tt=TEMAS_B[t.tema]||["Otros","documento"];return `<section class="ptema blk"><header>${icono(tt[1])}<h3>${esc(tt[0])}</h3></header><div class="pcols">${Object.keys(PB).map(k=>`<div class="pcol"><h4><i style="--c:${PB[k].c}"></i>${esc(PB[k].n)}</h4>${(t[k]||[]).length?`<ul>${t[k].map(x=>`<li>${L(x.txt,u)}${x.estado&&x.estado!=="programa"?` <span class="pill e-med">${esc(EP[x.estado]||x.estado)}</span>`:""}</li>`).join("")}</ul>`:`<p class="mute">Sin propuestas en su programa.</p>`}</div>`).join("")}</div>${t.coinciden?`<p class="claro"><b>En qué coinciden:</b> ${L(t.coinciden,u)}</p>`:""}</section>`}).join("")}</div>`;
+n.innerHTML=`<span class="blk">Las propuestas salen de los programas de PP y Vox para las elecciones del 29 de noviembre de 2026. ${ac.fuente?enlace(ac.fuente.t,ac.fuente.url)+".":""} Revisado el ${esc(fechaLarga(BAL.actualizado))}.</span>`;
+}}
+
 /* tu comunidad */
 const ccSel=document.getElementById("cc"),ccOut=document.getElementById("ccout");
 ccSel.innerHTML=`<option value="">Elige tu comunidad</option>`+Object.entries(CCAA).sort((a,b)=>a[1].localeCompare(b[1],"es")).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join("");
@@ -937,7 +1014,7 @@ res.innerHTML=hits.length?grupo("Resultados","lupa",hits.length,hits.map(h=>`<ar
 document.querySelectorAll(".auto").forEach(el=>{const u=new Set();el.querySelectorAll("p:not(.who)").forEach(p=>{if(!p.querySelector("a"))p.innerHTML=L(p.textContent,u)})});
 
 /* navegación */
-const VISTAS=["hoy","en-marcha","congreso","gobiernos","presupuestos","bulos","aprende","archivo"];
+const VISTAS=["hoy","en-marcha","congreso","balance","gobiernos","presupuestos","bulos","aprende","archivo"];
 const cierraMenus=()=>{document.querySelectorAll("details.dd[open]").forEach(x=>x.open=false);const pm=document.getElementById("panel-movil");if(!pm.hidden){pm.hidden=true;document.getElementById("btn-menu").setAttribute("aria-expanded","false")}};
 function ir(){
 let h=decodeURIComponent(location.hash.slice(1));if(h==="dias-anteriores")h="archivo";
@@ -989,6 +1066,10 @@ const reg=e.target.closest(".mapa path.r");
 if(reg){const k=reg.dataset.cc;if(reg.closest(".mapa-mia"))eligeMia(k===mia?"":k);else{location.hash="p-"+k}return}
 const gp=e.target.closest(".gmapa path.g");
 if(gp){const k=gp.dataset.gid;if(gNivel==="ccaa"){if(location.hash==="#gob-"+k)ir();else location.hash="gob-"+k}else{gSel=k;infoProv(k)}return}
+const bl=e.target.closest("[data-bleg]");
+if(bl){if(bLeg!==bl.dataset.bleg){bLeg=bl.dataset.bleg;pintaBalance()}return}
+const bf=e.target.closest("[data-bfil]");
+if(bf){bFiltro=bf.dataset.bfil;pintaBalance();const r=document.querySelector(".bal-resumen");if(r)r.scrollIntoView({block:"nearest"});return}
 const gn=e.target.closest("[data-gnivel]");
 if(gn){if(gNivel!==gn.dataset.gnivel){gNivel=gn.dataset.gnivel;gSel="";pintaGobiernos()}return}
 if(e.target.closest("[data-limpiar]")){sel.clear();marcaSel();return}
@@ -1003,7 +1084,7 @@ if(e.target.id==="vsel"){vista=e.target.value===""?"comp":"v"+e.target.value;sel
 });
 document.getElementById("gq").addEventListener("input",e=>pintaGlosario(e.target.value));
 
-pintaMenus();pintaPortada();pintaLista();pintaMapaMia();pintaMia();pintaProx();pintaMarcha();pintaCongreso();pintaPresupuestos();pintaGobiernos();pintaBulos();pintaGlosario();pintaArchivo();
+pintaMenus();pintaPortada();pintaLista();pintaMapaMia();pintaMia();pintaProx();pintaMarcha();pintaCongreso();pintaPresupuestos();pintaBalance();pintaGobiernos();pintaBulos();pintaGlosario();pintaArchivo();
 ir();
 })();
 </script>

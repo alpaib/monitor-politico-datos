@@ -1,0 +1,644 @@
+{
+ "actualizado": "2026-12-01",
+ "anterior": {
+  "titulo": "XV legislatura (2023-2026)",
+  "gobierno": "Gobierno de coalición de PSOE y Sumar, presidido por Pedro Sánchez, investido en noviembre de 2023.",
+  "fin": "Terminó en octubre de 2026, unos ocho meses antes de lo previsto. El 2 de octubre el Congreso tumbó los decretos de vivienda con los votos de PP, Vox, Junts y UPN, y el 5 de octubre Sánchez disolvió las Cortes y convocó elecciones para el 29 de noviembre.",
+  "fuente_fin": {
+   "t": "Diario de León (EFE): Sánchez convoca elecciones para el 29 de noviembre",
+   "url": "https://www.diariodeleon.es/nacional/261005/2099307/ultima-hora-sanchez-convoca-elecciones-generales-29-noviembre-crisis-decretos-vivienda_amp.html"
+  },
+  "metodo": "Repasamos los compromisos más conocidos del acuerdo de coalición PSOE–Sumar, de los pactos de investidura y del programa del PSOE, no la lista completa: solo el acuerdo de coalición tenía 234 puntos. «Cumplida» quiere decir que se aprobó lo prometido; «a medias», que se aprobó una parte o algo menor; «sin cumplir», que no llegó a aprobarse.",
+  "medidas": [
+   {
+    "id": "smi",
+    "tema": "trabajo",
+    "medida": "Seguir subiendo el salario mínimo",
+    "origen": "Acuerdo PSOE–Sumar",
+    "estado": "cumplida",
+    "que": "Subió cada año: 1.134 euros al mes en 2024, 1.184 en 2025 y 1.221 en 2026, en 14 pagas.",
+    "fuente": {
+     "t": "Gobierno de España, informe «Cumpliendo», julio de 2026",
+     "url": "https://www.lamoncloa.gob.es/Documents/2026/resumen-ejecutivo-cumpliendo-julio.pdf"
+    }
+   },
+   {
+    "id": "subsidio",
+    "tema": "proteccion",
+    "medida": "Reformar el subsidio por desempleo",
+    "origen": "Acuerdo PSOE–Sumar",
+    "estado": "cumplida",
+    "que": "Aprobada en mayo de 2024. Llega a más personas, como menores de 45 años sin hijos a cargo, y se puede cobrar a la vez que se empieza a trabajar.",
+    "fuente": {
+     "t": "BOE, Real Decreto-ley 2/2024",
+     "url": "https://www.boe.es/eli/es/rdl/2024/05/21/2"
+    }
+   },
+   {
+    "id": "paridad",
+    "tema": "igualdad",
+    "medida": "Ley de paridad entre mujeres y hombres",
+    "origen": "Acuerdo PSOE–Sumar",
+    "estado": "cumplida",
+    "que": "Aprobada en agosto de 2024. Obliga a listas electorales, el Gobierno y los consejos de las empresas cotizadas a tener al menos un 40% de cada sexo.",
+    "fuente": {
+     "t": "BOE, Ley Orgánica 2/2024",
+     "url": "https://www.boe.es/eli/es/lo/2024/08/01/2"
+    }
+   },
+   {
+    "id": "art49",
+    "tema": "igualdad",
+    "medida": "Cambiar «disminuidos» por «personas con discapacidad» en la Constitución",
+    "origen": "Pactos de investidura",
+    "estado": "cumplida",
+    "que": "Reforma del artículo 49 aprobada en enero de 2024 con el apoyo de casi todo el Congreso.",
+    "fuente": {
+     "t": "Newtral: medidas de los pactos de investidura (julio de 2026)",
+     "url": "https://www.newtral.es/gobierno-medidas-pactos-investidura-sanchez/20260723/"
+    }
+   },
+   {
+    "id": "amnistia",
+    "tema": "instituciones",
+    "medida": "Ley de amnistía para los encausados por el proceso independentista catalán",
+    "origen": "Pactos de investidura con ERC y Junts",
+    "estado": "cumplida",
+    "que": "Aprobada en junio de 2024. Fue la condición de ERC y Junts para votar a favor de la investidura.",
+    "fuente": {
+     "t": "BOE, Ley Orgánica 1/2024",
+     "url": "https://www.boe.es/eli/es/lo/2024/06/10/1"
+    }
+   },
+   {
+    "id": "regularizacion",
+    "tema": "inmigracion",
+    "medida": "Regularización extraordinaria de inmigrantes que ya viven en España",
+    "origen": "Acuerdo PSOE–Podemos (enero de 2026)",
+    "estado": "cumplida",
+    "que": "El Gobierno la aprobó por real decreto en abril de 2026. Se pudo pedir del 16 de abril al 30 de junio y hubo cerca de 1,1 millones de solicitudes.",
+    "fuente": {
+     "t": "Ministerio de Inclusión, abril de 2026",
+     "url": "https://www.inclusion.gob.es/w/el-gobierno-aprueba-la-regularizacion-administrativa-extraordinaria-de-personas-migrantes-que-ya-residen-en-espana"
+    }
+   },
+   {
+    "id": "permisos",
+    "tema": "proteccion",
+    "medida": "Ampliar a 20 semanas el permiso por nacimiento y cuidado",
+    "origen": "Acuerdo PSOE–Sumar",
+    "estado": "a-medias",
+    "que": "Se amplió en 2025, pero a 19 semanas por progenitor: una menos de lo prometido.",
+    "fuente": {
+     "t": "Moncloa.com: tres años del pacto PSOE–Sumar (25 de agosto de 2026)",
+     "url": "https://www.moncloa.com/2026/08/25/pacto-psoe-sumar-3-anos-3420158/"
+    }
+   },
+   {
+    "id": "banca-energia",
+    "tema": "impuestos",
+    "medida": "Convertir en impuestos permanentes los gravámenes a la banca y a las grandes energéticas",
+    "origen": "Acuerdo PSOE–Sumar",
+    "estado": "a-medias",
+    "que": "El de la banca se convirtió en impuesto en diciembre de 2024. El de las energéticas desapareció: el decreto para prorrogarlo cayó en el Congreso en enero de 2025 por 171 votos a favor y 177 en contra.",
+    "porque": "Junts y el PNV, socios de investidura, se opusieron al de las energéticas, igual que PP y Vox.",
+    "fuente": {
+     "t": "The Objective: se salva el impuesto a la banca y decae el energético (30 de octubre de 2024)",
+     "url": "https://theobjective.com/economia/banca/2024-10-30/psoe-impuesto-banca-pnv-junts-energetico/"
+    }
+   },
+   {
+    "id": "vivienda",
+    "tema": "vivienda",
+    "medida": "Más vivienda pública y protección de los inquilinos",
+    "origen": "Acuerdo PSOE–Sumar y programa del PSOE",
+    "estado": "a-medias",
+    "que": "Hay un Plan Estatal de Vivienda 2026-2030 de 7.000 millones y una empresa pública de vivienda (Casa 47). En noviembre de 2026 se aprobó un decreto que impide desahuciar sin alternativa a personas vulnerables hasta 2030 y prevé prórrogas automáticas de los alquileres en 2028. No se llegó a las 183.000 viviendas prometidas en 2023.",
+    "porque": "El Congreso tumbó en octubre los dos decretos de vivienda (PP, Vox, Junts y UPN en contra). De los que el Gobierno volvió a aprobar, solo salió uno: el de contratos de alquiler casi indefinidos se rechazó con PP, Vox, Junts y PNV en contra.",
+    "fuente": {
+     "t": "Law & Trends: la Diputación Permanente convalida el decreto de desahucios (12 de noviembre de 2026)",
+     "url": "https://www.lawandtrends.com/noticias/alquiler/la-diputacion-permanente-convalida-el-decreto-que-prohibe-los-desahucios-y-tumba-el-que-hacia-indefinidos-los-alquileres-1.html"
+    }
+   },
+   {
+    "id": "financiacion",
+    "tema": "territorio",
+    "medida": "Nuevo sistema de financiación de las comunidades autónomas",
+    "origen": "Programa del PSOE y pactos de investidura",
+    "estado": "a-medias",
+    "que": "El Consejo de Política Fiscal y Financiera aprobó el modelo el 4 de septiembre de 2026, con 20.975 millones más para las comunidades, pero no llegó a enviarse al Congreso como ley.",
+    "porque": "Llegó con más de dos años de retraso, las comunidades gobernadas por el PP lo rechazaron y el adelanto electoral lo dejó sin tramitar.",
+    "fuente": {
+     "t": "El Español: las promesas incumplidas de la legislatura (6 de octubre de 2026)",
+     "url": "https://www.elespanol.com/reportajes/20261006/legislatura-bluf-pedro-sanchez-promesas-incumplidas-falta-votos-espana-apoyos-ue/1003744408841_0.html"
+    }
+   },
+   {
+    "id": "transporte",
+    "tema": "transporte",
+    "medida": "Abaratar el transporte público y hacer gratis el urbano para estudiantes de hasta 24 años",
+    "origen": "Programa del PSOE",
+    "estado": "a-medias",
+    "que": "Se mantuvieron los descuentos y desde enero de 2026 existe un abono único estatal: 60 euros al mes, o 30 para menores de 26 años. El transporte urbano gratis para estudiantes de hasta 24 años no se aplicó.",
+    "fuente": {
+     "t": "La Moncloa: balance del abono único (agosto de 2026)",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Paginas/2026/240826-balance-abono-unico.aspx"
+    }
+   },
+   {
+    "id": "jornada",
+    "tema": "trabajo",
+    "medida": "Reducir la jornada laboral máxima a 37,5 horas semanales sin bajar el sueldo",
+    "origen": "Acuerdo PSOE–Sumar",
+    "estado": "no",
+    "que": "El Congreso la rechazó el 10 de septiembre de 2025 en el primer debate, por 178 votos contra 170.",
+    "porque": "Votaron en contra PP, Vox, Junts y UPN. Junts, socio de investidura, sostuvo que la propuesta no respondía a los problemas de los trabajadores.",
+    "fuente": {
+     "t": "Écija: rechazo parlamentario a la reducción de la jornada (septiembre de 2025)",
+     "url": "https://www.ecija.com/actualidad-insights/rechazo-parlamentario-a-la-reduccion-de-la-jornada-laboral-ordinaria/"
+    }
+   },
+   {
+    "id": "presupuestos",
+    "tema": "instituciones",
+    "medida": "Aprobar los Presupuestos Generales del Estado",
+    "origen": "Compromiso del Gobierno",
+    "estado": "no",
+    "que": "No se aprobó ningún presupuesto en toda la legislatura. Siguen prorrogados los de 2023.",
+    "porque": "El Gobierno no reunió una mayoría que los apoyara y la legislatura terminó antes de presentar los de 2027.",
+    "fuente": {
+     "t": "El Español: las promesas incumplidas de la legislatura (6 de octubre de 2026)",
+     "url": "https://www.elespanol.com/reportajes/20261006/legislatura-bluf-pedro-sanchez-promesas-incumplidas-falta-votos-espana-apoyos-ue/1003744408841_0.html"
+    }
+   },
+   {
+    "id": "mordaza",
+    "tema": "instituciones",
+    "medida": "Reformar la Ley de Seguridad Ciudadana, la llamada ley mordaza",
+    "origen": "Acuerdo PSOE–Sumar",
+    "estado": "no",
+    "que": "La propuesta se registró en octubre de 2024 y se quedó en la comisión de Interior sin llegar a votarse.",
+    "porque": "No llegó a cerrarse un texto para votarlo y la disolución de las Cortes la hizo decaer.",
+    "fuente": {
+     "t": "El Español: las promesas incumplidas de la legislatura (6 de octubre de 2026)",
+     "url": "https://www.elespanol.com/reportajes/20261006/legislatura-bluf-pedro-sanchez-promesas-incumplidas-falta-votos-espana-apoyos-ue/1003744408841_0.html"
+    }
+   },
+   {
+    "id": "listas",
+    "tema": "sanidad",
+    "medida": "Fijar por ley tiempos máximos de espera en la sanidad pública",
+    "origen": "Acuerdo PSOE–Sumar",
+    "estado": "no",
+    "que": "Se prometieron 120 días para operarse, 60 para el especialista, 30 para pruebas y 15 para salud mental infantil. No llegó a haber ley.",
+    "fuente": {
+     "t": "El Español: las promesas incumplidas de la legislatura (6 de octubre de 2026)",
+     "url": "https://www.elespanol.com/reportajes/20261006/legislatura-bluf-pedro-sanchez-promesas-incumplidas-falta-votos-espana-apoyos-ue/1003744408841_0.html"
+    }
+   },
+   {
+    "id": "familias",
+    "tema": "proteccion",
+    "medida": "Ley de familias",
+    "origen": "Compromiso del Gobierno",
+    "estado": "no",
+    "que": "Llegó al Congreso en febrero de 2024 por la vía urgente y pasó más de dos años en el plazo de enmiendas sin votarse.",
+    "porque": "No llegó a votarse y la disolución de las Cortes la hizo decaer.",
+    "fuente": {
+     "t": "El Español: las promesas incumplidas de la legislatura (6 de octubre de 2026)",
+     "url": "https://www.elespanol.com/reportajes/20261006/legislatura-bluf-pedro-sanchez-promesas-incumplidas-falta-votos-espana-apoyos-ue/1003744408841_0.html"
+    }
+   },
+   {
+    "id": "becario",
+    "tema": "trabajo",
+    "medida": "Estatuto del becario",
+    "origen": "Acuerdo PSOE–Sumar",
+    "estado": "no",
+    "que": "El proyecto llegó al Congreso en marzo de 2026 y la legislatura terminó antes de aprobarlo.",
+    "fuente": {
+     "t": "El Español: las promesas incumplidas de la legislatura (6 de octubre de 2026)",
+     "url": "https://www.elespanol.com/reportajes/20261006/legislatura-bluf-pedro-sanchez-promesas-incumplidas-falta-votos-espana-apoyos-ue/1003744408841_0.html"
+    }
+   },
+   {
+    "id": "trata",
+    "tema": "igualdad",
+    "medida": "Ley integral contra la trata y la explotación de seres humanos",
+    "origen": "Acuerdo PSOE–Sumar",
+    "estado": "no",
+    "que": "No pasó del anteproyecto: no llegó a enviarse al Congreso.",
+    "fuente": {
+     "t": "El Español: las promesas incumplidas de la legislatura (6 de octubre de 2026)",
+     "url": "https://www.elespanol.com/reportajes/20261006/legislatura-bluf-pedro-sanchez-promesas-incumplidas-falta-votos-espana-apoyos-ue/1003744408841_0.html"
+    }
+   },
+   {
+    "id": "catalan",
+    "tema": "instituciones",
+    "medida": "Que el catalán sea lengua oficial de la Unión Europea",
+    "origen": "Pacto de investidura con Junts",
+    "estado": "no",
+    "que": "El Gobierno lo pidió ocho veces en el Consejo de la UE; la última, el 22 de septiembre de 2026.",
+    "porque": "Hace falta la unanimidad de los 27 países y Alemania, Suecia, Lituania y Croacia mantuvieron sus reservas.",
+    "fuente": {
+     "t": "El Español: las promesas incumplidas de la legislatura (6 de octubre de 2026)",
+     "url": "https://www.elespanol.com/reportajes/20261006/legislatura-bluf-pedro-sanchez-promesas-incumplidas-falta-votos-espana-apoyos-ue/1003744408841_0.html"
+    }
+   },
+   {
+    "id": "inmigracion-cat",
+    "tema": "territorio",
+    "medida": "Delegar en Cataluña competencias de inmigración",
+    "origen": "Pacto de investidura con Junts",
+    "estado": "no",
+    "que": "La ley se registró en marzo de 2025 y quedó bloqueada.",
+    "porque": "Necesitaba mayoría absoluta y Podemos se opuso.",
+    "fuente": {
+     "t": "El Español: las promesas incumplidas de la legislatura (6 de octubre de 2026)",
+     "url": "https://www.elespanol.com/reportajes/20261006/legislatura-bluf-pedro-sanchez-promesas-incumplidas-falta-votos-espana-apoyos-ue/1003744408841_0.html"
+    }
+   },
+   {
+    "id": "paro",
+    "tema": "trabajo",
+    "medida": "Bajar el paro cerca del 8% antes de 2027",
+    "origen": "Programa del PSOE",
+    "estado": "no",
+    "que": "La tasa de paro era del 9,87% en el segundo trimestre de 2026, con 2,49 millones de personas sin empleo.",
+    "fuente": {
+     "t": "El Español: las promesas incumplidas de la legislatura (6 de octubre de 2026)",
+     "url": "https://www.elespanol.com/reportajes/20261006/legislatura-bluf-pedro-sanchez-promesas-incumplidas-falta-votos-espana-apoyos-ue/1003744408841_0.html"
+    }
+   }
+  ],
+  "miradas": [
+   {
+    "t": "El Gobierno",
+    "txt": "Su informe de rendición de cuentas de julio de 2026 destaca la subida del salario mínimo, la regularización de inmigrantes, el plan de vivienda y el déficit de 2025, del 2,18% del PIB.",
+    "url": "https://www.lamoncloa.gob.es/Documents/2026/resumen-ejecutivo-cumpliendo-julio.pdf"
+   },
+   {
+    "t": "Newtral",
+    "txt": "En julio de 2026 calculó que el Gobierno tenía pendientes el 76% de las medidas de los pactos de investidura.",
+    "url": "https://www.newtral.es/gobierno-medidas-pactos-investidura-sanchez/20260723/"
+   },
+   {
+    "t": "El Español",
+    "txt": "Al final de la legislatura contó al menos 27 compromisos relevantes incumplidos.",
+    "url": "https://www.elespanol.com/reportajes/20261006/legislatura-bluf-pedro-sanchez-promesas-incumplidas-falta-votos-espana-apoyos-ue/1003744408841_0.html"
+   }
+  ]
+ },
+ "actual": {
+  "titulo": "XVI legislatura (desde 2026)",
+  "estado": "Tras las elecciones del 29 de noviembre, PP y Vox negocian para formar Gobierno. Todavía no hay acuerdo ni Gobierno nuevo.",
+  "nota": "De momento recogemos lo que PP y Vox llevan en sus programas, porque son quienes negocian el Gobierno. Cuando haya un acuerdo, seguiremos qué se cumple con el mismo método que la legislatura anterior.",
+  "programas": [
+   {
+    "partido": "pp",
+    "t": "PP: «La reconstrucción nacional», 249 medidas",
+    "url": "https://www.elindependiente.com/wp-content/uploads/2026/11/LA-RECONSTRUCCION-NACIONAL.pdf"
+   },
+   {
+    "partido": "vox",
+    "t": "Vox: «Es sentido común», 115 medidas",
+    "url": "https://www.elindependiente.com/wp-content/uploads/2026/11/programa-elecct-vox.pdf"
+   }
+  ],
+  "fuente": {
+   "t": "Resumen de los programas por temas: Política Electoral",
+   "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pp"
+  },
+  "temas": [
+   {
+    "tema": "vivienda",
+    "pp": [
+     {
+      "txt": "Derogar la Ley de Vivienda."
+     },
+     {
+      "txt": "Un millón de viviendas con una nueva Ley del Suelo y licencias en tres meses."
+     },
+     {
+      "txt": "IVA del 4% en la primera vivienda para menores de 40 años."
+     },
+     {
+      "txt": "Deducción en el IRPF para inquilinos según sus ingresos."
+     }
+    ],
+    "vox": [
+     {
+      "txt": "Derogar la Ley de Vivienda."
+     },
+     {
+      "txt": "IVA del 0% en la primera vivienda de nueva construcción y sin impuesto de transmisiones en la de segunda mano."
+     },
+     {
+      "txt": "Desalojar a los okupas en 24 horas."
+     },
+     {
+      "txt": "Prioridad para los españoles en la vivienda protegida y en las ayudas al alquiler."
+     }
+    ],
+    "coinciden": "Los dos quieren derogar la Ley de Vivienda y bajar los impuestos de la compra de la primera vivienda."
+   },
+   {
+    "tema": "impuestos",
+    "pp": [
+     {
+      "txt": "Los jóvenes de 18 a 35 años no pagarían IRPF el primer año, y después irían pagando por tramos."
+     },
+     {
+      "txt": "Quien cobre el salario mínimo no pagaría IRPF."
+     },
+     {
+      "txt": "Una deducción por familia, que se cobra cada mes."
+     },
+     {
+      "txt": "IVA del 0% en alimentos básicos mientras dure la inflación."
+     }
+    ],
+    "vox": [
+     {
+      "txt": "Bajada «masiva» del IRPF, el IVA y el impuesto de sociedades, sin fijar los tipos."
+     },
+     {
+      "txt": "Un impuesto a las remesas que los inmigrantes envían a sus países."
+     }
+    ],
+    "coinciden": "Los dos prometen bajar impuestos. El PP concreta a quién; Vox propone una rebaja general sin cifras en el programa."
+   },
+   {
+    "tema": "trabajo",
+    "pp": [
+     {
+      "txt": "Los nuevos autónomos no pagarían cuota el segundo año si ingresan menos del salario mínimo."
+     },
+     {
+      "txt": "Un cheque de formación para cada trabajador."
+     },
+     {
+      "txt": "Un plan contra las bajas fraudulentas."
+     }
+    ],
+    "vox": [
+     {
+      "txt": "Derogar «la legislación laboral de Sánchez»."
+     },
+     {
+      "txt": "Cuota cero para los autónomos que ganen menos del salario mínimo."
+     },
+     {
+      "txt": "Un plan nacional de reindustrialización."
+     }
+    ],
+    "coinciden": "Los dos proponen aliviar las cuotas de los autónomos con ingresos bajos."
+   },
+   {
+    "tema": "proteccion",
+    "pp": [
+     {
+      "txt": "Subir las pensiones cada año con el IPC."
+     },
+     {
+      "txt": "Proteger por ley la caja única de la Seguridad Social."
+     },
+     {
+      "txt": "El Estado cotizaría por quien deje de trabajar para cuidar a un familiar dependiente."
+     }
+    ],
+    "vox": [
+     {
+      "txt": "Garantizar las pensiones con más crecimiento, empleo y natalidad, sin cifras."
+     },
+     {
+      "txt": "El Estado cotizaría por los padres que dejen de trabajar para cuidar a sus hijos."
+     },
+     {
+      "txt": "Ayudas de familia numerosa desde el primer hijo."
+     }
+    ],
+    "coinciden": "Los dos proponen que el Estado cotice por quienes dejan de trabajar para cuidar a familiares."
+   },
+   {
+    "tema": "sanidad",
+    "pp": [
+     {
+      "txt": "Al menos 4.500 médicos más en atención primaria."
+     },
+     {
+      "txt": "Un plan urgente contra las listas de espera."
+     },
+     {
+      "txt": "Una tarjeta sanitaria y un historial clínico únicos para toda España."
+     }
+    ],
+    "vox": [
+     {
+      "txt": "Un plan nacional de listas de espera con colaboración de la sanidad privada."
+     },
+     {
+      "txt": "Una tarjeta sanitaria única con historial compartido."
+     },
+     {
+      "txt": "Los inmigrantes en situación irregular solo recibirían atención en urgencias graves."
+     }
+    ],
+    "coinciden": "Los dos quieren una tarjeta sanitaria única y un plan nacional contra las listas de espera."
+   },
+   {
+    "tema": "educacion",
+    "pp": [
+     {
+      "txt": "Una prueba de acceso a la universidad única en toda España."
+     },
+     {
+      "txt": "El Estado pagaría la mitad de cada plaza de 0 a 3 años."
+     },
+     {
+      "txt": "Prohibir las redes sociales a menores de 14 años."
+     }
+    ],
+    "vox": [
+     {
+      "txt": "Derogar la ley educativa actual (LOMLOE)."
+     },
+     {
+      "txt": "Una prueba de acceso a la universidad única."
+     },
+     {
+      "txt": "Educación gratuita de 0 a 3 años y prohibir el móvil en clase."
+     },
+     {
+      "txt": "Enseñanza en español en toda España."
+     }
+    ],
+    "coinciden": "Los dos quieren una prueba de acceso a la universidad única y apoyar la etapa de 0 a 3 años."
+   },
+   {
+    "tema": "inmigracion",
+    "pp": [
+     {
+      "txt": "Identificar en siete días a quien entre de forma irregular y devolverlo."
+     },
+     {
+      "txt": "Cupos anuales de trabajadores por sectores, solo con países que colaboren en las devoluciones."
+     },
+     {
+      "txt": "Una ley de nacionalidad más exigente."
+     },
+     {
+      "txt": "Prohibir el burka y el niqab en espacios públicos."
+     }
+    ],
+    "vox": [
+     {
+      "txt": "Prohibir las regularizaciones masivas y suprimir el arraigo."
+     },
+     {
+      "txt": "Repatriar a quienes estén en situación irregular y un plan de «remigración»."
+     },
+     {
+      "txt": "Prioridad para los españoles en ayudas y servicios públicos."
+     },
+     {
+      "txt": "Prohibir el burka y el niqab en espacios públicos."
+     }
+    ],
+    "coinciden": "Los dos endurecen la entrada y la nacionalidad y quieren prohibir el burka y el niqab. Vox propone además un plan de «remigración»."
+   },
+   {
+    "tema": "instituciones",
+    "pp": [
+     {
+      "txt": "Que los jueces elijan a los doce vocales judiciales del CGPJ."
+     },
+     {
+      "txt": "Un fiscal general con mandato único de cinco años."
+     },
+     {
+      "txt": "Recuperar el delito de sedición."
+     },
+     {
+      "txt": "Si el presupuesto se prorroga dos años seguidos, se disolverían las Cortes."
+     }
+    ],
+    "vox": [
+     {
+      "txt": "Que los jueces elijan a los vocales judiciales del CGPJ."
+     },
+     {
+      "txt": "Recuperar el delito de sedición."
+     },
+     {
+      "txt": "Prohibir los indultos por corrupción."
+     },
+     {
+      "txt": "Ilegalizar los partidos que atenten contra la unidad de España."
+     }
+    ],
+    "coinciden": "Los dos quieren que los jueces elijan a los vocales judiciales del CGPJ y recuperar el delito de sedición."
+   },
+   {
+    "tema": "energia",
+    "pp": [
+     {
+      "txt": "Alargar la vida de las centrales nucleares de Almaraz, Ascó, Vandellós, Cofrentes y Trillo."
+     },
+     {
+      "txt": "Una tarifa social única que sustituya a los bonos eléctrico y térmico."
+     }
+    ],
+    "vox": [
+     {
+      "txt": "Derogar el calendario de cierre de las nucleares y estudiar otras nuevas."
+     },
+     {
+      "txt": "Bajar los impuestos de la luz."
+     },
+     {
+      "txt": "Limitar las grandes plantas solares y eólicas."
+     }
+    ],
+    "coinciden": "Los dos quieren mantener abiertas las centrales nucleares."
+   },
+   {
+    "tema": "igualdad",
+    "pp": [
+     {
+      "txt": "Revisar la Ley Trans para quitar el cambio de sexo en el registro solo con la declaración de la persona."
+     },
+     {
+      "txt": "Que las pulseras de alejamiento dependan de Interior."
+     },
+     {
+      "txt": "Una ley integral contra la trata."
+     },
+     {
+      "txt": "Ampliar los permisos de nacimiento."
+     }
+    ],
+    "vox": [
+     {
+      "txt": "Derogar las «leyes de género» y aprobar otras de protección a las víctimas."
+     },
+     {
+      "txt": "Que el deporte femenino se rija por «criterios biológicos»."
+     },
+     {
+      "txt": "Un plan nacional de natalidad."
+     }
+    ],
+    "coinciden": "Los dos quieren cambiar leyes de igualdad de los últimos años: el PP, la Ley Trans; Vox, las que llama «leyes de género»."
+   },
+   {
+    "tema": "territorio",
+    "pp": [
+     {
+      "txt": "Una Conferencia de Presidentes al empezar la legislatura."
+     },
+     {
+      "txt": "Un fondo transitorio para igualar la financiación de las comunidades."
+     },
+     {
+      "txt": "Reestructurar la deuda de las comunidades para todas a la vez, sin acuerdos con una sola."
+     }
+    ],
+    "vox": [
+     {
+      "txt": "Una ley de unidad de mercado."
+     },
+     {
+      "txt": "Más compensación para Baleares y Canarias por ser islas."
+     }
+    ],
+    "coinciden": ""
+   },
+   {
+    "tema": "transporte",
+    "pp": [
+     {
+      "txt": "Más de 300.000 millones en infraestructuras en 15 años: autovías, alta velocidad, Cercanías y obras de agua."
+     }
+    ],
+    "vox": [
+     {
+      "txt": "Eliminar las zonas de bajas emisiones de las ciudades."
+     }
+    ],
+    "coinciden": ""
+   }
+  ]
+ },
+ "partidos": {
+  "pp": {
+   "n": "PP",
+   "c": "#1d7fd4"
+  },
+  "vox": {
+   "n": "Vox",
+   "c": "#5aae2e"
+  }
+ }
+}
