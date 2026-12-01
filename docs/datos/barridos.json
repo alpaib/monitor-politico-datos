@@ -1,5 +1,126 @@
 [
  {
+  "fecha": "2026-12-01",
+  "titular": "Pedro Sánchez deja la dirección del PSOE y el PP prepara la negociación con Vox para formar Gobierno.",
+  "resumen": [
+   "Pedro Sánchez ha dimitido como secretario general del PSOE tras perder las elecciones. Sigue siendo presidente del Gobierno en funciones hasta que haya uno nuevo.",
+   "El PSOE prepara una dirección provisional, una gestora, que llevará el partido hasta elegir nuevo líder.",
+   "Feijóo reúne hoy a los dirigentes del PP para preparar la negociación con Vox. Juntos tienen más de la mitad del Congreso.",
+   "El recuento oficial de votos empieza el viernes 4 de diciembre y aún puede mover algún escaño.",
+   "Galicia publica su ley de educación digital, que limita el uso de pantallas y móviles en clase según la edad."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El Consejo de Ministros se reúne hoy por primera vez después de las elecciones, presidido por Pedro Sánchez como presidente en funciones.",
+      "claro": "Un Gobierno en funciones solo puede ocuparse de los asuntos ordinarios y de lo urgente. Lo que apruebe hoy saldrá en el BOE en los próximos días.",
+      "src": "EFE, agenda del día (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/11/30/martes-1-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El BOE crea el órgano que gestionará el programa de apoyo a la visita del papa León XIV a España, que el Gobierno declaró «acontecimiento de excepcional interés público».",
+      "claro": "Esa declaración permite que las empresas que patrocinen el viaje o donen dinero para él se desgraven una parte en sus impuestos. Este órgano certifica qué gastos encajan en el programa y dan derecho a esa desgravación.",
+      "src": "BOE, Orden PJC/1285/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25183",
+      "tipo": "oficial",
+      "temas": [
+       "impuestos",
+       "cultura"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "Pedro Sánchez ha dimitido como secretario general del PSOE tras la derrota electoral. Sigue como presidente del Gobierno en funciones.",
+      "claro": "Son dos cargos distintos. Deja de dirigir su partido, pero sigue al frente del Gobierno hasta que el Congreso elija a otro presidente. El PSOE nombrará una dirección provisional (una gestora) hasta elegir nuevo líder.",
+      "src": "Euronews y Prensa Latina",
+      "url": "https://www.prensa-latina.cu/2026/12/01/espana-incertidumbre-pactos-y-resaca-politica/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Alberto Núñez Feijóo reúne hoy en la sede del PP a los dirigentes de su partido y a los presidentes autonómicos con la vista puesta en negociar con Vox. El PP ya habla de un gobierno de coalición; Vox ha marcado sus condiciones.",
+      "claro": "Según el recuento provisional, PP y Vox suman 184 de los 350 diputados. Con eso pueden elegir presidente del Gobierno sin necesitar a ningún otro partido.",
+      "src": "EFE (Infobae) y elDiario.es",
+      "url": "https://www.infobae.com/america/agencias/2026/12/01/martes-1-de-diciembre-de-2026-0200-gmt/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El escrutinio oficial empieza el viernes 4 de diciembre en las juntas electorales de cada provincia. Hasta entonces, los resultados son provisionales.",
+      "claro": "El voto de quienes viven en el extranjero se suma en ese recuento y puede mover algún escaño. Por ejemplo, el último de Almería, que Vox ganó al PP por menos de 500 votos.",
+      "src": "Ley Orgánica del Régimen Electoral General, art. 103, y El Mira",
+      "url": "https://www.elmira.es/articulo/nacional/elecciones-29n-2026-directo-votaciones-ultima-hora-feijoo-abascal-pedro-sanchez/20261129132439631590.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Galicia publica hoy en su diario oficial la Ley 5/2026 de educación digital, aprobada por el Parlamento gallego con los votos del PP.",
+      "claro": "Regula el uso de la tecnología en los colegios: no habrá uso individual de pantallas hasta 5.º de Primaria y el móvil solo podrá usarse con fines educativos desde 3.º de ESO. También fija normas para la inteligencia artificial en las aulas y el derecho a desconectar de alumnos y profesores.",
+      "src": "Diario Oficial de Galicia y Xunta",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261201/AnuncioC3B0-251126-0001_es.html",
+      "tipo": "oficial",
+      "temas": [
+       "educacion"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Comunidad de Madrid: el profesorado de la enseñanza pública no universitaria, en huelga, se manifiesta hoy hasta la Asamblea de Madrid.",
+      "claro": "Los colegios e institutos públicos, sus plantillas y sus condiciones dependen del gobierno de la Comunidad de Madrid, no del Gobierno de España.",
+      "src": "EFE, agenda del día (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/11/30/temas-del-dia-de-efe-espana-del-martes-1-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "educacion",
+       "trabajo"
+      ],
+      "ccaa": [
+       "madrid"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "Si Pedro Sánchez renuncia también a su escaño de diputado. Lo publica Prensa Latina, pero no lo hemos visto confirmado en otras fuentes.",
+      "claro": "Si renuncia, su puesto en el Congreso lo ocuparía la siguiente persona de la lista del PSOE por Madrid. No cambiaría el número de diputados del partido.",
+      "src": "Prensa Latina",
+      "url": "https://www.prensa-latina.cu/2026/12/01/espana-incertidumbre-pactos-y-resaca-politica/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-11-30",
   "titular": "Ya hay resultado de las elecciones. Hasta que haya un Gobierno nuevo, el actual sigue en funciones y solo puede ocuparse del día a día.",
   "resumen": [
