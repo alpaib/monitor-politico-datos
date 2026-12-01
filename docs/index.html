@@ -158,7 +158,7 @@ p{margin:0}
 .fuente .pr::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;border:2px solid var(--mute);margin-right:6px;vertical-align:-1px}
 .term{color:inherit;cursor:pointer;text-decoration:underline dotted color-mix(in srgb,var(--tq) 80%,transparent);text-decoration-thickness:2px;text-underline-offset:4px}
 .term:hover,.term[aria-expanded=true]{color:var(--tq)}
-.def{margin:10px 0 2px;padding:12px 14px;background:var(--bg);border:2px solid var(--tqv);border-radius:12px;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0;color:var(--ink);text-wrap:pretty}
+.def{grid-column:1/-1;max-width:720px;margin:10px 0 2px;padding:12px 14px;background:var(--bg);border:2px solid var(--tqv);border-radius:12px;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0;color:var(--ink);text-wrap:pretty}
 .def a{font-weight:700;white-space:nowrap}
 .caja{border:1px solid var(--rule);border-radius:16px;padding:16px 18px 18px;background:var(--bg)}
 .caja h2{font-size:18px}
@@ -978,7 +978,9 @@ host.querySelectorAll("a.term[aria-expanded=true]").forEach(x=>x.setAttribute("a
 if(open)return;
 const box=document.createElement("div");box.className="def";box.setAttribute("role","note");
 box.innerHTML=`<b>${esc(cap(g.t))}.</b> ${esc(g.def)} <a href="#g-${esc(g.id)}">Ver en el glosario</a>`;
-host.appendChild(box);b.setAttribute("aria-expanded","true");return}
+const ancla=b.closest("p,li,dd,td,th,figcaption,h3,h4");
+if(ancla&&host.contains(ancla)&&ancla!==host){if(/^(LI|DD|TD|TH)$/.test(ancla.tagName))ancla.appendChild(box);else ancla.after(box)}else host.appendChild(box);
+b.setAttribute("aria-expanded","true");return}
 const bt=e.target.closest("[data-abrir-temas]");
 if(bt){const pt=document.getElementById("panel-temas");const abre=pt.hidden;pt.hidden=!abre;bt.setAttribute("aria-expanded",abre);return}
 const bo=e.target.closest("[data-abrir-todo]");
