@@ -31,3 +31,11 @@ Cada mañana de lunes a sábado, un proceso de GitHub Actions descarga el sumari
 Los textos del BOE son disposiciones oficiales sin derechos de autor (art. 13 de la Ley de Propiedad Intelectual). El texto que vale es siempre el publicado en boe.es.
 
 Para descargar un día concreto: pestaña *Actions* → *Sumario diario del BOE* → *Run workflow* y escribe la fecha.
+
+## Redes sociales
+
+- `docs/redes/AAAA-MM-DD/spec.json`: contenido de la publicación del día para Instagram y TikTok. Campos: `fecha` (texto, por ejemplo «Miércoles, 2 de diciembre»), `variante` (`claro`, `color` u `oscuro`; claro y color se alternan para que el feed haga damero, oscuro es el resumen del sábado), `portada` {titular, sub}, `claves` (3 a 6, cada una con icono, etq, titular, txt o lista, claro opcional con claro_t, fuente), `cierre` {titular, txt, web, aviso}, `instagram` {texto, alt: un texto por imagen} y `tiktok` {titulo, texto}. Límites de longitud en `scripts/redes/render.py`.
+- Al subir un `spec.json`, la acción «Imágenes y vídeos de redes» genera `carrusel-NN.png` (1080x1350) y `video.mp4` (1080x1920) en la misma carpeta. Se publican en `https://alpaib.github.io/monitor-politico-datos/redes/AAAA-MM-DD/`.
+- `python scripts/redes/render.py --validar AAAA-MM-DD` comprueba un spec sin generar nada.
+- `docs/redes/publicaciones.json`: registro de lo publicado (fecha, tipo y variante), para alternar las portadas.
+

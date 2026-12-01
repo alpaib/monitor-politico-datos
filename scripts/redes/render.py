@@ -1,12 +1,12 @@
 """Genera las imágenes y el vídeo de redes de cada docs/redes/<carpeta>/spec.json que aún no los tenga.
 
 Uso: python scripts/redes/render.py [carpeta ...]   (sin argumentos: todas las pendientes)
+     python scripts/redes/render.py --validar carpeta   (solo comprueba el spec, sin generar nada)
 Crea carrusel-01.png ... y video.mp4 junto a spec.json.
 """
 import asyncio, json, pathlib, shutil, sys
 AQUI = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
-import carrusel, video
 
 RAIZ = AQUI.parent.parent / "docs" / "redes"
 IC = json.load(open(AQUI / "iconos.json"))
@@ -57,6 +57,13 @@ def pendientes(args):
 
 
 def main(args):
+    if args and args[0] == "--validar":
+        errores = []
+        for a in args[1:]:
+            errores += valida(json.load(open(RAIZ / a / "spec.json")), a)
+        print("\n".join(errores) if errores else "OK")
+        sys.exit(1 if errores else 0)
+    import carrusel, video
     errores = []
     for c in pendientes(args):
         d = json.load(open(c / "spec.json"))
