@@ -4,10 +4,12 @@ on:
   schedule:
     # GitHub retrasa o se salta a veces las ejecuciones programadas, sobre todo
     # en las horas en punto y los cuartos: dos intentos en minutos poco usados.
-    # 5:37 y 7:07 UTC = 6:37 y 8:07 en invierno (7:37 y 9:07 en verano), hora de Madrid,
+    # 5:36 y 7:08 UTC = 6:36 y 8:08 en invierno (7:36 y 9:08 en verano), hora de Madrid,
     # de lunes a sábado. El segundo no hace nada si el primero ya guardó el día.
-    - cron: "37 5 * * 1-6"
-    - cron: "7 7 * * 1-6"
+    # GitHub lanza el horario en nombre de quien cambió por última vez estas líneas:
+    # tras cambiar de cuenta, hay que retocarlas desde la cuenta nueva.
+    - cron: "36 5 * * 1-6"
+    - cron: "8 7 * * 1-6"
   push:
     # al cambiar las fuentes de los boletines, se prueban en el momento
     paths:

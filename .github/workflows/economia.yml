@@ -3,7 +3,7 @@ name: Datos económicos (INE y Eurostat)
 on:
   schedule:
     # dos veces al mes, en minutos poco usados: el INE y Eurostat publican cada pocas semanas
-    - cron: "23 6 4,19 * *"
+    - cron: "22 6 4,19 * *"
   push:
     paths:
       - scripts/economia.py
