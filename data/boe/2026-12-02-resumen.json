@@ -1,0 +1,16 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261202",
+ "formato": "json",
+ "total_items": 162,
+ "seccion_I": [],
+ "secciones": [
+  "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+  "II. Autoridades y personal. - B. Oposiciones y concursos",
+  "III. Otras disposiciones",
+  "V. Anuncios. - A. Contratación del Sector Público",
+  "V. Anuncios. - B. Otros anuncios oficiales",
+  "V. Anuncios. - C. Anuncios particulares"
+ ],
+ "generado": "2026-12-02T11:06+01:00"
+}

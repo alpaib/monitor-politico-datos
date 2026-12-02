@@ -1,37 +1,16 @@
 {
- "fecha": "2026-12-01",
- "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261201",
+ "fecha": "2026-12-02",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261202",
  "formato": "json",
- "total_items": 258,
- "seccion_I": [
-  {
-   "id": "BOE-A-2026-25183",
-   "titulo": "Orden PJC/1285/2026, de 28 de noviembre, por la que se crea el órgano administrativo encargado de la ejecución del programa de apoyo a la celebración del acontecimiento de excepcional interés público «Viaje Apostólico de Su Santidad el Papa León XIV a España».",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
-   "epigrafe": "Organización",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25183.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25183"
-  },
-  {
-   "id": "BOE-A-2026-25184",
-   "titulo": "Orden PJC/1286/2026, de 28 de noviembre, por la que se modifica la Orden PJC/439/2024, de 10 de mayo, por la que se crean y regulan Juntas de Contratación y Mesas de Contratación en el Ministerio de la Presidencia, Justicia y Relaciones con las Cortes.",
-   "seccion": "I. Disposiciones generales",
-   "departamento": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
-   "epigrafe": "Organización",
-   "url_pdf": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25184.pdf",
-   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25184"
-  }
- ],
+ "total_items": 162,
+ "seccion_I": [],
  "secciones": [
-  "I. Disposiciones generales",
   "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
   "II. Autoridades y personal. - B. Oposiciones y concursos",
   "III. Otras disposiciones",
-  "IV. Administración de Justicia",
   "V. Anuncios. - A. Contratación del Sector Público",
   "V. Anuncios. - B. Otros anuncios oficiales",
   "V. Anuncios. - C. Anuncios particulares"
  ],
- "generado": "2026-12-01T09:35+01:00"
+ "generado": "2026-12-02T11:06+01:00"
 }
