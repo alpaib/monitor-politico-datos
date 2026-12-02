@@ -98,6 +98,16 @@
       "temas": [
        "instituciones"
       ]
+     },
+     {
+      "txt": "El BOE de hoy no trae disposiciones generales: ninguna ley, real decreto ni orden nueva que afecte a todo el mundo.",
+      "claro": "Hoy publica sobre todo nombramientos, convocatorias, anuncios y resoluciones concretas. Los boletines autonómicos de hoy tampoco traen leyes nuevas.",
+      "src": "BOE, sumario del 2 de diciembre",
+      "url": "https://www.boe.es/boe/dias/2026/12/02/",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
      }
     ]
    },
@@ -185,16 +195,6 @@
    {
     "t": "Lo que no hemos podido comprobar",
     "items": [
-     {
-      "txt": "No hemos podido revisar el BOE de hoy: la descarga automática del sumario no se ha hecho y la web del BOE no estaba accesible para nosotros.",
-      "claro": "Lo revisaremos en el próximo barrido. Lo que publica el BOE cada día se puede consultar en boe.es.",
-      "src": "BOE",
-      "url": "https://www.boe.es/diario_boe/ultimo.php",
-      "tipo": "oficial",
-      "temas": [
-       "instituciones"
-      ]
-     },
      {
       "txt": "Algunos medios publican, citando a fuentes del PP sin nombre, un posible reparto de ministerios: dos tercios para el PP y un tercio para Vox. Vox lo llama especulación.",
       "claro": "No hay nada confirmado. PP y Vox ni siquiera han anunciado una reunión formal entre Feijóo y Abascal.",
