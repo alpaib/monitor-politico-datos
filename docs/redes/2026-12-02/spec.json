@@ -1,0 +1,78 @@
+{
+ "fecha": "Miércoles, 2 de diciembre",
+ "portada": {
+  "titular": "Paro de noviembre: baja, pero hay más jóvenes parados que hace un año",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "7,6%",
+   "unidad": "más parados menores de 25",
+   "texto": "Hay 14.395 parados menores de 25 años más que hace un año."
+  }
+ },
+ "claves": [
+  {
+   "icono": "trabajo",
+   "etq": "Empleo",
+   "titular": "El paro baja, pero hay más jóvenes parados que hace un año",
+   "txt": "El paro bajó en noviembre hasta 2.418.399 personas, lo más bajo para ese mes desde 2007. Entre los menores de 25 hay 14.395 parados más que hace un año.",
+   "claro": "Son las personas apuntadas en las oficinas de empleo porque buscan trabajo.",
+   "fuente": "Ministerio de Trabajo, vía El Debate"
+  },
+  {
+   "icono": "educacion",
+   "etq": "Universidades · Andalucía",
+   "titular": "La ley universitaria andaluza, al Constitucional",
+   "txt": "El Gobierno en funciones recurre nueve artículos porque dice que invaden competencias del Estado. Uno exige un nivel B2 de idioma para sacar el título.",
+   "claro": "La Junta de Andalucía defiende la ley y dice que es constitucional.",
+   "fuente": "La Moncloa y elDiario.es"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Formar Gobierno",
+   "titular": "PP y Vox preparan su negociación con discreción",
+   "txt": "Vox quiere hablar primero de programa y después de cargos. El PP dice que prefiere un buen acuerdo a uno rápido.",
+   "claro": "Feijóo necesita 176 votos. Según el recuento provisional, PP, Vox y UPN suman 186.",
+   "fuente": "EFE y The Objective"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "PSOE",
+   "titular": "El PSOE elige el sábado su gestora",
+   "txt": "Es una dirección provisional hasta que la militancia elija nuevo líder. Le han ofrecido presidirla a Francina Armengol, que aún no ha respondido.",
+   "claro": "Pedro Sánchez no recogerá su escaño de diputado. Sigue como presidente en funciones.",
+   "fuente": "EFE y El Folio"
+  },
+  {
+   "icono": "dinero",
+   "etq": "Pymes",
+   "titular": "Ayudas de hasta 45.000 € para digitalizar pymes",
+   "txt": "Desde hoy están en vigor las bases. Cubren hasta el 80% del coste de servicios de digitalización e innovación.",
+   "claro": "Aún no se pueden pedir: el plazo se abrirá con la convocatoria.",
+   "fuente": "BOE, Orden ITU/1291/2026"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "variante": "color",
+ "instagram": {
+  "texto": "Paro de noviembre: baja hasta 2.418.399 personas, lo más bajo para ese mes desde 2007. Pero entre los menores de 25 años hay 14.395 parados más que hace un año.\n\nAdemás: el Gobierno en funciones lleva al Constitucional la ley de universidades de Andalucía, PP y Vox preparan su negociación y el PSOE elige el sábado su gestora.\n\nFuentes y más detalle en la web (enlace en la biografía). Contenido elaborado con IA a partir de fuentes públicas.\n\n#paro #empleo #jóvenes #política #España",
+  "alt": [
+   "Portada: Paro de noviembre: baja, pero hay más jóvenes parados que hace un año. Gráfico con la cifra 7,6% más parados menores de 25: hay 14.395 parados menores de 25 años más que hace un año.",
+   "El paro baja, pero hay más jóvenes parados que hace un año. Bajó en noviembre hasta 2.418.399 personas, lo más bajo para ese mes desde 2007; entre los menores de 25 hay 14.395 parados más que hace un año.",
+   "La ley universitaria andaluza, al Constitucional. El Gobierno en funciones recurre nueve artículos; la Junta defiende la ley.",
+   "PP y Vox preparan su negociación con discreción. Feijóo necesita 176 votos; según el recuento provisional, PP, Vox y UPN suman 186.",
+   "El PSOE elige el sábado su gestora, una dirección provisional. Pedro Sánchez no recogerá su escaño de diputado.",
+   "Ayudas de hasta 45.000 euros para digitalizar pymes. Las bases están en vigor desde hoy, pero aún no se pueden pedir.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Paro de noviembre: baja, pero hay más jóvenes parados que hace un año",
+  "texto": "El paro baja en noviembre, pero hay 14.395 parados menores de 25 más que hace un año. Y lo demás de hoy en política, en un minuto. Hecho con IA a partir de fuentes públicas. #paro #empleo #política #España"
+ }
+}
