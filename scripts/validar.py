@@ -492,6 +492,45 @@ def validar_economia(d):
         aviso("economia: " + a)
 
 
+def validar_blog(d):
+    if not isinstance(d, list):
+        err("blog: debe ser una lista de entradas")
+        return
+    fechas = []
+    for i, b in enumerate(d):
+        dn = f"blog[{i}]"
+        if not FECHA.match(b.get("fecha", "")):
+            err(f"{dn}.fecha: AAAA-MM-DD")
+        fechas.append(b.get("fecha"))
+        texto(b.get("titulo"), dn + ".titulo")
+        texto(b.get("entradilla"), dn + ".entradilla")
+        if len(b.get("titulo", "")) > 110:
+            err(f"{dn}.titulo: máximo 110 caracteres")
+        secs = b.get("secciones") or []
+        if not secs:
+            err(f"{dn}: sin secciones")
+        palabras = len(b.get("entradilla", "").split())
+        for j, x in enumerate(secs):
+            if not x.get("p"):
+                err(f"{dn}.secciones[{j}]: sin párrafos")
+            for t in x.get("p", []):
+                texto(t, f"{dn}.secciones[{j}].p")
+                palabras += len(t.split())
+        if not 250 <= palabras <= 900:
+            aviso(f"{dn}: {palabras} palabras (lo normal es entre 300 y 800)")
+        fu = b.get("fuentes") or []
+        if not fu:
+            err(f"{dn}: sin fuentes")
+        for f in fu:
+            texto(f.get("t"), dn + ".fuentes.t")
+            url_ok(f.get("url"), dn + ".fuentes.url")
+        for k in b.get("temas", []):
+            if k not in TEMAS:
+                err(f"{dn}.temas: tema desconocido {k}")
+    if len(fechas) != len(set(fechas)):
+        err("blog: hay fechas repetidas (una entrada por día)")
+
+
 def guardar(nombre, datos, por_linea=True):
     p = DATOS / f"{nombre}.json"
     if por_linea:
@@ -522,6 +561,8 @@ def main():
             validar_votaciones_xv(cargar("votaciones-xv"))
         if (DATOS / "economia.json").exists():
             validar_economia(cargar("economia"))
+        if (DATOS / "blog.json").exists():
+            validar_blog(cargar("blog"))
     for a in avisos:
         print("AVISO:", a)
     for e in errores:

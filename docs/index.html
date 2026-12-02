@@ -419,6 +419,32 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 .vxd .fuente{margin-top:10px}
 .mas{margin-top:14px}
 
+/* blog */
+.post{max-width:720px}
+.post+.post,.post-lista{margin-top:40px}
+.post .meta{font-size:15px;font-weight:700;color:var(--tq)}
+.post h2{font-size:clamp(26px,4.4vw,36px);line-height:1.15;margin-top:6px}
+.post .entradilla{font-size:20px;line-height:1.5;margin-top:14px;color:var(--ink)}
+.post h3{font-size:21px;margin-top:30px}
+.post p{font-size:18px;line-height:1.65;margin-top:12px}
+.post .fuentes{margin-top:30px;border-top:1px solid var(--rule);padding-top:16px}
+.post .fuentes h4{font-size:15px;color:var(--mute)}
+.post .fuentes ul{margin:8px 0 0 18px;font-size:15px;line-height:1.5}
+.post .fuentes li+li{margin-top:6px}
+.post .aviso{font-size:14px;color:var(--mute);margin-top:14px}
+.post-lista h2{font-size:20px}
+.post-lista details{border:1px solid var(--rule);border-radius:16px;margin-top:12px}
+.post-lista summary{cursor:pointer;padding:14px 18px;list-style:none;display:grid;gap:4px}
+.post-lista summary::-webkit-details-marker{display:none}
+.post-lista summary .t{font-weight:700;font-size:18px}
+.post-lista summary .f{font-size:14px;color:var(--mute)}
+.post-lista details>.post{padding:0 18px 18px}
+.post-lista details>.post h2{display:none}
+.h-blog{display:block;color:inherit;text-decoration:none;margin-bottom:16px;border-color:var(--an)}
+.h-blog:hover,.h-blog:focus-visible{background:var(--panel)}
+.h-blog .k{font-size:13px;font-weight:700;color:var(--an)}
+.h-blog .t{display:block;font-size:18px;font-weight:800;line-height:1.25;margin-top:6px}
+.h-blog .e{display:block;font-size:15px;color:var(--mute);margin-top:6px;line-height:1.45}
 /* economía en gráficos */
 .eco-blq{max-width:880px}
 .eco-blq .intro{font-size:17px}
@@ -608,6 +634,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <main class="pad">
 <div class="wrap hoy">
 <div class="rail">
+<a class="h-blog caja" id="hblog" hidden></a>
 <div class="h-mia caja mia">
 <h2>Tu comunidad</h2>
 <p class="ayuda">Tócala en el mapa o elígela en la lista. Se guarda en este navegador.</p>
@@ -677,6 +704,14 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <div class="auto blk lectura"><p class="intro">Cómo han cambiado la economía y el bolsillo desde mediados de los años 90, con datos oficiales del INE y de Eurostat. Toca o pasa el ratón por un gráfico para ver el dato de cada año.</p><p class="intro">Las franjas de fondo marcan quién presidía el Gobierno y las líneas de puntos, crisis que vinieron de fuera. Un gráfico no dice quién tiene el mérito o la culpa: mucho depende de la economía mundial, de Europa o de decisiones tomadas años antes.</p></div>
 <div id="eco-cuerpo"><p class="vacio">Cargando los datos…</p></div>
 <p class="nota-pie" id="eco-nota"></p>
+</div>
+</section>
+
+<section class="vista" id="v-blog" data-titulo="Blog" hidden>
+<div class="wrap">
+<div class="cabeza-sec" id="cab-blog"></div>
+<p class="intro lectura">Cada día, una pregunta que deja la actualidad, respondida con datos y fuentes oficiales. Explicamos qué se sabe, qué no se sabe y por qué; no opinamos sobre partidos ni personas.</p>
+<div id="blog-cuerpo"></div>
 </div>
 </section>
 
@@ -794,10 +829,10 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 (async()=>{
 /* los datos viven en docs/datos/*.json; la tarea diaria solo edita esos archivos */
 const get=(n,ruta)=>fetch(ruta||`datos/${n}.json`,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(n);return r.json()});
-let BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO,PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP,BALANCE,INTER;
+let BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO,PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP,BALANCE,INTER,BLOG=null;
 try{
 [BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO]=await Promise.all(["barridos","presupuestos","fechas","glosario"].map(n=>get(n)));
-[PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP,BALANCE,INTER]=await Promise.all([get("pendientes").catch(()=>null),get("congreso").catch(()=>null),get("mapa","mapa-ccaa.json").catch(()=>null),get("gobiernos").catch(()=>null),get("bulos").catch(()=>null),get("mapap","mapa-provincias.json").catch(()=>null),get("balance").catch(()=>null),get("internacional").catch(()=>null)]);
+[PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP,BALANCE,INTER,BLOG]=await Promise.all([get("pendientes").catch(()=>null),get("congreso").catch(()=>null),get("mapa","mapa-ccaa.json").catch(()=>null),get("gobiernos").catch(()=>null),get("bulos").catch(()=>null),get("mapap","mapa-provincias.json").catch(()=>null),get("balance").catch(()=>null),get("internacional").catch(()=>null),get("blog").catch(()=>null)]);
 }catch(e){document.getElementById("pcab").innerHTML='<h1 class="titular">No se han podido cargar los datos</h1><p class="intro">Comprueba la conexión y recarga la página.</p>';return}
 PENDIENTES=Array.isArray(PENDIENTES)?PENDIENTES:[];CONGRESO=CONGRESO||{};
 
@@ -830,6 +865,7 @@ congreso:'<path d="M3 19a9 9 0 0 1 18 0"/><path d="M7 19a5 5 0 0 1 10 0"/><circl
 ccaa:'<path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle class="b" cx="12" cy="10" r="2.6"/>',
 lupa:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path class="b" d="M9.4 12.4h2.2v2.2H9.4zM9.5 6.6h2l-.3 4.4h-1.4z"/>',
 marcha:'<path d="M4 20h16"/><path d="M6 20V10M12 20V6M18 20v-7"/><circle class="b" cx="6" cy="9" r="2"/><circle class="b" cx="12" cy="5" r="2"/><circle class="b" cx="18" cy="12" r="2"/>',
+pluma:'<path d="M4.5 19.5l3.8-.9L19 7.9a2.2 2.2 0 0 0-3.1-3.1L5.2 15.5z"/><path d="M14.2 6.6l3.2 3.2"/><path class="b" d="M4.5 19.5l.8-3.7 2.9 2.9z"/>',
 aprende:'<path d="M3 5.5C6 4 9 4 12 6c3-2 6-2 9-.5V19c-3-1.5-6-1.5-9 .5-3-2-6-2-9-.5z"/><path d="M12 6v13.5"/><path class="b" d="M5.5 8.5c1.5-.5 3-.5 4.5.3v2c-1.5-.8-3-.8-4.5-.3zM5.5 12.5c1.5-.5 3-.5 4.5.3v2c-1.5-.8-3-.8-4.5-.3z"/>',
 archivo:'<rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v10h14V9"/><path class="b" d="M9.5 12.5h5v2h-5z"/>',
 balance:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M7.5 8.5l1.6 1.6L12 7.2M7.5 14l1.6 1.6 2.9-2.9M14.5 9h2.5M14.5 14.5h2.5"/><path class="b" d="M7.5 18h9v1.6h-9z"/>',
@@ -842,9 +878,9 @@ grafico:'<path d="M4 4v16h16"/><path d="M7.5 15.5l3.5-4.5 3 2.5 5-6.5"/><circle 
 documento:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path class="b" d="M9 11h7v2H9zM9 15h5v2H9z"/>'};
 const icono=(k,cls="")=>`<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${IC[k]||IC.documento}</svg>`;
 const SECCION_IC={"Gobierno de España":"gobierno","Congreso y Senado":"congreso","Comunidades autónomas":"ccaa","Presupuestos":"dinero","Lo que no hemos podido comprobar":"lupa"};
-const SECCIONES=[["en-marcha","En marcha","Lo pendiente y el calendario","marcha"],["congreso","Congreso","Escaños y votaciones","congreso"],["balance","Balance","Qué se cumplió y qué se propone","balance"],["gobiernos","Gobiernos","Quién gobierna cada comunidad y provincia","ccaa"],["internacional","Internacional","Lo que pasa fuera y te afecta","mundo"],["economia","Economía","PIB, paro, alquiler y sueldos en gráficos","grafico"],["presupuestos","Presupuestos","El Estado y cada comunidad, en un mapa","dinero"],["bulos","Bulos","Lo falso que circula, explicado","bulo"],["aprende","Aprende","Quién decide qué y glosario","aprende"],["archivo","Archivo","Días anteriores y buscador","archivo"]];
+const SECCIONES=[["en-marcha","En marcha","Lo pendiente y el calendario","marcha"],["congreso","Congreso","Escaños y votaciones","congreso"],["balance","Balance","Qué se cumplió y qué se propone","balance"],["gobiernos","Gobiernos","Quién gobierna cada comunidad y provincia","ccaa"],["blog","Blog","Preguntas del día, respondidas con datos","pluma"],["internacional","Internacional","Lo que pasa fuera y te afecta","mundo"],["economia","Economía","PIB, paro, alquiler y sueldos en gráficos","grafico"],["presupuestos","Presupuestos","El Estado y cada comunidad, en un mapa","dinero"],["bulos","Bulos","Lo falso que circula, explicado","bulo"],["aprende","Aprende","Quién decide qué y glosario","aprende"],["archivo","Archivo","Días anteriores y buscador","archivo"]];
 /* el menú, agrupado: lo que pasa, quién manda, el dinero y lo que se consulta */
-const MENU=[["Actualidad",["en-marcha","internacional","bulos"]],["Quién manda",["congreso","gobiernos","balance"]],["Tu bolsillo",["economia","presupuestos"]],["Para consultar",["aprende","archivo"]]];
+const MENU=[["Actualidad",["en-marcha","blog","internacional","bulos"]],["Quién manda",["congreso","gobiernos","balance"]],["Tu bolsillo",["economia","presupuestos"]],["Para consultar",["aprende","archivo"]]];
 
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cap=s=>String(s||"").charAt(0).toLocaleUpperCase("es")+String(s||"").slice(1);
@@ -1024,6 +1060,15 @@ document.getElementById("bul-vuelven").innerHTML=vu.length?`<h2>Bulos que vuelve
 const gu=B.guia||[];
 document.getElementById("bul-guia").innerHTML=gu.length?`<h2>Cómo detectar un bulo</h2><ul class="guia">${gu.map(x=>`<li><b>${esc(x.t)}</b>${esc(x.txt)}</li>`).join("")}</ul>`:"";
 }
+
+/* blog: una entrada al día, la más reciente arriba */
+function postHTML(b,u,abierto){return `<article class="post"${abierto?` id="blog-${esc(b.fecha)}"`:""}><p class="meta"><time datetime="${esc(b.fecha)}">${esc(fechaLarga(b.fecha))}</time></p><h2>${esc(b.titulo)}</h2><p class="entradilla blk">${L(b.entradilla,u)}</p>${(b.secciones||[]).map(x=>`${x.h?`<h3>${esc(x.h)}</h3>`:""}${(x.p||[]).map(t=>`<p class="blk">${L(t,u)}</p>`).join("")}`).join("")}${(b.fuentes||[]).length?`<div class="fuentes"><h4>Fuentes</h4><ul>${b.fuentes.map(f=>`<li>${enlace(f.t,f.url)}</li>`).join("")}</ul></div>`:""}<p class="aviso">Texto elaborado con IA a partir de fuentes públicas. Explica datos; no opina sobre partidos ni personas. Si ves un error, puedes avisar abriendo una incidencia en GitHub (enlace en «Aprende»).</p></article>`}
+function pintaBLOG(){const c=document.getElementById("blog-cuerpo"),hb=document.getElementById("hblog");cabezaSec("cab-blog","pluma","Blog");
+const P=Array.isArray(BLOG)?[...BLOG].sort((a,b)=>b.fecha.localeCompare(a.fecha)):[];
+if(!P.length){c.innerHTML=`<p class="vacio">Todavía no hay entradas.</p>`;hb.hidden=true;return}
+const u=new Set(),[ult,...ant]=P;
+c.innerHTML=postHTML(ult,u,true)+(ant.length?`<div class="post-lista"><h2>Entradas anteriores</h2>${ant.map(b=>`<details id="blog-${esc(b.fecha)}"><summary><span class="f">${esc(fechaLarga(b.fecha))}</span><span class="t">${esc(b.titulo)}</span></summary>${postHTML(b,new Set(),false)}</details>`).join("")}</div>`:"");
+hb.href="#blog-"+ult.fecha;hb.innerHTML=`<span class="k">En el blog</span><span class="t">${esc(ult.titulo)}</span><span class="e">${esc(ult.entradilla)}</span>`;hb.hidden=false}
 
 /* economía en gráficos */
 let ECO=null,ecoCargando=false,ecoNac=2000,ecoReal=false;const GRAFS={};
@@ -1361,7 +1406,7 @@ res.innerHTML=hits.length?grupo("Resultados","lupa",hits.length,hits.map(h=>`<ar
 document.querySelectorAll(".auto").forEach(el=>{const u=new Set();el.querySelectorAll("p:not(.who)").forEach(p=>{if(!p.querySelector("a"))p.innerHTML=L(p.textContent,u)})});
 
 /* navegación */
-const VISTAS=["hoy","en-marcha","congreso","balance","gobiernos","internacional","economia","presupuestos","bulos","aprende","archivo"];
+const VISTAS=["hoy","en-marcha","blog","congreso","balance","gobiernos","internacional","economia","presupuestos","bulos","aprende","archivo"];
 const cierraMenus=()=>{document.querySelectorAll("details.dd[open]").forEach(x=>x.open=false);const pm=document.getElementById("panel-movil");if(!pm.hidden){pm.hidden=true;document.getElementById("btn-menu").setAttribute("aria-expanded","false")}};
 function ir(){
 let h=decodeURIComponent(location.hash.slice(1));if(h==="dias-anteriores")h="archivo";
@@ -1370,6 +1415,7 @@ if(h.startsWith("tema-")&&TEMAS[h.slice(5)]){v="hoy";t=h.slice(5)}
 if(h.startsWith("g-")||h==="glosario"||h==="metodo"){v="aprende";destino=h}
 else if(h.startsWith("p-")){v="presupuestos";destino=h}
 else if(h.startsWith("vx-")){v="congreso";abreVX(h.slice(3))}
+else if(h.startsWith("blog-")){v="blog";destino=h}
 else if(h.startsWith("gob-")){v="gobiernos";destino=h;if(gNivel!=="ccaa"){gNivel="ccaa";gSel="";pintaGobiernos()}}
 if(v==="hoy"&&t!==tema){tema=t;pintaLista()}
 if(v==="economia"){cabezaSec("cab-eco","grafico","La economía en gráficos");cargaECO()}
@@ -1445,7 +1491,7 @@ let vxT;document.addEventListener("input",e=>{if(e.target.id!=="vxq")return;clea
 document.addEventListener("toggle",e=>{if(e.target.id==="vx"&&e.target.open)cargaVX()},true);
 document.addEventListener("toggle",e=>{const d=e.target;if(!d.matches||!d.matches("details.vxi")||!d.open||!VX)return;const v=VX.votos.find(x=>x.id===d.dataset.vx);const b=d.querySelector(".vxd");if(v&&b&&!b.innerHTML)b.innerHTML=detalleVX(v)},true);
 
-pintaMenus();pintaPortada();pintaLista();pintaMapaMia();pintaMia();pintaProx();pintaMarcha();pintaCongreso();pintaVXVI();pintaPresupuestos();pintaBalance();pintaInternacional();pintaGobiernos();pintaBulos();pintaGlosario();pintaArchivo();
+pintaMenus();pintaPortada();pintaLista();pintaMapaMia();pintaMia();pintaProx();pintaMarcha();pintaCongreso();pintaVXVI();pintaBLOG();pintaPresupuestos();pintaBalance();pintaInternacional();pintaGobiernos();pintaBulos();pintaGlosario();pintaArchivo();
 ir();
 })();
 </script>

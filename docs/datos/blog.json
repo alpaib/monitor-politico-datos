@@ -1,0 +1,63 @@
+[
+ {
+  "fecha": "2026-12-02",
+  "titulo": "¿Por qué sube el paro de los jóvenes si el paro general baja?",
+  "entradilla": "En noviembre el paro registrado bajó hasta su nivel más bajo para ese mes desde 2007. Pero entre los menores de 25 años hay 14.395 parados más que hace un año. Repasamos dos explicaciones que se oyen a menudo y qué dicen los datos.",
+  "temas": [
+   "trabajo"
+  ],
+  "secciones": [
+   {
+    "h": "Qué dicen los datos",
+    "p": [
+     "El paro registrado son las personas apuntadas en las oficinas de empleo que buscan trabajo y no lo tienen. En noviembre bajó en 4.234 personas, hasta 2.418.399. Es la cifra más baja en un mes de noviembre desde 2007, según el Ministerio de Trabajo.",
+     "Entre los menores de 25 años también bajó en el mes, en 2.256 personas. Pero si se compara con noviembre del año pasado, hay 14.395 jóvenes parados más: 202.717 en total, un 7,6% más. Es decir, el mes fue bueno, pero el año ha sido peor para los jóvenes que para el resto."
+    ]
+   },
+   {
+    "h": "¿Es porque muchos jóvenes siguen estudiando?",
+    "p": [
+     "Probablemente no explica esta subida. Las normas del paro registrado, que vienen de una orden ministerial de 1985, dejan fuera a los estudiantes de enseñanza oficial menores de 25 años aunque estén apuntados en la oficina de empleo. Por tanto, que haya más jóvenes estudiando no hace subir esta cifra; en todo caso, la bajaría.",
+     "Donde estudiar sí cuenta es en la otra forma de medir el paro: la Encuesta de Población Activa (EPA) del INE. Ahí, quien estudia y no busca trabajo no cuenta ni como parado ni como persona activa. Y la EPA cuenta otra historia: en el tercer trimestre de 2026 la tasa de paro de los menores de 25 años era del 23,3%, dos puntos menos que un año antes (25,4%).",
+     "No son datos del mismo mes, porque la EPA es trimestral y la del último trimestre del año todavía no se ha publicado. Pero muestran que las dos estadísticas no siempre van en la misma dirección."
+    ]
+   },
+   {
+    "h": "¿Influyen las altas en la Seguridad Social por prácticas?",
+    "p": [
+     "Tampoco parece. Desde enero de 2024, los estudiantes que hacen prácticas no remuneradas están dados de alta en la Seguridad Social: cotizan, aunque con una rebaja muy grande. En 2024 pasaron por esa situación 944.547 jóvenes. Las prácticas pagadas ya obligaban a cotizar desde 2011.",
+     "Pero estas altas por prácticas no remuneradas no entran en la cifra de afiliados que se publica cada mes, así que no la inflan. Y como quienes hacen prácticas son estudiantes, tampoco cuentan en el paro registrado. Las prácticas no sirven para explicar ni que suba el paro joven ni que baje."
+    ]
+   },
+   {
+    "h": "Entonces, ¿qué puede estar pasando?",
+    "p": [
+     "Con los datos publicados hoy no se puede saber con seguridad. Hay que tener en cuenta que el paro registrado depende de quién se apunta en la oficina de empleo: si más jóvenes se inscriben, por ejemplo para acceder a cursos o programas de empleo, la cifra sube aunque no haya menos trabajo. No hemos encontrado datos que confirmen o descarten que esto esté pasando ahora.",
+     "Para entenderlo mejor habrá que mirar la próxima EPA y los datos de afiliación por edades. Cuando salgan, lo contaremos aquí."
+    ]
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "El Debate: datos de paro registrado de noviembre de 2026 del Ministerio de Trabajo",
+    "url": "https://www.eldebate.com/economia/20261202/espana-apenas-reduce-paro-6500-personas-ano-mientras-desempleo-juvenil-crece-76_487538.html"
+   },
+   {
+    "t": "Injuve: paro registrado de menores de 25 años, noviembre de 2025",
+    "url": "https://www.injuve.es/sites/default/files/adjuntos/2025/12/ParoReg2025-11_16a24_Tablas.pdf"
+   },
+   {
+    "t": "Ministerio de Trabajo: notas metodológicas del paro registrado",
+    "url": "https://www.mites.gob.es/estadisticas/MLR/Notas_metodologicas.pdf"
+   },
+   {
+    "t": "INE: tasas de paro de la EPA por edad (tabla 65334)",
+    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=65334"
+   },
+   {
+    "t": "Ministerio de Inclusión: altas por prácticas no remuneradas en 2024",
+    "url": "https://www.inclusion.gob.es/w/casi-un-millon-de-jovenes-han-estado-de-alta-en-la-seguridad-social-en-2024-por-sus-practicas-no-remuneradas"
+   }
+  ]
+ }
+]
