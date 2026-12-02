@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Monitor político</title>
-<meta name="description" content="Lo que deciden cada día el Gobierno, el Congreso y el Senado y las comunidades autónomas, contado sin jerga y con enlace a la fuente de cada dato.">
+<meta name="description" content="Lo que deciden cada día el Gobierno, el Congreso y el Senado y las comunidades autónomas, contado sin jerga, con la fuente de cada dato y con mirada progresista.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 34 22%22%3E%3Cpath d=%22M3 20a14 14 0 0 1 28 0%22 fill=%22none%22 stroke=%22%2313a89e%22 stroke-width=%224%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M9 20a8 8 0 0 1 16 0%22 fill=%22none%22 stroke=%22%234c4acf%22 stroke-width=%224%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -422,7 +422,13 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 /* blog */
 .post{max-width:720px}
 .post+.post,.post-lista{margin-top:40px}
-.post .meta{font-size:15px;font-weight:700;color:var(--tq)}
+.post .meta{font-size:15px;font-weight:700;color:var(--tq);display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.etq-op{background:var(--anw);color:var(--an);border-radius:99px;padding:2px 10px;font-size:13px}
+.lema{font-size:15px;color:var(--mute);margin-top:10px}
+#quienes p{font-size:17px;line-height:1.6}
+#quienes p+p{margin-top:12px}
+#quienes h2+p{margin-top:8px}
+.lema a{color:var(--an);font-weight:700}
 .post h2{font-size:clamp(26px,4.4vw,36px);line-height:1.15;margin-top:6px}
 .post .entradilla{font-size:20px;line-height:1.5;margin-top:14px;color:var(--ink)}
 .post h3{font-size:21px;margin-top:30px}
@@ -711,7 +717,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <section class="vista" id="v-blog" data-titulo="Blog" hidden>
 <div class="wrap">
 <div class="cabeza-sec" id="cab-blog"></div>
-<p class="intro lectura">Cada día, una pregunta que deja la actualidad, respondida con datos y fuentes oficiales. Explicamos qué se sabe, qué no se sabe y por qué; no opinamos sobre partidos ni personas.</p>
+<p class="intro lectura">Cada día, una pregunta que deja la actualidad, respondida con datos y con nuestra mirada progresista. Aquí sí opinamos: siempre con argumentos y fuentes, y separado de la información del resto de la web.</p>
 <div id="blog-cuerpo"></div>
 </div>
 </section>
@@ -787,12 +793,18 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <div class="buscar"><label for="gq">Busca una palabra</label><input id="gq" type="search" placeholder="Ej.: investidura" autocomplete="off"></div>
 <div class="gcols" id="gloss"></div>
 </div>
+<div class="bloque lectura" id="quienes">
+<h2>Quiénes somos</h2>
+<p>Monitor político es una web progresista. Creemos que la política se entiende mejor con datos, y que lo que más importa es cómo afecta a la vida de la gente: poder pagar una vivienda, tener un trabajo digno, unos servicios públicos que funcionen, la igualdad y un planeta habitable. No es la web de ningún partido.</p>
+<p>Separamos la información de la opinión. El resumen del día, las votaciones, los gobiernos, los presupuestos y los datos de economía cuentan hechos, cada uno con su fuente enlazada. Nuestra mirada se nota en qué temas elegimos y en cómo explicamos a quién afecta cada decisión. La opinión va en el <a href="#blog">blog</a>, y allí se presenta como tal.</p>
+<p>Comprobamos las cifras, corregimos los errores y desmentimos los bulos afecten a quien afecten. Lo redacta cada día una inteligencia artificial a partir de fuentes públicas, con una persona detrás que define la línea editorial.</p>
+</div>
 <div class="bloque" id="metodo">
 <h2>Cómo se hace este monitor</h2>
 <div class="metodo">
 <div>
 <p>Lo redacta cada mañana, de lunes a sábado, una inteligencia artificial (Claude) a partir de fuentes públicas. Cada noticia enlaza a su fuente y dice de qué tipo es: <b>fuente oficial</b> si sale del BOE, de un boletín autonómico, del Gobierno o de un parlamento; <b>prensa</b> si sale de un medio de comunicación. Si un resumen y la fuente oficial no coinciden, vale la fuente oficial.</p>
-<p>Está escrito para quien no sigue la política: frases cortas, palabras corrientes y, debajo de cada noticia, qué significa en la práctica. Cuenta lo que se aprueba y lo que cambia, sin opinar. Los sábados añade un resumen de la semana.</p>
+<p>Está escrito para quien no sigue la política: frases cortas, palabras corrientes y, debajo de cada noticia, qué significa en la práctica. En la información cuenta lo que se aprueba y lo que cambia, sin adjetivos; la opinión va aparte, en el blog. Los sábados añade un resumen de la semana.</p>
 <p>Los colores de la web, turquesa y añil, se eligieron porque no se asocian a ningún partido. Solo el Congreso, los mapas de gobiernos y las columnas de PP y Vox del balance usan los colores habituales de cada partido, para reconocerlos de un vistazo. En el gráfico del Congreso los partidos se ordenan de forma aproximada de izquierda a derecha, como suelen hacerlo los medios; es solo una convención para dibujarlo.</p><p>El balance de legislaturas compara lo prometido con lo que de verdad se aprobó y enlaza la fuente de cada medida. Las propuestas de PP y Vox se resumen de sus programas, sin valorarlas.</p><p>La sección de economía usa series oficiales del INE y de Eurostat, que se descargan solas dos veces al mes. Las franjas de los gráficos marcan quién presidía el Gobierno y sirven solo para situarse en el tiempo: no atribuyen los datos a ningún Gobierno. Los sueldos «descontando la subida de precios» se calculan con el IPC armonizado.</p><p>La sección internacional solo recoge lo que tiene efecto en España y explica cuál. Los precios de la gasolina y el diésel son medias de las gasolineras que publica el Ministerio para la Transición Ecológica.</p><p>Las votaciones de la legislatura anterior salen de los datos abiertos del Congreso. Para comparar partidos se toma lo que votó la mayoría de cada uno en cada votación; los diputados del Grupo Mixto se cuentan con su partido.</p><p>La sección de bulos solo recoge lo que ya han revisado verificadores independientes (Maldita.es, Newtral, EFE Verifica y Verificat). Se resume con palabras propias y se enlaza siempre la verificación completa.</p>
 </div>
 <div>
@@ -824,7 +836,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 </div>
 </section>
 </main>
-<footer class="pad"><div class="wrap">Proyecto en pruebas. Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. <a href="#metodo">Cómo se hace</a></div></footer>
+<footer class="pad"><div class="wrap">Política explicada con datos y con mirada progresista. Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. <a href="#quienes">Quiénes somos</a> <a href="#metodo">Cómo se hace</a></div></footer>
 
 <script>
 (async()=>{
@@ -928,7 +940,7 @@ const semanaHTML=b=>{const s=b.semana,u=new Set();return `<div class="semana"><p
 function pintaPortada(){
 const el=document.getElementById("pcab");
 if(!last){el.innerHTML=`<h1 class="titular">Todavía no hay noticias</h1><p class="intro">El primer resumen aparecerá aquí por la mañana.</p>`;return}
-el.innerHTML=`<p class="fecha">Resumen del ${esc(largo(last.fecha))}</p><div class="blk"><h1 class="titular">${L(last.titular,new Set())}</h1></div>`;
+el.innerHTML=`<p class="fecha">Resumen del ${esc(largo(last.fecha))}</p><div class="blk"><h1 class="titular">${L(last.titular,new Set())}</h1></div><p class="lema">Política explicada con datos y con mirada progresista. <a href="#quienes">Quiénes somos</a></p>`;
 document.getElementById("hcab").innerHTML=pocas(last);
 }
 function pintaLista(){
@@ -1063,7 +1075,7 @@ document.getElementById("bul-guia").innerHTML=gu.length?`<h2>Cómo detectar un b
 }
 
 /* blog: una entrada al día, la más reciente arriba */
-function postHTML(b,u,abierto){return `<article class="post"${abierto?` id="blog-${esc(b.fecha)}"`:""}><p class="meta"><time datetime="${esc(b.fecha)}">${esc(fechaLarga(b.fecha))}</time></p><h2>${esc(b.titulo)}</h2><p class="entradilla blk">${L(b.entradilla,u)}</p>${(b.secciones||[]).map(x=>`${x.h?`<h3>${esc(x.h)}</h3>`:""}${(x.p||[]).map(t=>`<p class="blk">${L(t,u)}</p>`).join("")}`).join("")}${(b.fuentes||[]).length?`<div class="fuentes"><h4>Fuentes</h4><ul>${b.fuentes.map(f=>`<li>${enlace(f.t,f.url)}</li>`).join("")}</ul></div>`:""}<p class="aviso">Texto elaborado con IA a partir de fuentes públicas. Explica datos; no opina sobre partidos ni personas. Si ves un error, puedes avisar abriendo una incidencia en GitHub (enlace en «Aprende»).</p></article>`}
+function postHTML(b,u,abierto){return `<article class="post"${abierto?` id="blog-${esc(b.fecha)}"`:""}><p class="meta"><span class="etq-op">Análisis y opinión</span><time datetime="${esc(b.fecha)}">${esc(fechaLarga(b.fecha))}</time></p><h2>${esc(b.titulo)}</h2><p class="entradilla blk">${L(b.entradilla,u)}</p>${(b.secciones||[]).map(x=>`${x.h?`<h3>${esc(x.h)}</h3>`:""}${(x.p||[]).map(t=>`<p class="blk">${L(t,u)}</p>`).join("")}`).join("")}${(b.fuentes||[]).length?`<div class="fuentes"><h4>Fuentes</h4><ul>${b.fuentes.map(f=>`<li>${enlace(f.t,f.url)}</li>`).join("")}</ul></div>`:""}<p class="aviso">Análisis y opinión desde la línea progresista de esta web (<a href="#quienes">quiénes somos</a>). Elaborado con IA a partir de fuentes públicas. Si ves un error, puedes avisar abriendo una incidencia en GitHub (enlace en «Aprende»).</p></article>`}
 function pintaBLOG(){const c=document.getElementById("blog-cuerpo"),hb=document.getElementById("hblog");cabezaSec("cab-blog","pluma","Blog");
 const P=Array.isArray(BLOG)?[...BLOG].sort((a,b)=>b.fecha.localeCompare(a.fecha)):[];
 if(!P.length){c.innerHTML=`<p class="vacio">Todavía no hay entradas.</p>`;hb.hidden=true;return}
@@ -1413,7 +1425,7 @@ function ir(){
 let h=decodeURIComponent(location.hash.slice(1));if(h==="dias-anteriores")h="archivo";
 let v=VISTAS.includes(h)?h:"hoy",destino=null,t="";
 if(h.startsWith("tema-")&&TEMAS[h.slice(5)]){v="hoy";t=h.slice(5)}
-if(h.startsWith("g-")||h==="glosario"||h==="metodo"){v="aprende";destino=h}
+if(h.startsWith("g-")||h==="glosario"||h==="metodo"||h==="quienes"){v="aprende";destino=h}
 else if(h.startsWith("p-")){v="presupuestos";destino=h}
 else if(h.startsWith("vx-")){v="congreso";abreVX(h.slice(3))}
 else if(h.startsWith("blog-")){v="blog";destino=h}

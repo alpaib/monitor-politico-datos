@@ -2,6 +2,8 @@
 
 Lo que deciden cada día el Gobierno, el Congreso y el Senado y las comunidades autónomas, contado sin jerga y con enlace a la fuente de cada dato.
 
+Línea editorial: web progresista declarada (apartado «Quiénes somos»). La información (resumen del día, votaciones, gobiernos, presupuestos, economía y redes) cuenta hechos con su fuente y sin adjetivos; la opinión va solo en el blog, etiquetada como «Análisis y opinión». Las cifras se comprueban y los bulos se desmienten afecten a quien afecten.
+
 Web: https://monitorpolitico.github.io/monitor-politico-datos/ (proyecto en pruebas).
 
 ## La web
