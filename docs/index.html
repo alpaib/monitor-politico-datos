@@ -618,6 +618,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <nav class="menu-escr" aria-label="Menú">
 <div style="display:flex;gap:6px">
 <a class="nav-hoy" id="nav-hoy" href="#hoy">Hoy</a>
+<a class="nav-hoy" id="nav-blog" href="#blog">Blog</a>
 <details class="dd" id="dd-mas"><summary id="sum-mas">Secciones</summary><div class="dd-panel secs"><div class="secs-lista" id="menu-secs"></div></div></details>
 </div>
 </nav>
@@ -880,7 +881,7 @@ const icono=(k,cls="")=>`<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden=
 const SECCION_IC={"Gobierno de España":"gobierno","Congreso y Senado":"congreso","Comunidades autónomas":"ccaa","Presupuestos":"dinero","Lo que no hemos podido comprobar":"lupa"};
 const SECCIONES=[["en-marcha","En marcha","Lo pendiente y el calendario","marcha"],["congreso","Congreso","Escaños y votaciones","congreso"],["balance","Balance","Qué se cumplió y qué se propone","balance"],["gobiernos","Gobiernos","Quién gobierna cada comunidad y provincia","ccaa"],["blog","Blog","Preguntas del día, respondidas con datos","pluma"],["internacional","Internacional","Lo que pasa fuera y te afecta","mundo"],["economia","Economía","PIB, paro, alquiler y sueldos en gráficos","grafico"],["presupuestos","Presupuestos","El Estado y cada comunidad, en un mapa","dinero"],["bulos","Bulos","Lo falso que circula, explicado","bulo"],["aprende","Aprende","Quién decide qué y glosario","aprende"],["archivo","Archivo","Días anteriores y buscador","archivo"]];
 /* el menú, agrupado: lo que pasa, quién manda, el dinero y lo que se consulta */
-const MENU=[["Actualidad",["en-marcha","blog","internacional","bulos"]],["Quién manda",["congreso","gobiernos","balance"]],["Tu bolsillo",["economia","presupuestos"]],["Para consultar",["aprende","archivo"]]];
+const MENU=[["Actualidad",["en-marcha","internacional","bulos"]],["Quién manda",["congreso","gobiernos","balance"]],["Tu bolsillo",["economia","presupuestos"]],["Para consultar",["aprende","archivo"]]];
 
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cap=s=>String(s||"").charAt(0).toLocaleUpperCase("es")+String(s||"").slice(1);
@@ -955,7 +956,7 @@ function pintaMenus(){
 const SI=Object.fromEntries(SECCIONES.map(x=>[x[0],x]));const enl=([id,t,txt,ic])=>`<a class="tlink" href="#${id}" data-menu-s="${id}">${icono(ic)}<span>${esc(t)}<small>${esc(txt)}</small></span></a>`;
 const grupos=MENU.map(([g,ids])=>`<div class="sgrupo"><h3>${esc(g)}</h3><div class="secs-lista">${ids.filter(id=>SI[id]).map(id=>enl(SI[id])).join("")}</div></div>`).join("");
 document.getElementById("menu-secs").innerHTML=`<div class="secs-grupos">${grupos}</div>`;
-document.getElementById("menu-secs-m").innerHTML=enl(["hoy","Hoy","Resumen y noticias del día","documento"])+grupos;
+document.getElementById("menu-secs-m").innerHTML=enl(["hoy","Hoy","Resumen y noticias del día","documento"])+(SI.blog?enl(SI.blog):"")+grupos;
 }
 const cabezaSec=(id,ic,titulo)=>{document.getElementById(id).innerHTML=`${icono(ic)}<h1>${esc(titulo)}</h1>`};
 
@@ -1421,7 +1422,7 @@ if(v==="hoy"&&t!==tema){tema=t;pintaLista()}
 if(v==="economia"){cabezaSec("cab-eco","grafico","La economía en gráficos");cargaECO()}
 VISTAS.forEach(x=>{document.getElementById("v-"+x).hidden=x!==v});
 document.querySelector("main.otras").hidden=v==="hoy";
-const nh=document.getElementById("nav-hoy");if(v==="hoy")nh.setAttribute("aria-current","page");else nh.removeAttribute("aria-current");document.getElementById("sum-mas").classList.toggle("activo",v!=="hoy");
+const nh=document.getElementById("nav-hoy");if(v==="hoy")nh.setAttribute("aria-current","page");else nh.removeAttribute("aria-current");const nb=document.getElementById("nav-blog");if(v==="blog")nb.setAttribute("aria-current","page");else nb.removeAttribute("aria-current");document.getElementById("sum-mas").classList.toggle("activo",v!=="hoy"&&v!=="blog");
 document.querySelectorAll("[data-menu-s]").forEach(a=>{if(a.dataset.menuS===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
 document.title=v==="hoy"?(tema?`${TEMAS[tema]}: Monitor político`:"Monitor político"):`${document.getElementById("v-"+v).dataset.titulo}: Monitor político`;
 document.querySelectorAll(".gterm.marcado").forEach(x=>x.classList.remove("marcado"));
