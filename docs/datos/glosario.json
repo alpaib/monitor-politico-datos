@@ -59,5 +59,9 @@
 {"id":"deficit","t":"déficit público","alias":["déficit"],"g":"Dinero público","def":"Lo que gastan las administraciones en un año por encima de lo que ingresan. Si ingresan más de lo que gastan, hay superávit."},
 {"id":"podercompra","t":"poder de compra","alias":[],"g":"Economía y mundo","def":"Forma de comparar países teniendo en cuenta lo que cuestan las cosas en cada uno: con el mismo dinero no se compra lo mismo en todas partes."},
 {"id":"eurostat","t":"Eurostat","alias":[],"g":"Economía y mundo","def":"La oficina de estadística de la Unión Europea. Reúne los datos de todos los países con los mismos criterios para poder compararlos."},
-{"id":"ine","t":"INE","alias":["Instituto Nacional de Estadística"],"g":"Economía y mundo","def":"Instituto Nacional de Estadística: el organismo público que elabora las estadísticas oficiales de España, como las del paro o los precios.","cs":true}
+{"id":"ine","t":"INE","alias":["Instituto Nacional de Estadística"],"g":"Economía y mundo","def":"Instituto Nacional de Estadística: el organismo público que elabora las estadísticas oficiales de España, como las del paro o los precios.","cs":true},
+{"id":"gestora","t":"gestora","alias":["comisión gestora"],"g":"Elecciones y gobierno","def":"Dirección provisional de un partido cuando se queda sin líder. Lo dirige hasta que elige uno nuevo en un congreso."},
+{"id":"paroreg","t":"paro registrado","alias":[],"g":"Economía y mundo","def":"Las personas apuntadas en las oficinas públicas de empleo porque buscan trabajo. Se publica cada mes. No es lo mismo que la tasa de paro de la EPA."},
+{"id":"afiliacion","t":"afiliados","alias":["afiliación","afiliados a la Seguridad Social"],"g":"Economía y mundo","def":"Las personas dadas de alta en la Seguridad Social porque trabajan, por cuenta ajena o como autónomas. Sirve para medir cuánta gente tiene empleo cada mes."},
+{"id":"flotafantasma","t":"flota fantasma","alias":["flota en la sombra"],"g":"Economía y mundo","def":"Barcos, sobre todo petroleros, que llevan petróleo de Rusia saltándose las sanciones. Suelen tener dueños difíciles de rastrear y navegar sin bandera o con la de otro país."}
 ]

@@ -1,5 +1,215 @@
 [
  {
+  "fecha": "2026-12-02",
+  "titular": "El paro de noviembre es el más bajo para ese mes desde 2007, pero hay más jóvenes parados que hace un año. El PSOE elegirá el sábado una dirección provisional.",
+  "resumen": [
+   "El paro registrado bajó en noviembre en 4.234 personas, hasta 2.418.399. Es la cifra más baja en un mes de noviembre desde 2007.",
+   "Entre los menores de 25 años, en cambio, hay 14.395 parados más que hace un año, un 7,6% más.",
+   "El Gobierno en funciones lleva al Tribunal Constitucional nueve artículos de la ley de universidades de Andalucía. Dice que invaden competencias del Estado.",
+   "El PSOE reúne el sábado 5 a su Comité Federal para nombrar la gestora que lo dirigirá. Pedro Sánchez no recogerá su escaño de diputado.",
+   "PP y Vox preparan con discreción la negociación para formar Gobierno. Aún no hay acuerdo ni reparto de cargos confirmado."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "El paro registrado bajó en 4.234 personas en noviembre y quedó en 2.418.399. Es la cifra más baja en un mes de noviembre desde 2007, aunque la bajada es la más pequeña para ese mes desde 2020.",
+      "claro": "Son las personas apuntadas en las oficinas de empleo porque buscan trabajo. Por comunidades, donde más bajó fue Andalucía (8.192 parados menos) y donde más subió, Baleares (3.998 más).",
+      "src": "Ministerio de Trabajo, vía El Debate y Demócrata",
+      "url": "https://www.eldebate.com/economia/20261202/espana-apenas-reduce-paro-6500-personas-ano-mientras-desempleo-juvenil-crece-76_487538.html",
+      "tipo": "prensa",
+      "temas": [
+       "trabajo"
+      ]
+     },
+     {
+      "txt": "Entre los menores de 25 años hay 202.717 parados. Son 2.256 menos que en octubre, pero 14.395 más que hace un año (un 7,6% más). En el total de edades, el paro solo ha bajado en 6.562 personas en un año.",
+      "claro": "El paro de los jóvenes ha subido en el último año mientras el de los mayores de 25 bajaba. Los datos los publica cada mes el Ministerio de Trabajo.",
+      "src": "Ministerio de Trabajo, vía El Debate",
+      "url": "https://www.eldebate.com/economia/20261202/espana-apenas-reduce-paro-6500-personas-ano-mientras-desempleo-juvenil-crece-76_487538.html",
+      "tipo": "prensa",
+      "temas": [
+       "trabajo"
+      ]
+     },
+     {
+      "txt": "La Seguridad Social perdió algo más de 11.000 afiliados en noviembre, sobre todo en la hostelería, con unos 126.000 empleos menos. Aun así, sigue por encima de los 22,6 millones, 787.895 más que hace un año.",
+      "claro": "Los afiliados son las personas dadas de alta en la Seguridad Social porque trabajan. Es la forma más usada de medir cuánta gente tiene empleo cada mes.",
+      "src": "Ministerio de Inclusión y Seguridad Social, vía El Español",
+      "url": "https://www.elespanol.com/invertia/economia/empleo/20261202/afiliacion-cae-mes-noviembre-personas-destruccion-contratos-hosteleria/1003744479945_0.html",
+      "tipo": "prensa",
+      "temas": [
+       "trabajo"
+      ]
+     },
+     {
+      "txt": "El Consejo de Ministros del martes acordó llevar al Tribunal Constitucional nueve artículos de la ley de universidades de Andalucía. El Gobierno en funciones dice que invaden competencias del Estado y la autonomía de las universidades.",
+      "claro": "Entre lo recurrido están el nivel mínimo B2 de idioma extranjero para sacar el título, la figura del profesor ayudante y las horas de clase del profesorado. La Junta dice que confía en que la ley es constitucional y que la defenderá.",
+      "src": "La Moncloa, referencia del Consejo de Ministros, y elDiario.es",
+      "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261201-referencia-rueda-de-prensa-ministros.aspx",
+      "tipo": "oficial",
+      "temas": [
+       "educacion",
+       "instituciones"
+      ],
+      "ccaa": [
+       "andalucia"
+      ]
+     },
+     {
+      "txt": "El Consejo de Ministros aprobó el real decreto que declara oficiales las cifras de población de cada municipio a 1 de enero de 2026, según el padrón.",
+      "claro": "Esas cifras sirven, entre otras cosas, para repartir dinero del Estado entre los ayuntamientos y para fijar cuántos concejales tiene cada uno.",
+      "src": "La Moncloa, referencia del Consejo de Ministros",
+      "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261201-referencia-rueda-de-prensa-ministros.aspx",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "Defensa: el Consejo autorizó cuatro acuerdos marco por unos 411 millones de euros en total, para radios militares, granadas, servicios informáticos y vigilancia y conserjería de sus instalaciones.",
+      "claro": "Un acuerdo marco fija las condiciones y el precio máximo de compras que se harán en los próximos años. También aprobó 25,6 millones de gasto de emergencia por la llegada de migrantes a Ceuta y Melilla.",
+      "src": "La Moncloa, referencia del Consejo de Ministros",
+      "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261201-referencia-rueda-de-prensa-ministros.aspx",
+      "tipo": "oficial",
+      "temas": [
+       "dinero"
+      ]
+     },
+     {
+      "txt": "Desde hoy están en vigor las bases de unas ayudas del Ministerio de Industria para que las pymes contraten servicios de digitalización e innovación en los centros europeos de innovación digital. Cubren hasta el 80% del coste, con un máximo de 45.000 euros por empresa.",
+      "claro": "Todavía no se pueden pedir. El plazo se abrirá cuando se publique la convocatoria y durará al menos 15 días hábiles.",
+      "src": "BOE, Orden ITU/1291/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25274",
+      "tipo": "oficial",
+      "temas": [
+       "dinero",
+       "trabajo"
+      ]
+     },
+     {
+      "txt": "El BOE del martes publicó el cese formal de Pedro Sánchez como presidente del Gobierno y el de todos los ministros.",
+      "claro": "Es un trámite que se hace siempre después de unas elecciones. Siguen en sus puestos, en funciones, hasta que tome posesión el nuevo Gobierno.",
+      "src": "BOE, Reales Decretos 1084/2026 y 1085/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "PP y Vox preparan con discreción la negociación para formar Gobierno. Vox dice que primero quiere hablar de ideas y programa, y después de quién ocupa cada cargo. El PP insiste en que prefiere un buen acuerdo a uno rápido.",
+      "claro": "Para ser investido en la primera votación, Feijóo necesita 176 votos. Según el recuento provisional, PP, Vox y UPN suman 186. El PP no ha aclarado si quiere un gobierno de coalición con Vox o en solitario con su apoyo.",
+      "src": "EFE (Infobae), The Objective y Mundiario",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El PSOE ha convocado su Comité Federal el sábado 5 de diciembre para nombrar una gestora, la dirección provisional del partido. La dirección ha ofrecido presidirla a Francina Armengol, que aún no ha dicho si acepta.",
+      "claro": "La gestora dirigirá el PSOE hasta que la militancia elija a su nuevo líder en primarias. Las federaciones no se ponen de acuerdo sobre si hacerlo antes o después de las elecciones municipales y autonómicas del 23 de mayo de 2027.",
+      "src": "EFE (Infobae) y El Folio",
+      "url": "https://elfolio.es/psoe-comite-federal-gestora-dimision-pedro-sanchez/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Pedro Sánchez no recogerá su acta de diputado. Lo anunció al dimitir como secretario general del PSOE.",
+      "claro": "Su escaño lo ocupará la siguiente persona de la lista del PSOE por Madrid. Sigue siendo presidente del Gobierno en funciones: para eso no hace falta ser diputado.",
+      "src": "EFE (Infobae), elDiario.es y El Español",
+      "url": "https://www.infobae.com/espana/agencias/2026/11/30/sanchez-no-recogera-el-acta-de-diputado-tras-las-elecciones-del-29n/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Región de Murcia: el puerto de Cartagena prepara la entrada del Med Emre, un barco accidentado la semana pasada con 7.000 toneladas de gasóleo. El Gobierno regional mantiene la situación de preemergencia.",
+      "claro": "Es un nivel de alerta para tener preparados los servicios de emergencia por si hubiera un vertido. El remolque avanza despacio, vigilado por una patrullera de la Guardia Civil.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "medioambiente"
+      ],
+      "ccaa": [
+       "murcia"
+      ]
+     },
+     {
+      "txt": "Comunidad de Madrid: el profesorado de la enseñanza pública no universitaria sigue en huelga y se concentra hoy ante la Consejería de Educación.",
+      "claro": "Los colegios e institutos públicos y las condiciones de su profesorado dependen del Gobierno de la Comunidad de Madrid.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "educacion",
+       "trabajo"
+      ],
+      "ccaa": [
+       "madrid"
+      ]
+     },
+     {
+      "txt": "Aragón y Cataluña: el monasterio de Sijena (Huesca) recupera ocho paneles de pinturas de hacia el año 1200 que estaban en el Museo Nacional de Arte de Cataluña.",
+      "claro": "Es parte de un largo pleito entre las dos comunidades por los bienes del monasterio. Los grandes murales de la sala capitular, lo principal del litigio, aún no han vuelto.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-miercoles-2-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "cultura"
+      ],
+      "ccaa": [
+       "aragon",
+       "cataluna"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "No hemos podido revisar el BOE de hoy: la descarga automática del sumario no se ha hecho y la web del BOE no estaba accesible para nosotros.",
+      "claro": "Lo revisaremos en el próximo barrido. Lo que publica el BOE cada día se puede consultar en boe.es.",
+      "src": "BOE",
+      "url": "https://www.boe.es/diario_boe/ultimo.php",
+      "tipo": "oficial",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Algunos medios publican, citando a fuentes del PP sin nombre, un posible reparto de ministerios: dos tercios para el PP y un tercio para Vox. Vox lo llama especulación.",
+      "claro": "No hay nada confirmado. PP y Vox ni siquiera han anunciado una reunión formal entre Feijóo y Abascal.",
+      "src": "Mundiario y The Objective",
+      "url": "https://www.mundiario.com/politica/feijoo-enfria-expectativas-pacto-vox-deja-abiertas-todas-formulas-gobierno/20261202082949456168.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-01",
   "titular": "Pedro Sánchez deja la dirección del PSOE y el PP prepara la negociación con Vox para formar Gobierno.",
   "resumen": [
