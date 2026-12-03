@@ -1,5 +1,76 @@
 [
  {
+  "fecha": "2026-12-03",
+  "titulo": "¿Sirve de algo poner precio limitado a los pisos públicos de alquiler?",
+  "entradilla": "La Xunta anunció el miércoles que, desde el 1 de enero de 2027, todos los pisos de las administraciones que se alquilen en Galicia serán viviendas protegidas, con precio limitado. Explicamos qué cambia, cuántos pisos hay en juego y qué puede esperar quien busca alquiler.",
+  "temas": [
+   "vivienda"
+  ],
+  "secciones": [
+   {
+    "h": "Qué ha anunciado la Xunta",
+    "p": [
+     "La conselleira de Vivienda, María Martínez Allegue, lo explicó en el Parlamento gallego: cualquier vivienda en manos de una administración pública que se ofrezca en alquiler tendrá la calificación de protegida. Eso significa un precio máximo y que se adjudica a través del registro único de demandantes de vivienda de Galicia, no por convocatorias propias.",
+     "La Xunta dice que la medida alcanza a unas 2.400 viviendas de la Sareb y de Casa 47 en Galicia. Casa 47 es la empresa pública estatal que recibió a mediados de 2025 unas 40.000 viviendas de la Sareb, el llamado «banco malo», de las que unas 13.000 ya tenían inquilinos. La nota de la Xunta no dice con qué norma lo hará."
+    ]
+   },
+   {
+    "h": "Qué dicen los datos",
+    "p": [
+     "España tiene muy poca vivienda pública de alquiler. Según el boletín especial de vivienda social del Ministerio, de 2020, había unas 290.000 viviendas, el 1,6% de los hogares, frente a una media del 9,3% en la Unión Europea. En Países Bajos es el 30% y en Francia, casi el 17%.",
+     "Mientras, el alquiler sube. Según el INE, en 2024 los alquileres subieron de media un 3,5%, y los de contratos nuevos, un 8,8%. Quien busca piso ahora paga los precios de los contratos nuevos.",
+     "La primera convocatoria de Casa 47, en septiembre, ofreció 638 pisos en 42 municipios, con alquileres de 350 a 1.066 euros al mes y un tope del 30% de los ingresos del hogar. Menos del 15% estaba en municipios declarados zona tensionada, donde el alquiler es más caro. La Xunta sostiene que algunos pisos públicos estatales en Galicia se ofrecían por encima de la media local: en Ribeira, hasta 705 euros frente a una media de 476. No hemos podido comprobar los datos de origen de esa comparación."
+    ]
+   },
+   {
+    "h": "El mejor argumento en contra",
+    "p": [
+     "Quien duda de la medida tiene razones serias. Cambiar la etiqueta de unos pisos no añade ninguno nuevo, y lo que más baja los alquileres a largo plazo es que haya más viviendas. Además, si un organismo público cobra rentas algo más altas puede pagar el mantenimiento y construir más. Y comparar con medias puede engañar: no es lo mismo un piso nuevo con garaje que la media del municipio.",
+     "Es verdad que 2.400 pisos son pocos para mover los precios de toda Galicia. Con los datos que hay, no se puede afirmar que esta medida vaya a bajar el alquiler del mercado libre."
+    ]
+   },
+   {
+    "h": "Qué no sabemos todavía",
+    "p": [
+     "No sabemos qué norma usará la Xunta ni cuál será el precio máximo, ni cuántos de esos 2.400 pisos están vacíos y listos para alquilar. Tampoco está claro qué pasará con los inquilinos que ya viven en ellos, ni si el próximo Gobierno central aceptará la medida o cederá los pisos a la Xunta, como ella pide."
+    ]
+   },
+   {
+    "h": "Nuestra lectura",
+    "p": [
+     "Creemos que la vivienda pública tiene que ser asequible y quedarse protegida para siempre, y que debe adjudicarse por necesidad, con una lista única y transparente. En eso la medida va en la buena dirección, y la crítica a que un organismo público alquile a precios de mercado nos parece justa, venga de quien venga.",
+     "Pero no es suficiente. Con un 1,6% de vivienda social, el problema no es solo cuánto cuestan los pocos pisos públicos que hay, sino que faltan muchísimos. Lo útil sería que Xunta y Gobierno central dejaran de pelear por quién gestiona la Sareb y se pusieran de acuerdo para sacar esos pisos cuanto antes, con precios protegidos, y para construir y comprar muchos más."
+    ]
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "Xunta de Galicia: la Xunta obligará a que las viviendas de Casa 47 sean protegidas (2 de diciembre de 2026)",
+    "url": "https://www.xunta.gal/es/notas-de-prensa/-/nova/030916/xunta-obligara-que-las-viviendas-casa-47-sean-calificadas-como-protegidas-que"
+   },
+   {
+    "t": "El Español (Quincemil): la Xunta obligará a que todas las viviendas públicas en alquiler sean protegidas",
+    "url": "https://www.elespanol.com/quincemil/economia/inmobiliario/20261202/xunta-obligara-todas-viviendas-administraciones-publicas-alquiler-protegidas/1003744481170_0.html"
+   },
+   {
+    "t": "Observatorio da Vivenda: vivienda social en España y en la UE, con datos del boletín especial del Ministerio (2020)",
+    "url": "https://www.observatoriodavivenda.gal/es/actualidade/el-porcentaje-de-viviendas-destinadas-al-alquiler-social-es-del-16-en-espana-frente-al"
+   },
+   {
+    "t": "INE: Índice de Precios de Vivienda en Alquiler (tabla 59004)",
+    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=59004"
+   },
+   {
+    "t": "idealista/news: la primera oferta de alquiler de Casa 47 (septiembre de 2026)",
+    "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/09/11/913558-alquileres-de-casa-47-una-oferta-escasa-y-fuera-de-los-grandes-nucleos-de-poblacion"
+   },
+   {
+    "t": "Xunta de Galicia: comparación de alquileres de Casa 47 en Vigo (enero de 2026)",
+    "url": "https://www.xunta.gal/es/notas-de-prensa/-/nova/020858/allegue-subraya-que-las-viviendas-ofertadas-vigo-por-entidad-estatal-casa-47"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-02",
   "titulo": "¿Por qué sube el paro de los jóvenes si el paro general baja?",
   "entradilla": "En noviembre el paro registrado bajó hasta su nivel más bajo para ese mes desde 2007. Pero entre los menores de 25 años hay 14.395 parados más que hace un año. Repasamos dos explicaciones que se oyen a menudo y qué dicen los datos.",
