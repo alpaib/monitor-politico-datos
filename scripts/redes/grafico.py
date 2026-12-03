@@ -4,12 +4,14 @@ grafico(g, variante) devuelve el HTML del gráfico. g es portada.grafico del spe
   {"tipo": "hemiciclo", "si": 179, "no": 171, "abst": 0, "novota": 0, "mayoria": 176}
   {"tipo": "mapa", "ccaa": "galicia"}
   {"tipo": "cifra", "valor": "20", "unidad": "céntimos por litro", "texto": "Rebaja hasta el 31 de diciembre"}
+  {"tipo": "retrato", "id": "abascal"}   (ilustración hecha con IA, de scripts/redes/retratos.json)
 """
 import html, json, math, pathlib, re
 
 AQUI = pathlib.Path(__file__).resolve().parent
 MAPA = json.load(open(AQUI.parent.parent / "docs" / "mapa-ccaa.json"))
 CCAA = set(MAPA["regiones"])
+RETRATOS = json.load(open(AQUI / "retratos.json")) if (AQUI / "retratos.json").exists() else {}
 e = html.escape
 
 PALETA = {
@@ -27,6 +29,7 @@ CSS = """
 .graf .valor{font-size:250px;line-height:.9;font-weight:800;letter-spacing:-.04em}
 .graf .unidad{font-size:46px;font-weight:700;margin-top:14px}
 .graf .ctexto{font-size:34px;margin-top:12px}
+.graf.retrato img{position:absolute;left:0;bottom:0;height:100%;max-width:100%;aspect-ratio:1;object-fit:cover;border-radius:32px}
 """
 
 
@@ -101,11 +104,17 @@ def cifra(g, p):
             f'<p class="unidad">{e(g["unidad"])}</p>{texto}</div>')
 
 
+def retrato(g, p):
+    r = RETRATOS[g["id"]]
+    src = (AQUI / "retratos" / r["archivo"]).resolve().as_uri()
+    return f'<div class="graf retrato"><img src="{src}" alt="Ilustración de {e(r["nombre"])}"></div>'
+
+
 def grafico(g, variante="claro"):
     if not g:
         return ""
     p = PALETA.get(variante, PALETA["claro"])
-    return {"hemiciclo": hemiciclo, "mapa": mapa, "cifra": cifra}[g["tipo"]](g, p)
+    return {"hemiciclo": hemiciclo, "mapa": mapa, "cifra": cifra, "retrato": retrato}[g["tipo"]](g, p)
 
 
 def valida(g):
@@ -129,4 +138,9 @@ def valida(g):
         if len(g.get("texto", "")) > 70:
             err.append("grafico: texto de 70 caracteres como mucho")
         return err
-    return ["grafico: tipo debe ser hemiciclo, mapa o cifra"]
+    if t == "retrato":
+        r = RETRATOS.get(g.get("id"))
+        if not r:
+            return [f"grafico: id de retrato debe ser uno de {sorted(RETRATOS)}"]
+        return [] if (AQUI / "retratos" / r["archivo"]).exists() else [f"grafico: falta el archivo {r['archivo']}"]
+    return ["grafico: tipo debe ser hemiciclo, mapa, cifra o retrato"]

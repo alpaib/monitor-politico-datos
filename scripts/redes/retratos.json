@@ -1,0 +1,8 @@
+{
+ "abascal": {"nombre": "Santiago Abascal", "archivo": "abascal.png"},
+ "colau": {"nombre": "Ada Colau", "archivo": "colau.png"},
+ "feijoo": {"nombre": "Alberto Núñez Feijóo", "archivo": "feijoo.png"},
+ "puigdemont": {"nombre": "Carles Puigdemont", "archivo": "puigdemont.png"},
+ "sanchez": {"nombre": "Pedro Sánchez", "archivo": "sanchez.png"},
+ "yolanda-diaz": {"nombre": "Yolanda Díaz", "archivo": "yolanda-diaz.png"}
+}

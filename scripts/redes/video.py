@@ -54,6 +54,7 @@ h2{font-size:92px;line-height:1.06;font-weight:800;letter-spacing:-.015em;text-w
 .arcos{position:absolute;right:-170px;bottom:120px;width:860px;height:556px;opacity:0;animation:aparece 1.2s ease-out .6s both}
 .vgraf{position:relative;flex:0 0 360px;margin-top:64px;opacity:0;animation:aparece 1s ease-out 1.4s both}
 .vgraf .graf{position:absolute;inset:0;margin:0;min-height:0}
+.vgraf.vretrato{flex-basis:600px}
 @keyframes aparece{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
 .osc{background:#17191f;color:#fff}
 .osc .marca{color:#fff}.osc .barras i{background:#2b2f3a}.osc .barras i.hecha,.osc .barras i.ahora::after{background:#4fd6cb}
@@ -78,7 +79,7 @@ def escena(d, i):
         cuerpo = (f'<div class="cuerpo"><span class="fecha a" style="animation-delay:.5s">{e(d["fecha"])}</span>'
                   f'<h1 class="a" style="animation-delay:0s">{e(p["titular"])}</h1>'
                   f'<p class="sub a" style="animation-delay:.9s">{e(p["sub"])}</p></div>'
-                  + (f'<div class="vgraf">{GR.grafico(p["grafico"], "claro")}</div>' if p.get("grafico") else
+                  + (f'<div class="vgraf v{p["grafico"]["tipo"]}">{GR.grafico(p["grafico"], "claro")}</div>' if p.get("grafico") else
                   '<svg class="arcos" viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#c8ebe6" stroke-width="3.6" stroke-linecap="round"/>'
                   '<path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#dddcf9" stroke-width="3.6" stroke-linecap="round"/></svg>'))
         clase = ""

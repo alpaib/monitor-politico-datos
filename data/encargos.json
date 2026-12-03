@@ -1,0 +1,56 @@
+[
+ {
+  "fecha": "2026-12-04",
+  "pedido": "Almudena, 3 de diciembre: que la noticia del Tribunal de Cuentas sobre las cuentas de Vox sea el titular de la web y que la publicación de Instagram lleve el retrato de Abascal. Verificada la noche del 3 de diciembre en Europa Press (elDiario.es, Infobae) y El País.",
+  "web": {
+   "instrucciones": "En el barrido de hoy: el titular empieza por titular_inicio, seguido de la noticia principal del día. Pon resumen como primera frase de «En pocas palabras» (como mucho 5 frases). Pon los dos items al principio de la sección indicada. Si hay más noticias sobre esto, no las repitas.",
+   "titular_inicio": "El Tribunal de Cuentas no da por buenas las cuentas de Vox de 2021 y 2022 porque le faltó información para comprobarlas.",
+   "resumen": "El Tribunal de Cuentas no ha podido validar las cuentas de Vox de 2021 y 2022 por falta de información. Vox dice que entregó todo lo que le pidieron.",
+   "seccion": "Congreso y Senado",
+   "items": [
+    {
+     "txt": "El Tribunal de Cuentas, el organismo que revisa las cuentas de los partidos, no da por buenas las de Vox de 2021 y 2022. Dice que le faltó información para comprobar si reflejan su situación económica real: es lo que se llama «opinión denegada». La decisión no fue unánime. Según El País, que ha visto el informe completo, el Tribunal señala cajas con movimientos sin contabilizar, pone en duda los justificantes de más de 1,9 millones pagados en asesorías y avisa de que el partido puede perder patrimonio por los 5 millones que pasó en esos dos años a su fundación, Disenso, que preside Santiago Abascal.",
+     "claro": "No es una multa ni una condena: el Tribunal dice que no ha podido comprobar esas cuentas. Por no atender sus peticiones de información, Vox podría ser sancionado por una falta leve. De los 25 partidos revisados, solo Vox y el PDeCAT se quedan sin aval; 16 pasan con reparos y 7 sin ninguno. El informe completo llegará a las Cortes en los próximos días.",
+     "src": "Europa Press (elDiario.es) y El País",
+     "url": "https://www.eldiario.es/politica/tribunal-cuentas-rechaza-avalar-contabilidad-vox-limitaciones-informacion-entregado_1_13715677.html",
+     "tipo": "prensa",
+     "temas": ["instituciones", "dinero"]
+    },
+    {
+     "txt": "Vox niega haber ocultado información al Tribunal de Cuentas. Dice que entregó todo lo que le pidieron y que una auditora privada independiente revisó esas mismas cuentas y les dio el visto bueno sin reparos.",
+     "claro": "La auditoría privada la contrata el propio partido. La del Tribunal de Cuentas es la revisión pública que la ley exige a todos los partidos.",
+     "src": "Europa Press (Infobae)",
+     "url": "https://www.infobae.com/espana/agencias/2026/12/03/vox-niega-que-ocultara-informacion-al-tribunal-de-cuentas-y-subraya-que-una-auditoria-privada-valida-sus-cuentas/",
+     "tipo": "prensa",
+     "temas": ["instituciones", "dinero"]
+    }
+   ]
+  },
+  "redes": {
+   "instrucciones": "Hoy toca «diario». Usa esta portada (con el retrato de Abascal) y estas dos claves al principio; completa con 2 o 3 claves de otras noticias del barrido de hoy, como siempre. En instagram.texto y en tiktok empieza por esta noticia (palabras de búsqueda: Tribunal de Cuentas, Vox, cuentas) y cuenta también la respuesta de Vox. El primer texto de instagram.alt es alt_portada.",
+   "portada": {
+    "titular": "El Tribunal de Cuentas no da por buenas las cuentas de Vox",
+    "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
+    "grafico": {"tipo": "retrato", "id": "abascal"}
+   },
+   "alt_portada": "Portada: El Tribunal de Cuentas no da por buenas las cuentas de Vox. Lo que ha pasado hoy en política, explicado en un minuto. Debajo, una ilustración hecha con IA de Santiago Abascal con una franja oscura sobre los ojos.",
+   "claves_inicio": [
+    {
+     "icono": "lupa",
+     "etq": "Tribunal de Cuentas",
+     "titular": "No ha podido comprobar las cuentas de Vox",
+     "txt": "Dice que le faltó información para saber si las cuentas de 2021 y 2022 reflejan su situación real. Lo llama «opinión denegada».",
+     "claro": "No es una multa. De 25 partidos revisados, solo Vox y el PDeCAT se quedan sin aval.",
+     "fuente": "Europa Press"
+    },
+    {
+     "icono": "instituciones",
+     "etq": "La respuesta de Vox",
+     "titular": "Vox dice que lo entregó todo",
+     "txt": "Niega haber ocultado información. Dice que una auditora privada revisó esas mismas cuentas y les dio el visto bueno sin reparos.",
+     "fuente": "Europa Press"
+    }
+   ]
+  }
+ }
+]
