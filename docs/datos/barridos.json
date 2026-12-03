@@ -1,5 +1,303 @@
 [
  {
+  "fecha": "2026-12-03",
+  "titular": "La UCO pide seguir investigando a Pedro Sánchez por la trama de Leire Díez y él lo niega. Armengol dirigirá el PSOE de forma provisional y Tezanos deja el CIS.",
+  "resumen": [
+   "La UCO de la Guardia Civil atribuye a Pedro Sánchez un «papel relevante» en la trama de Leire Díez y pide al juez permiso para seguir investigando. Sánchez dice que es falso. El juez ha pedido opinión a la Fiscalía.",
+   "Francina Armengol presidirá la gestora que dirigirá el PSOE hasta que elija nuevo líder. Se nombra el sábado.",
+   "José Félix Tezanos dimite como presidente del CIS. Se irá cuando haya nuevo Gobierno.",
+   "Vox quiere cerrar en diciembre un acuerdo con el PP y pide dar preferencia a los españoles en ayudas sociales y vivienda. El PP cree que pactar será «relativamente sencillo».",
+   "Vivienda: Galicia pondrá precio limitado a los pisos públicos de alquiler desde 2027, y en Granada se pueden pedir desde mañana ayudas para reparar edificios dañados por los terremotos de agosto."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "La UCO, la unidad de la Guardia Civil que investiga la trama de Leire Díez, entregó el miércoles al juez de la Audiencia Nacional Santiago Pedraz un informe de 156 páginas. Dice que Pedro Sánchez tuvo un «papel relevante» en la trama, que la conocía y participaba en sus decisiones y que fue uno de sus beneficiarios, y pide permiso para seguir investigándolo.",
+      "claro": "Sánchez no está imputado. Por ser presidente del Gobierno, aunque sea en funciones, solo podría investigarlo el Tribunal Supremo. El juez ha pedido a la Fiscalía que diga si hay que llevarlo allí. Según elDiario.es, el informe no recoge pruebas directas de reuniones de Sánchez con Leire Díez: lo relaciona a través de Santos Cerdán, que ya está imputado.",
+      "src": "Euronews, El Folio y elDiario.es",
+      "url": "https://elfolio.es/uco-pide-investigar-a-pedro-sanchez-por-el-caso-leire/",
+      "tipo": "prensa",
+      "temas": [
+       "justicia",
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Pedro Sánchez dice que las conclusiones del informe sobre él son «completamente falsas» y que ha sufrido «una investigación sin garantías ni control». El PSOE llama «inaceptables» las conclusiones y niega que el partido supiera nada o participara.",
+      "claro": "La investigación general del caso sigue abierta: el juez la ha prorrogado hasta el 10 de junio de 2027. Que la Guardia Civil señale a alguien no significa que sea culpable; eso solo lo puede decidir un tribunal.",
+      "src": "Euronews y El Folio",
+      "url": "https://es.euronews.com/2026/12/02/sanchez-rechaza-el-informe-que-apunta-a-su-implicacion-en-la-trama-leire",
+      "tipo": "prensa",
+      "temas": [
+       "justicia",
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "José Félix Tezanos ha presentado su dimisión como presidente del CIS, el organismo público que hace encuestas, entre ellas las de intención de voto. La entregará al nuevo ministro de la Presidencia en cuanto sea nombrado.",
+      "claro": "Hasta que llegue el nuevo Gobierno, Tezanos solo se ocupará de lo imprescindible para que el CIS funcione. El presidente del CIS lo nombra el Gobierno.",
+      "src": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/jose-felix-tezanos-dimite-presidente-cis_1_13710708.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El fiscal jefe de la Audiencia Nacional pide que se cite como investigada a la secretaria de Estado de Seguridad, Aina Calvo, por cómo se gestionó la entrada masiva de migrantes en Ceuta los días 30 y 31 de julio.",
+      "claro": "Se basa en lo que declaró el martes el exdelegado del Gobierno en Ceuta: dice que la avisó durante semanas de que aumentaba la presión y faltaban medios. Ahora decide la jueza que lleva el caso.",
+      "src": "elDiario.es",
+      "url": "https://www.eldiario.es/politica/fiscalia-pide-imputacion-secretaria-seguridad-entrada-masiva-migrantes-ceuta_1_13711552.html",
+      "tipo": "prensa",
+      "temas": [
+       "justicia"
+      ]
+     },
+     {
+      "txt": "El Tribunal Constitucional ha decidido que Hacienda no puede cobrar intereses de demora por el tiempo que se pierde cuando anula una liquidación por sus propios errores de forma en una inspección y tiene que repetirla.",
+      "claro": "Hasta ahora, quien recurría y ganaba podía acabar pagando más intereses. El tribunal dice que eso desanima a recurrir y carga al contribuyente con los fallos de la Administración.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/02/el-constitucional-rechaza-que-hacienda-exija-intereses-de-demora-cuando-comete-errores/",
+      "tipo": "prensa",
+      "temas": [
+       "impuestos",
+       "justicia"
+      ]
+     },
+     {
+      "txt": "El BOE publica cómo compensará el Estado a los ayuntamientos por lo que dejan de cobrar en el IBI y en el impuesto de actividades económicas (IAE) por las rebajas a los afectados por la dana Adam, del 17 al 19 de octubre.",
+      "claro": "Los inmuebles con daños que obligaron a realojar a quienes estaban en ellos no pagan el IBI de 2026, y los negocios que tuvieron que cerrar por daños pagan menos IAE. Quien ya pagó el recibo puede pedir que se lo devuelvan.",
+      "src": "BOE, Resolución de 21 de noviembre de 2026, y Real Decreto-ley 33/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25359",
+      "tipo": "oficial",
+      "temas": [
+       "impuestos"
+      ]
+     },
+     {
+      "txt": "El BOE publica el acuerdo del Consejo de Ministros que declara de servicio público los vuelos entre El Hierro y La Gomera, El Hierro y La Palma y La Gomera y La Palma.",
+      "claro": "Sirve para garantizar que haya vuelos entre estas islas con unas condiciones mínimas, aunque a las aerolíneas no les salgan rentables por sí solos.",
+      "src": "BOE, Resolución de 30 de noviembre de 2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25360",
+      "tipo": "oficial",
+      "temas": [
+       "transporte"
+      ],
+      "ccaa": [
+       "canarias"
+      ]
+     },
+     {
+      "txt": "El Ministerio de Cultura anuncia hoy a las 13:00 qué ciudad española será Capital Europea de la Cultura en 2031. Las candidatas son Cáceres, Granada, Las Palmas de Gran Canaria y Oviedo; elige un comité de diez expertos.",
+      "claro": "La ciudad elegida organiza un año de actividades culturales con apoyo europeo. Sería la quinta vez que una ciudad española tiene este título.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/02/temas-del-dia-de-efe-espana-del-jueves-3-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "cultura"
+      ],
+      "ccaa": [
+       "extremadura",
+       "andalucia",
+       "canarias",
+       "asturias"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "Vox quiere cerrar en diciembre un acuerdo con el PP para formar Gobierno. Su secretario general, Ignacio Garriga, dice que primero hay que hablar de programa y después de cargos. Entre sus peticiones están bajar impuestos, reducir trámites y la llamada «prioridad nacional»: dar preferencia a los españoles en ayudas sociales y vivienda.",
+      "claro": "Todavía no han empezado las negociaciones formales. Vox no ha dicho si quiere entrar en el Gobierno o apoyarlo desde fuera, y Feijóo tampoco ha aclarado si gobernaría solo o con Vox.",
+      "src": "Europa Press (ElNacional.cat)",
+      "url": "https://www.elnacional.cat/es/politica/vox-se-fija-diciembre-cerrar-pacto-con-pp-situa-programa-por-delante-ministerios_1734935_102.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "vivienda"
+      ]
+     },
+     {
+      "txt": "El secretario general del PP, Miguel Tellado, cree que llegar a un acuerdo con Vox será «relativamente sencillo». Recuerda que ya han pactado gobiernos en cuatro comunidades autónomas y dice que los dos partidos coinciden en rechazar la inmigración ilegal.",
+      "claro": "Para que Feijóo sea elegido presidente en la primera votación necesita 176 votos. Según el recuento provisional, PP, Vox y UPN suman 186.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/02/tellado-augura-un-acuerdo-relativamente-sencillo-con-vox-para-formar-gobierno/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Francina Armengol ha aceptado presidir la gestora, la dirección provisional del PSOE, con Rebeca Torró como coordinadora. Se nombrará el sábado 5 en el Comité Federal. Según fuentes socialistas, la apoyan todas las federaciones.",
+      "claro": "La gestora dirigirá el PSOE hasta que un congreso extraordinario elija nuevo secretario general. Tiene 90 días desde que se constituya para convocarlo, aunque puede alargarse. Armengol sigue presidiendo el Congreso hasta el 23 de diciembre.",
+      "src": "El Español",
+      "url": "https://www.elespanol.com/espana/politica/20261202/armengol-acepta-presidir-comision-gestora-psoe-elija-nuevo-secretario-general-partido/1003744481754_0.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Andalucía: desde mañana viernes a las 10:00 se pueden pedir ayudas para reparar la estructura de edificios de viviendas dañados por los terremotos de agosto en la provincia de Granada. Hay 8 millones de euros y el plazo es de cuatro meses.",
+      "claro": "Son para edificios de pisos y casas unifamiliares. Se conceden por orden de llegada mientras quede dinero, sin competir entre solicitudes. El dinero sale del Plan Estatal de Vivienda.",
+      "src": "BOJA, Orden de 1 de diciembre de 2026",
+      "url": "https://www.juntadeandalucia.es/boja/2026/223401/BOJA26-223401-00002-16113-01_00347338.pdf",
+      "tipo": "oficial",
+      "temas": [
+       "vivienda"
+      ],
+      "ccaa": [
+       "andalucia"
+      ]
+     },
+     {
+      "txt": "Galicia: la conselleira de Vivienda anunció en el Parlamento que, desde el 1 de enero de 2027, todos los pisos de cualquier administración que se alquilen en Galicia serán viviendas protegidas, con precio limitado y adjudicadas a través del registro de demandantes.",
+      "claro": "Afecta, por ejemplo, a unos 2.400 pisos que eran de la Sareb y a los de Casa 47, la empresa pública estatal de vivienda. La Xunta dice que algunos pisos de la Sareb se ofrecían por encima del precio de mercado.",
+      "src": "El Español (Quincemil)",
+      "url": "https://www.elespanol.com/quincemil/economia/inmobiliario/20261202/xunta-obligara-todas-viviendas-administraciones-publicas-alquiler-protegidas/1003744481170_0.html",
+      "tipo": "prensa",
+      "temas": [
+       "vivienda"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Madrid: la empresa municipal de vivienda (EMVS) sorteará 88 pisos de alquiler asequible en el Ecobarrio de Puente de Vallecas. Con ellos termina un barrio de 12 promociones y 1.200 viviendas de alquiler.",
+      "claro": "Quien viva en ellos no pagará más del 30% de los ingresos de su hogar. Para entrar en el sorteo hay que ganar como mucho 3,5 veces el IPREM; la EMVS da el ejemplo de una pareja con dos hijos que gana unos 44.000 euros brutos al año. Aún no hay fecha del sorteo.",
+      "src": "Qué!",
+      "url": "https://www.que.es/2026/12/02/alquiler-asequible-madrid-vallecas/",
+      "tipo": "prensa",
+      "temas": [
+       "vivienda"
+      ],
+      "ccaa": [
+       "madrid"
+      ]
+     },
+     {
+      "txt": "Aragón: el Gobierno aragonés aprueba un decreto-ley para dar ayudas directas a las empresas de autobuses interurbanos que pierden dinero con las concesiones antiguas, hasta que funcione el nuevo mapa de líneas.",
+      "claro": "Sirve para que sigan funcionando las líneas de autobús entre pueblos y ciudades. Un decreto-ley se aplica ya, pero las Cortes de Aragón tienen que convalidarlo.",
+      "src": "Boletín Oficial de Aragón, Decreto-ley 4/2026",
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477725930404",
+      "tipo": "oficial",
+      "temas": [
+       "transporte"
+      ],
+      "ccaa": [
+       "aragon"
+      ]
+     },
+     {
+      "txt": "Extremadura: desde hoy está prohibido criar gallinas y otras aves de corral al aire libre en 99 municipios, 44 de Cáceres y 55 de Badajoz, por el riesgo de gripe aviar. Tampoco puede haber aves en ferias ni exhibiciones.",
+      "claro": "Son medidas del Ministerio de Agricultura para evitar el contagio con aves salvajes durante la migración. Si no es posible tenerlas a cubierto, hay que usar redes.",
+      "src": "elDiario.es",
+      "url": "https://www.eldiario.es/extremadura/sociedad/prohiben-criar-aves-corral-aire-libre-99-municipios-extremadura-avance-gripe-aviar_1_13710428.html",
+      "tipo": "prensa",
+      "temas": [
+       "medioambiente"
+      ],
+      "ccaa": [
+       "extremadura"
+      ]
+     },
+     {
+      "txt": "Navarra: el BOE publica el decreto foral que adapta el IVA y el impuesto sobre la producción de electricidad en Navarra a los cambios aprobados por el Estado.",
+      "claro": "Navarra recauda sus propios impuestos, pero el IVA tiene que ser igual que en el resto de España.",
+      "src": "BOE, Decreto Foral Legislativo 3/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25362",
+      "tipo": "oficial",
+      "temas": [
+       "impuestos"
+      ],
+      "ccaa": [
+       "navarra"
+      ]
+     },
+     {
+      "txt": "Baleares: el BOE publica dos leyes baleares de noviembre: una cambia la ley de capitalidad de Palma y otra regula el régimen económico del matrimonio.",
+      "claro": "Baleares tiene derecho civil propio. La segunda ley regula cómo se reparten y se administran los bienes de las parejas casadas.",
+      "src": "BOE, Leyes 5/2026 y 6/2026 de las Illes Balears",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25364",
+      "tipo": "oficial",
+      "temas": [
+       "justicia"
+      ],
+      "ccaa": [
+       "baleares"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "Navarra: el Parlamento rechazó las enmiendas a la totalidad y estudia ahora los cambios a sus presupuestos de 2027, de 7.284,8 millones de euros (un 8,1% más). La votación final está prevista el 17 de diciembre.",
+      "claro": "Los apoyan los partidos del Gobierno navarro (PSN, Geroa Bai y Contigo-Zurekin) y EH Bildu, que pactó con el Gobierno.",
+      "src": "Navarra Información y Pamplona Actual",
+      "url": "https://www.navarrainformacion.es/2026/11/19/rechazadas-las-enmiendas-a-la-totalidad-de-upn-ppn-y-grupo-mixto-al-proyecto-de-presupuestos-generales-de-navarra-para-2027/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "navarra"
+      ]
+     },
+     {
+      "txt": "Extremadura: los presupuestos de 2027 siguen su tramitación en la Asamblea, con la aprobación final prevista el 23 de diciembre.",
+      "claro": "PP y Vox, que suman mayoría absoluta, rechazaron en octubre las enmiendas a la totalidad de PSOE y Unidas por Extremadura.",
+      "src": "Región Digital y Demócrata",
+      "url": "https://www.regiondigital.com/noticias/portada/437016-los-presupuestos-de-extremadura-para-2027-se-aprobaran-el-23-de-diciembre.html",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "extremadura"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "Euronews dice que el informe de la UCO también menciona al ministro Félix Bolaños, a partir de una grabación. Otros medios que han contado el informe no lo recogen.",
+      "claro": "No hemos podido confirmarlo en una segunda fuente, así que no lo damos como hecho.",
+      "src": "Euronews",
+      "url": "https://es.euronews.com/2026/12/02/sanchez-rechaza-el-informe-que-apunta-a-su-implicacion-en-la-trama-leire",
+      "tipo": "prensa",
+      "temas": [
+       "justicia"
+      ]
+     },
+     {
+      "txt": "Algunos medios relacionan la dimisión de Tezanos con que el PP había avisado de que lo cesaría en cuanto gobernara. El comunicado del CIS no da motivos.",
+      "claro": "No consta una explicación oficial de por qué dimite ahora.",
+      "src": "El Español",
+      "url": "https://www.elespanol.com/espana/politica/20261202/jose-felix-tezanos-dimite-presidente-cis-advertir-pp-primera-decision-gobierno-despedirle/1003744480575_0.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-02",
   "titular": "El paro de noviembre es el más bajo para ese mes desde 2007, pero hay más jóvenes parados que hace un año. El PSOE elegirá el sábado una dirección provisional.",
   "resumen": [

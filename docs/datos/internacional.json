@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
@@ -70,6 +70,18 @@
  ],
  "noticias": [
   {
+   "id": "naufragio-mauritania",
+   "fecha": "2026-12-02",
+   "region": "África occidental",
+   "tema": "migracion",
+   "titular": "224 personas dadas por muertas en el naufragio de un cayuco rumbo a Canarias",
+   "txt": "El cayuco salió de Bargny (Senegal) con 395 personas a bordo y llegó a Nuadibú (Mauritania). Solo se rescató a 171. Las autoridades locales de Bargny dan por muertas al resto, 224 personas. Según la Organización Internacional para las Migraciones (OIM), se quedaron sin agua ni comida seis días después de salir.",
+   "claro": "Es la ruta por la que llegan los cayucos a Canarias. Según la OIM, entre enero y el 16 de noviembre hubo al menos 13 naufragios y más de 870 muertos o desaparecidos en esta ruta. Según el Gobierno canario, en noviembre llegaron a las islas 15.581 personas en 163 embarcaciones.",
+   "src": "EFE (Diario de Avisos)",
+   "url": "https://diariodeavisos.elespanol.com/2026/12/naufragio-cayuco-canarias-migrantes-desaparecidos/",
+   "tipo": "prensa"
+  },
+  {
    "id": "ormuz-minas",
    "fecha": "2026-12-01",
    "region": "Oriente Medio",
@@ -91,18 +103,6 @@
    "claro": "La UE intenta reducir lo que Rusia gana vendiendo petróleo. España participa con barcos y militares en esta misión europea. Francia y Reino Unido organizan el viernes una reunión para coordinar los próximos pasos.",
    "src": "Infobae",
    "url": "https://www.infobae.com/espana/2026/12/02/la-armada-espanola-aborda-a-un-petrolero-de-la-flota-fantasma-rusa-en-la-primera-operacion-de-la-mision-europea-contra-los-buques-del-kremlin-sin-bandera/",
-   "tipo": "prensa"
-  },
-  {
-   "id": "naufragio-mauritania",
-   "fecha": "2026-12-01",
-   "region": "África occidental",
-   "tema": "migracion",
-   "titular": "Al menos un centenar de muertos en un naufragio rumbo a Canarias",
-   "txt": "Un cayuco que había salido de Senegal hacia Canarias naufragó cerca de Nuadibú (Mauritania). Según Reuters, viajaban unas 300 personas, unas 160 sobrevivieron y hay al menos un centenar de muertos. Las cifras son provisionales y varían según la fuente.",
-   "claro": "Es la ruta por la que llegan los cayucos a Canarias. Según el Gobierno canario, en noviembre llegaron a las islas 15.581 personas en 163 embarcaciones.",
-   "src": "Reuters y AP, vía Canarias en Pleno",
-   "url": "https://www.canariasenpleno.com/naufragio-frente-mauritania/",
    "tipo": "prensa"
   },
   {
