@@ -1,16 +1,98 @@
 {
- "fecha": "2026-12-02",
- "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261202",
+ "fecha": "2026-12-03",
+ "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261203",
  "formato": "json",
- "total_items": 162,
- "seccion_I": [],
+ "total_items": 225,
+ "seccion_I": [
+  {
+   "id": "BOE-A-2026-25356",
+   "titulo": "Acuerdo de 25 de noviembre de 2026, del Pleno del Consejo General del Poder Judicial, sobre adaptación del derecho a la reducción de jornada de los miembros de la Carrera Judicial, como consecuencia de las modificaciones introducidas al artículo 49, letra e) del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "CONSEJO GENERAL DEL PODER JUDICIAL",
+   "epigrafe": "Carrera Judicial. Jornada y horarios de trabajo",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25356.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25356"
+  },
+  {
+   "id": "BOE-A-2026-25357",
+   "titulo": "Entrada en vigor del Acuerdo de cooperación científica entre el Reino de España y los Estados Unidos de América sobre la estación de seguimiento de la NASA, hecho en Madrid el 10 de junio de 2024.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+   "epigrafe": "Tratados internacionales",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25357.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25357"
+  },
+  {
+   "id": "BOE-A-2026-25358",
+   "titulo": "Orden HAC/1300/2026, de 24 de noviembre, por la que se modifica la Orden HAP/2662/2012, de 13 de diciembre, por la que se aprueba el modelo 696 de autoliquidación, y el modelo 695 de solicitud de devolución, de la tasa por ejercicio de la potestad jurisdiccional en los órdenes civil, contencioso-administrativo y social y se determinan el lugar, forma, plazos y los procedimientos de presentación.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE HACIENDA",
+   "epigrafe": "Impuestos",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25358.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25358"
+  },
+  {
+   "id": "BOE-A-2026-25359",
+   "titulo": "Resolución de 21 de noviembre de 2026, de la Secretaría General de Financiación Autonómica y Local, por la que se regula el procedimiento para la compensación de los beneficios fiscales en el Impuesto sobre Bienes Inmuebles y en el Impuesto sobre Actividades Económicas establecidos en el artículo 11 del Real Decreto-ley 33/2026, de 10 de noviembre.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE HACIENDA",
+   "epigrafe": "Procedimientos administrativos. Compensación de beneficios fiscales",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25359.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25359"
+  },
+  {
+   "id": "BOE-A-2026-25360",
+   "titulo": "Resolución de 30 de noviembre de 2026, de la Dirección General de Aviación Civil, por la que se publica el Acuerdo del Consejo de Ministros de 24 de noviembre de 2026, por el que se aprueba la declaración de obligaciones de servicio público en las rutas aéreas El Hierro-La Gomera, El Hierro-La Palma y La Gomera-La Palma.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+   "epigrafe": "Rutas aéreas",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25360.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25360"
+  },
+  {
+   "id": "BOE-A-2026-25361",
+   "titulo": "Corrección de errores de la Ley 8/2026, de 23 de junio, de Ordenación del Transporte Marítimo de Cantabria.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD AUTÓNOMA DE CANTABRIA",
+   "epigrafe": "Transporte marítimo",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25361.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25361"
+  },
+  {
+   "id": "BOE-A-2026-25362",
+   "titulo": "Decreto Foral Legislativo 3/2026, de 18 de noviembre, de Armonización Tributaria, por el que se modifica el Impuesto sobre el Valor Añadido y el Impuesto sobre el Valor de la Producción de la Energía Eléctrica.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD FORAL DE NAVARRA",
+   "epigrafe": "Impuestos",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25362.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25362"
+  },
+  {
+   "id": "BOE-A-2026-25363",
+   "titulo": "Ley 5/2026, de 13 de noviembre, de modificación de la Ley 23/2006, de 20 de diciembre, de capitalidad de Palma.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS",
+   "epigrafe": "Capitalidad",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25363.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25363"
+  },
+  {
+   "id": "BOE-A-2026-25364",
+   "titulo": "Ley 6/2026, de 13 de noviembre, del régimen patrimonial del matrimonio.",
+   "seccion": "I. Disposiciones generales",
+   "departamento": "COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS",
+   "epigrafe": "Régimen patrimonial del matrimonio",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25364.pdf",
+   "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25364"
+  }
+ ],
  "secciones": [
+  "I. Disposiciones generales",
   "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
   "II. Autoridades y personal. - B. Oposiciones y concursos",
   "III. Otras disposiciones",
   "V. Anuncios. - A. Contratación del Sector Público",
-  "V. Anuncios. - B. Otros anuncios oficiales",
-  "V. Anuncios. - C. Anuncios particulares"
+  "V. Anuncios. - B. Otros anuncios oficiales"
  ],
- "generado": "2026-12-02T11:09+01:00"
+ "generado": "2026-12-03T08:35+01:00"
 }
