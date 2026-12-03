@@ -52,7 +52,11 @@
       "url": "https://www.eldiario.es/politica/fiscalia-pide-imputacion-secretaria-seguridad-entrada-masiva-migrantes-ceuta_1_13711552.html",
       "tipo": "prensa",
       "temas": [
-       "justicia"
+       "justicia",
+       "migracion"
+      ],
+      "ccaa": [
+       "ceuta"
       ]
      },
      {
@@ -669,7 +673,9 @@
       ],
       "ccaa": [
        "canarias",
-       "baleares"
+       "baleares",
+       "ceuta",
+       "melilla"
       ]
      },
      {

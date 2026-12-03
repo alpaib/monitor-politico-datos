@@ -5,7 +5,7 @@ grafico(g, variante) devuelve el HTML del gráfico. g es portada.grafico del spe
   {"tipo": "mapa", "ccaa": "galicia"}
   {"tipo": "cifra", "valor": "20", "unidad": "céntimos por litro", "texto": "Rebaja hasta el 31 de diciembre"}
 """
-import html, json, math, pathlib
+import html, json, math, pathlib, re
 
 AQUI = pathlib.Path(__file__).resolve().parent
 MAPA = json.load(open(AQUI.parent.parent / "docs" / "mapa-ccaa.json"))
@@ -85,6 +85,12 @@ def mapa(g, p):
         fill = p["hi"] if k == g["ccaa"] else p["base"]
         paths.append(f'<path d="{d}" fill="{fill}" stroke="{p["borde"]}" stroke-width="2.5" stroke-linejoin="round"/>')
     caja = f'<rect x="{rx}" y="{ry}" width="{rw}" height="{rh}" fill="none" stroke="{p["txt"]}" stroke-width="2" stroke-dasharray="6 6" opacity=".5"/>'
+    if g["ccaa"] in ("ceuta", "melilla"):
+        # son demasiado pequeñas para verse: se marcan con un punto grande
+        n = [float(x) for x in re.findall(r"-?\d+(?:\.\d+)?", MAPA["regiones"][g["ccaa"]])]
+        cx = (min(n[0::2]) + max(n[0::2])) / 2
+        cy = (min(n[1::2]) + max(n[1::2])) / 2
+        paths.append(f'<circle cx="{cx}" cy="{cy}" r="26" fill="{p["hi"]}" stroke="{p["txt"]}" stroke-width="4"/>')
     return (f'<div class="graf mapa"><svg viewBox="{vx} {vy} {vw} {vh}" preserveAspectRatio="xMinYMax meet" role="img" '
             f'aria-label="Mapa de España con {e(g["ccaa"])} destacada">{"".join(paths)}{caja}</svg></div>')
 

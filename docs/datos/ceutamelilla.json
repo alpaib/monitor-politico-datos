@@ -1,0 +1,147 @@
+{
+  "actualizado": "2026-12-03",
+  "intro": "Las dos ciudades autónomas del norte de África. Su frontera con Marruecos es la única frontera terrestre de la Unión Europea en ese continente: aquí se juntan la migración, la relación con Marruecos, la convivencia entre culturas y una política local propia.",
+  "claves": [
+    {
+      "id": "que-son",
+      "t": "Qué son",
+      "txt": "Ceuta y Melilla son ciudades autónomas desde 1995, cada una con su Estatuto. Tienen gobierno propio y una Asamblea de 25 miembros, que además son concejales: funcionan a la vez como comunidad y como ayuntamiento. A diferencia de las comunidades autónomas, su Asamblea no puede aprobar leyes; puede pedírselas al Gobierno o al Congreso. El Estatuto de Ceuta pone entre sus objetivos promover el respeto a la pluralidad cultural de su población.",
+      "fuentes": [
+        {
+          "t": "Estatuto de Autonomía de Ceuta (BOE)",
+          "url": "https://www.boe.es/eli/es/lo/1995/03/13/1"
+        },
+        {
+          "t": "Estatuto de Autonomía de Melilla (BOE)",
+          "url": "https://www.boe.es/eli/es/lo/1995/03/13/2"
+        },
+        {
+          "t": "Instituto de Derecho Público: las ciudades autónomas",
+          "url": "https://idpbarcelona.net/docs/public/iccaa/1997/ceutaymelilla_1997.pdf"
+        }
+      ]
+    },
+    {
+      "id": "frontera",
+      "t": "Una frontera con reglas propias",
+      "txt": "Las dos ciudades forman parte de la Unión Europea, pero no de su territorio aduanero: allí no se paga IVA, sino un impuesto propio, el IPSI. Además hay un doble control: el de la frontera con Marruecos y otro al salir hacia la Península, por mar o por aire, donde nadie embarca sin identificarse ante la Policía.",
+      "fuentes": [
+        {
+          "t": "Agencia Tributaria: Ceuta y Melilla",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/aduanas/islas-canarias-ciudades-ceuta-melilla/ceuta-melilla.html"
+        },
+        {
+          "t": "Ministerio de Asuntos Exteriores",
+          "url": "https://exteriores.gob.es/es/Comunicacion/Exteriores-Explica/Paginas/2026_Articulos/Entrar-irregularmente-en-Ceuta-o-Melilla-no-permite-permanecer-en-Espana-ni-llegar-a-Europa.aspx"
+        }
+      ]
+    },
+    {
+      "id": "julio-2026",
+      "t": "La entrada masiva de julio de 2026",
+      "txt": "Desde el 30 de julio de 2026 entraron en Ceuta desde Marruecos decenas de miles de personas, sobre todo jóvenes y muchas a nado por el espigón del Tarajal. El Gobierno elevó la cifra a 80.000 y dijo que la mayoría volvió en uno o dos días. Murieron decenas de personas, la mayoría ahogadas: el Gobierno de Ceuta llegó a contar 88, y Marruecos, 11 en su territorio. En septiembre seguían en la ciudad unas 13.000 personas, 2.100 de ellas menores.",
+      "fuentes": [
+        {
+          "t": "Euronews: el Gobierno eleva la cifra a 80.000",
+          "url": "https://es.euronews.com/my-europe/2026/08/10/el-gobierno-eleva-a-80000-los-inmigrantes-que-llegaron-a-ceuta-durante-la-entrada-masiva-d"
+        },
+        {
+          "t": "Última Hora: el Gobierno de Ceuta cuenta 88 muertos",
+          "url": "https://www.ultimahora.es/noticias/nacional/2026/08/03/2682265/gobierno-ceuta-eleva-numero-fallecidos-durante-entrada-masiva.html"
+        },
+        {
+          "t": "Euronews: balance de Marruecos",
+          "url": "https://es.euronews.com/2026/08/03/marruecos-confirma-11-fallecidos-en-su-primer-balance-oficial-tras-la-crisis-de-ceuta"
+        },
+        {
+          "t": "Euronews: 2.100 menores siguen en Ceuta",
+          "url": "https://es.euronews.com/2026/09/12/2100-inmigrantes-menores-y-practicamente-11000-adultos-siguen-en-ceuta"
+        }
+      ]
+    },
+    {
+      "id": "devoluciones",
+      "t": "Las «devoluciones en caliente» y el mar",
+      "txt": "La Ley de Extranjería permite devolver a Marruecos en el momento a quien intenta cruzar las vallas de Ceuta o Melilla: es el rechazo en frontera. El 29 de junio de 2026 el Tribunal Supremo dijo que no se puede aplicar a quien es interceptado en el mar mientras intenta entrar a nado. Después, el Gobierno instaló una barrera flotante de 500 metros en el Tarajal, y el PP propuso cambiar la ley para permitir esas devoluciones también en el mar.",
+      "fuentes": [
+        {
+          "t": "Tribunal Supremo (vía Legal Today)",
+          "url": "https://www.legaltoday.com/portada-2/portada-1/el-tribunal-supremo-confirma-que-la-ley-no-permite-las-devoluciones-en-caliente-de-los-migrantes-que-pretenden-entrar-a-nado-en-ceuta-y-melilla-2026-07-10/"
+        },
+        {
+          "t": "Ministerio de Asuntos Exteriores",
+          "url": "https://exteriores.gob.es/es/Comunicacion/Exteriores-Explica/Paginas/2026_Articulos/Entrar-irregularmente-en-Ceuta-o-Melilla-no-permite-permanecer-en-Espana-ni-llegar-a-Europa.aspx"
+        },
+        {
+          "t": "Vozpópuli: la propuesta del PP",
+          "url": "https://www.vozpopuli.com/tribunales/esta-es-la-sentencia-que-ha-desatado-el-asalto-a-ceuta-de-miles-de-inmigrantes-por-mar.html"
+        }
+      ]
+    },
+    {
+      "id": "menores",
+      "t": "Menores que llegan solos",
+      "txt": "Los menores migrantes que llegan sin familia quedan bajo la tutela de la ciudad. Desde 2025, la Ley de Extranjería prevé trasladarlos a otras comunidades cuando un territorio está en «contingencia migratoria», es decir, tiene muchos más menores de los que puede atender, como ha pasado en Canarias, Ceuta y Melilla. Hasta marzo de 2026 se trasladaron 437 desde Ceuta, y el Gobierno decidió mantener el sistema. Tras la entrada de julio, en Ceuta había unos 2.100 menores, según el Ministerio de Juventud e Infancia.",
+      "fuentes": [
+        {
+          "t": "Ministerio de Política Territorial: balance de traslados",
+          "url": "https://mptmd.gob.es/content/dam/mpt/prensa/notas_de_prensa/notas/2026/02/20260225_NP_CEUTA.pdf"
+        },
+        {
+          "t": "La Moncloa: se mantiene la reubicación de menores",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/politica-territorial-memoria-democratica/paginas/2026/190326-reubicacion-menores-migrantes-no-acompanado.aspx"
+        },
+        {
+          "t": "El Faro de Ceuta: 437 menores trasladados",
+          "url": "https://elfarodeceuta.es/traslados-menores-peninsula-mantendran-legislatura/"
+        },
+        {
+          "t": "Euronews: 2.100 menores siguen en Ceuta",
+          "url": "https://es.euronews.com/2026/09/12/2100-inmigrantes-menores-y-practicamente-11000-adultos-siguen-en-ceuta"
+        }
+      ]
+    },
+    {
+      "id": "marruecos",
+      "t": "Marruecos y las aduanas",
+      "txt": "Marruecos reclama Ceuta y Melilla desde su independencia, en 1956. En agosto de 2026 volvió a hacerlo y el Gobierno español rechazó negociar su soberanía. En 2018 Marruecos cerró la aduana comercial de Melilla, y Ceuta nunca tuvo una. Desde 2025 funcionan aduanas comerciales en las dos, pero con poco tráfico: en Ceuta, sobre todo camiones de arena y grava para la construcción.",
+      "fuentes": [
+        {
+          "t": "Euronews: España rechaza negociar la soberanía",
+          "url": "https://es.euronews.com/2026/08/22/gobierno-rechaza-propuesta-marruecos-comision-dialogo-ceuta-melilla"
+        },
+        {
+          "t": "Ara: Marruecos y su reclamación",
+          "url": "https://es.ara.cat/politica/marruecos-recupera-reivindicacion-ceuta-melilla_1_5829269.html"
+        },
+        {
+          "t": "El Faro de Ceuta: las aduanas comerciales",
+          "url": "https://elfarodeceuta.es/espana-marruecos-preparan-tercera-salida-aduana-comercial/"
+        },
+        {
+          "t": "eAduana: el tráfico por la aduana de Ceuta",
+          "url": "https://www.eaduana.com/articulos/aduana-comercial-entre-ceuta-y-marruecos-importacion-de-aridos-debate-empresarial-y"
+        }
+      ]
+    },
+    {
+      "id": "politica",
+      "t": "Quién hay en sus asambleas",
+      "txt": "En las dos gobierna el PP. Además de PP, PSOE y Vox, hay partidos locales: en Ceuta, MDyC y Ceuta Ya!; en Melilla, Coalición por Melilla (CpM) y Somos Melilla. CpM nació en 1995 de una escisión del PSOE local, gobernó Melilla de 2019 a 2023 con el PSOE y es hoy la segunda fuerza. Las próximas elecciones a las dos asambleas son en mayo de 2027.",
+      "fuentes": [
+        {
+          "t": "El Independiente: el origen de CpM",
+          "url": "https://www.elindependiente.com/politica/2019/04/28/coalicion-por-melilla-primer-partido-musulman-congreso-diputados-mustafa-aberchan/amp/"
+        },
+        {
+          "t": "El Independiente: el Gobierno de 2019 en Melilla",
+          "url": "https://www.elindependiente.com/politica/2019/06/15/enfado-imbroda-al-perder-melilla-llama-traidor-sin-verguenza-sucesor/amp/"
+        },
+        {
+          "t": "Vozpópuli: resultados de 2023",
+          "url": "https://www.vozpopuli.com/espana/elecciones-municipales-2023/28-m-elecciones-resultados-ceuta-melilla.html"
+        }
+      ]
+    }
+  ]
+}

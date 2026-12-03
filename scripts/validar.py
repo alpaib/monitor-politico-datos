@@ -17,10 +17,11 @@ SECCIONES = ["Gobierno de España", "Congreso y Senado", "Comunidades autónomas
 ESTADOS = {"aprobado", "proyecto", "elaboracion", "prorroga", "rechazado", "sincomprobar"}
 TERRITORIOS = ["estado", "andalucia", "aragon", "asturias", "baleares", "canarias",
                "cantabria", "castillalamancha", "castillayleon", "cataluna", "valenciana",
-               "extremadura", "galicia", "madrid", "murcia", "navarra", "paisvasco", "larioja"]
+               "extremadura", "galicia", "madrid", "murcia", "navarra", "paisvasco", "larioja",
+               "ceuta", "melilla"]
 GRUPOS = {"Instituciones", "Normas", "Dinero público", "Elecciones y gobierno", "Economía y mundo"}
 TEMAS = {"vivienda", "trabajo", "impuestos", "pensiones", "salud", "educacion", "cultura", "igualdad",
-         "medioambiente", "energia", "transporte", "justicia", "dinero", "instituciones"}
+         "medioambiente", "energia", "transporte", "justicia", "dinero", "instituciones", "migracion"}
 CCAA = set(TERRITORIOS) - {"estado"}
 
 errores, avisos = [], []
@@ -236,7 +237,7 @@ def validar_gobiernos(g):
             err(f"gobiernos.partidos[{k}]: color #rrggbb")
         texto(v.get("n"), f"gobiernos.partidos[{k}].n")
     ids = [c.get("id") for c in g.get("ccaa", [])]
-    if sorted(ids) != sorted(list(CCAA) + ["ceuta", "melilla"]):
+    if sorted(ids) != sorted(CCAA):
         err("gobiernos: deben estar las 17 comunidades más Ceuta y Melilla, una vez cada una")
     for c in g.get("ccaa", []):
         d = f"gobiernos[{c.get('id')}]"
@@ -531,6 +532,30 @@ def validar_blog(d):
         err("blog: hay fechas repetidas (una entrada por día)")
 
 
+def validar_ceutamelilla(d):
+    if not FECHA.match(d.get("actualizado", "")):
+        err("ceutamelilla.actualizado: formato AAAA-MM-DD")
+    texto(d.get("intro"), "ceutamelilla.intro")
+    vistos = set()
+    claves = d.get("claves", [])
+    if not claves:
+        err("ceutamelilla: faltan las claves")
+    for i, k in enumerate(claves):
+        dn = f"ceutamelilla.claves[{k.get('id') or i}]"
+        if not k.get("id") or k["id"] in vistos:
+            err(f"{dn}: id vacío o repetido")
+        vistos.add(k.get("id"))
+        texto(k.get("t"), dn + ".t")
+        texto(k.get("txt"), dn + ".txt")
+        if len((k.get("txt") or "").split()) > 110:
+            aviso(f"{dn}: más de 110 palabras; acórtalo")
+        if not k.get("fuentes"):
+            err(f"{dn}: necesita al menos una fuente")
+        for f in k.get("fuentes", []):
+            texto(f.get("t"), dn + ".fuentes.t")
+            url_ok(f.get("url"), dn + ".fuentes.url")
+
+
 def guardar(nombre, datos, por_linea=True):
     p = DATOS / f"{nombre}.json"
     if por_linea:
@@ -563,6 +588,8 @@ def main():
             validar_economia(cargar("economia"))
         if (DATOS / "blog.json").exists():
             validar_blog(cargar("blog"))
+        if (DATOS / "ceutamelilla.json").exists():
+            validar_ceutamelilla(cargar("ceutamelilla"))
     for a in avisos:
         print("AVISO:", a)
     for e in errores:

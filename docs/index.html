@@ -172,6 +172,9 @@ p{margin:0}
 .mapa .r{fill:var(--vacioMapa)}
 .mapa .r.con{fill:var(--tqv)}
 .mapa .r.sel{fill:var(--anv)}
+.mapa .r.punto{stroke:var(--ink);stroke-width:2}
+.mapa .pt-lab{font-size:26px;font-weight:600;fill:var(--ink);pointer-events:none}
+.mapa-mia .pt-lab{display:none}
 .mapa .ciudad{fill:var(--vacioMapa);cursor:default}
 .mapa .inset{fill:none;stroke:var(--mute);stroke-width:1.5;stroke-dasharray:5 5}
 .mapa-ley{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--mute);margin:6px 0 10px}
@@ -497,6 +500,12 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 .ind .f{font-size:13px;color:var(--mute);margin-top:auto;padding-top:6px}
 .ind .f a{color:inherit}
 .int-lista{margin-top:8px;max-width:900px}
+.cm-claves .card h3{font-size:18px}
+.cm-claves .card .fuente{font-size:14px;color:var(--mute);margin-top:10px}
+.cm-gob{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.cm-gob .card h3{font-size:20px}
+.cm-gob .card p{margin-top:8px}
+.cm-mas{margin-top:14px}
 .int-lista .etq{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14px;color:var(--mute)}
 .int-lista h3{font-size:19px;line-height:1.35;margin:6px 0}
 .cadenas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px;max-width:1100px}
@@ -570,7 +579,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 .portada-in{grid-template-columns:minmax(0,1fr)}
 .hoy{grid-template-columns:minmax(0,1fr);grid-template-areas:"lista" "mia" "prox";gap:28px}
 .rail{display:contents}.h-mia{grid-area:mia}.h-prox{grid-area:prox}
-.dos,.hc-zona,.gcols,.pres-zona,.gob-zona,.vxd{grid-template-columns:minmax(0,1fr)}
+.dos,.hc-zona,.gcols,.pres-zona,.gob-zona,.vxd,.cm-gob{grid-template-columns:minmax(0,1fr)}
 .vxf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.vxf label:first-child{grid-column:1/-1}
 .vxd{padding:4px 12px 14px}
 .pgrid,.guia{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -640,7 +649,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <h2>Tu comunidad</h2>
 <p class="ayuda">Tócala en el mapa o elígela en la lista. Se guarda en este navegador.</p>
 <div id="mapa-mia"></div>
-<label for="cc" class="mute" style="font-size:14px;display:block;margin-bottom:6px">Comunidad</label>
+<label for="cc" class="mute" style="font-size:14px;display:block;margin-bottom:6px">Comunidad o ciudad autónoma</label>
 <select id="cc"></select>
 <div class="mia-out" id="ccout"></div>
 </div>
@@ -728,6 +737,17 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 </div>
 </section>
 
+<section class="vista" id="v-ceuta-melilla" data-titulo="Ceuta y Melilla" hidden>
+<div class="wrap">
+<div class="cabeza-sec" id="cab-cm"></div>
+<div class="auto blk lectura"><p class="intro" id="cm-intro"></p></div>
+<div class="bloque"><h2>Lo último</h2><div class="int-lista" id="cm-lista"></div></div>
+<div class="bloque"><h2>Claves para entenderlo</h2><div class="cards cm-claves" id="cm-claves"></div></div>
+<div class="bloque"><h2>Quién gobierna</h2><div class="cm-gob" id="cm-gob"></div></div>
+<p class="nota-pie" id="cm-nota"></p>
+</div>
+</section>
+
 <section class="vista" id="v-gobiernos" data-titulo="Gobiernos" hidden>
 <div class="wrap">
 <div class="cabeza-sec" id="cab-gob"></div>
@@ -806,19 +826,19 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 (async()=>{
 /* los datos viven en docs/datos/*.json; la tarea diaria solo edita esos archivos */
 const get=(n,ruta)=>fetch(ruta||`datos/${n}.json`,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(n);return r.json()});
-let BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO,PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP,BALANCE,INTER,BLOG=null;
+let BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO,PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP,BALANCE,INTER,BLOG,CM=null;
 try{
 [BARRIDOS,PRESUPUESTOS,FECHAS,GLOSARIO]=await Promise.all(["barridos","presupuestos","fechas","glosario"].map(n=>get(n)));
-[PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP,BALANCE,INTER,BLOG]=await Promise.all([get("pendientes").catch(()=>null),get("congreso").catch(()=>null),get("mapa","mapa-ccaa.json").catch(()=>null),get("gobiernos").catch(()=>null),get("bulos").catch(()=>null),get("mapap","mapa-provincias.json").catch(()=>null),get("balance").catch(()=>null),get("internacional").catch(()=>null),get("blog").catch(()=>null)]);
+[PENDIENTES,CONGRESO,MAPA,GOBIERNOS,BULOS,MAPAP,BALANCE,INTER,BLOG,CM]=await Promise.all([get("pendientes").catch(()=>null),get("congreso").catch(()=>null),get("mapa","mapa-ccaa.json").catch(()=>null),get("gobiernos").catch(()=>null),get("bulos").catch(()=>null),get("mapap","mapa-provincias.json").catch(()=>null),get("balance").catch(()=>null),get("internacional").catch(()=>null),get("blog").catch(()=>null),get("ceutamelilla").catch(()=>null)]);
 }catch(e){document.getElementById("pcab").innerHTML='<h1 class="titular">No se han podido cargar los datos</h1><p class="intro">Comprueba la conexión y recarga la página.</p>';return}
 PENDIENTES=Array.isArray(PENDIENTES)?PENDIENTES:[];CONGRESO=CONGRESO||{};
 
-const TEMAS={vivienda:"Vivienda",trabajo:"Trabajo y salarios",impuestos:"Impuestos",pensiones:"Pensiones",salud:"Salud y consumo",educacion:"Educación",cultura:"Cultura y deporte",igualdad:"Igualdad y derechos",medioambiente:"Medio ambiente",energia:"Energía",transporte:"Transporte",justicia:"Justicia y seguridad",dinero:"Dinero público",instituciones:"Elecciones e instituciones"};
-const CCAA={andalucia:"Andalucía",aragon:"Aragón",asturias:"Asturias",baleares:"Illes Balears",canarias:"Canarias",cantabria:"Cantabria",castillalamancha:"Castilla-La Mancha",castillayleon:"Castilla y León",cataluna:"Cataluña",valenciana:"Comunitat Valenciana",extremadura:"Extremadura",galicia:"Galicia",madrid:"Comunidad de Madrid",murcia:"Región de Murcia",navarra:"Navarra",paisvasco:"País Vasco",larioja:"La Rioja"};
+const TEMAS={vivienda:"Vivienda",trabajo:"Trabajo y salarios",impuestos:"Impuestos",pensiones:"Pensiones",salud:"Salud y consumo",educacion:"Educación",cultura:"Cultura y deporte",igualdad:"Igualdad y derechos",medioambiente:"Medio ambiente",energia:"Energía",transporte:"Transporte",justicia:"Justicia y seguridad",dinero:"Dinero público",instituciones:"Elecciones e instituciones",migracion:"Migración"};
+const CCAA={andalucia:"Andalucía",aragon:"Aragón",asturias:"Asturias",baleares:"Illes Balears",canarias:"Canarias",cantabria:"Cantabria",castillalamancha:"Castilla-La Mancha",castillayleon:"Castilla y León",cataluna:"Cataluña",valenciana:"Comunitat Valenciana",extremadura:"Extremadura",galicia:"Galicia",madrid:"Comunidad de Madrid",murcia:"Región de Murcia",navarra:"Navarra",paisvasco:"País Vasco",larioja:"La Rioja",ceuta:"Ceuta",melilla:"Melilla"};
 const ALIAS_CC={};
 Object.entries(CCAA).forEach(([k,v])=>ALIAS_CC[v.toLocaleLowerCase("es")]=k);
 [["baleares","baleares"],["islas baleares","baleares"],["c. valenciana","valenciana"],["comunidad valenciana","valenciana"],["madrid","madrid"],["murcia","murcia"],["euskadi","paisvasco"],["principado de asturias","asturias"],["comunidad foral de navarra","navarra"]].forEach(([a,k])=>ALIAS_CC[a]=k);
-const OFICIAL=/(^|\.)(boe\.es|congreso\.es|senado\.es|gob\.es|gva\.es|juntadeandalucia\.es|gobiernodecanarias\.org|comunidad\.madrid|bocm\.es|xunta\.gal|euskadi\.eus|gencat\.cat|jcyl\.es|jccm\.es|aragon\.es|asturias\.es|caib\.es|cantabria\.es|juntaex\.es|carm\.es|borm\.es|navarra\.es|larioja\.org|parlament\.cat|corts\.es|cortsvalencianes\.es|ccyl\.es|cortesclm\.es|cortesaragon\.es|asambleamadrid\.es|jgpa\.es|parcan\.es|parlamento[a-z-]*\.(es|gal|eus|org)|legebiltzarra\.eus|asambleaex\.es|asambleamurcia\.es|parlamentib\.es|inap\.es|ine\.es)$/;
+const OFICIAL=/(^|\.)(boe\.es|congreso\.es|senado\.es|gob\.es|gva\.es|juntadeandalucia\.es|gobiernodecanarias\.org|comunidad\.madrid|bocm\.es|xunta\.gal|euskadi\.eus|gencat\.cat|jcyl\.es|jccm\.es|aragon\.es|asturias\.es|caib\.es|cantabria\.es|juntaex\.es|carm\.es|borm\.es|navarra\.es|larioja\.org|parlament\.cat|corts\.es|cortsvalencianes\.es|ccyl\.es|cortesclm\.es|cortesaragon\.es|asambleamadrid\.es|jgpa\.es|parcan\.es|parlamento[a-z-]*\.(es|gal|eus|org)|legebiltzarra\.eus|asambleaex\.es|asambleamurcia\.es|parlamentib\.es|inap\.es|ine\.es|ceuta\.es|melilla\.es|bomemelilla\.es)$/;
 const EST={aprobado:["Aprobado","Aprobado","ok"],proyecto:["En debate","En debate en su parlamento","pr"],elaboracion:["En preparación","En preparación por su gobierno","el"],prorroga:["Prorrogado","Prorrogado: sigue el del año anterior","po"],rechazado:["Rechazado","Rechazado por su parlamento","re"],sincomprobar:["Sin comprobar","Todavía sin comprobar","sc"]};
 
 /* pictogramas propios (24×24): trazo añil y relleno turquesa */
@@ -852,12 +872,14 @@ escudo:'<path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6
 ue:'<circle cx="12" cy="12" r="9"/><g class="b"><circle cx="12" cy="6.6" r="1.1"/><circle cx="17.4" cy="12" r="1.1"/><circle cx="12" cy="17.4" r="1.1"/><circle cx="6.6" cy="12" r="1.1"/><circle cx="15.8" cy="8.2" r="1.1"/><circle cx="15.8" cy="15.8" r="1.1"/><circle cx="8.2" cy="15.8" r="1.1"/><circle cx="8.2" cy="8.2" r="1.1"/></g>',
 bulo:'<path d="M4 4.5h16v11.5H10l-6 4.5z"/><path class="b" d="M10.8 6.8h2.4l-.4 5h-1.6zM10.8 12.8h2.4v2.2h-2.4z"/>',
 grafico:'<path d="M4 4v16h16"/><path d="M7.5 15.5l3.5-4.5 3 2.5 5-6.5"/><circle class="b" cx="7.5" cy="15.5" r="1.8"/><circle class="b" cx="11" cy="11" r="1.8"/><circle class="b" cx="14" cy="13.5" r="1.8"/><circle class="b" cx="19" cy="7" r="1.8"/>',
-documento:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path class="b" d="M9 11h7v2H9zM9 15h5v2H9z"/>'};
+documento:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path class="b" d="M9 11h7v2H9zM9 15h5v2H9z"/>',
+frontera:'<path d="M5 21V6M12 21V6M19 21V6M3 10h18M3 16h18"/><circle class="b" cx="5" cy="4.4" r="1.9"/><circle class="b" cx="12" cy="4.4" r="1.9"/><circle class="b" cx="19" cy="4.4" r="1.9"/>'};
+IC.migracion=IC.inmigracion;
 const icono=(k,cls="")=>`<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${IC[k]||IC.documento}</svg>`;
 const SECCION_IC={"Gobierno de España":"gobierno","Congreso y Senado":"congreso","Comunidades autónomas":"ccaa","Presupuestos":"dinero","Lo que no hemos podido comprobar":"lupa"};
-const SECCIONES=[["en-marcha","En marcha","Lo pendiente y el calendario","marcha"],["congreso","Congreso","Escaños y votaciones","congreso"],["balance","Balance","Qué se cumplió y qué se propone","balance"],["gobiernos","Gobiernos","Quién gobierna cada comunidad y provincia","ccaa"],["blog","Blog","Preguntas del día, respondidas con datos","pluma"],["internacional","Internacional","Lo que pasa fuera y te afecta","mundo"],["economia","Economía","PIB, paro, alquiler y sueldos en gráficos","grafico"],["presupuestos","Presupuestos","El Estado y cada comunidad, en un mapa","dinero"],["bulos","Bulos","Lo falso que circula, explicado","bulo"],["aprende","Aprende","Quién decide qué y glosario","aprende"],["archivo","Archivo","Días anteriores y buscador","archivo"]];
+const SECCIONES=[["en-marcha","En marcha","Lo pendiente y el calendario","marcha"],["congreso","Congreso","Escaños y votaciones","congreso"],["balance","Balance","Qué se cumplió y qué se propone","balance"],["gobiernos","Gobiernos","Quién gobierna cada comunidad y provincia","ccaa"],["blog","Blog","Preguntas del día, respondidas con datos","pluma"],["internacional","Internacional","Lo que pasa fuera y te afecta","mundo"],["ceuta-melilla","Ceuta y Melilla","Frontera, migración y política local","frontera"],["economia","Economía","PIB, paro, alquiler y sueldos en gráficos","grafico"],["presupuestos","Presupuestos","El Estado y cada comunidad, en un mapa","dinero"],["bulos","Bulos","Lo falso que circula, explicado","bulo"],["aprende","Aprende","Quién decide qué y glosario","aprende"],["archivo","Archivo","Días anteriores y buscador","archivo"]];
 /* el menú, agrupado: lo que pasa, quién manda, el dinero y lo que se consulta */
-const MENU=[["Actualidad",["en-marcha","internacional","bulos"]],["Quién manda",["congreso","gobiernos","balance"]],["Tu bolsillo",["economia","presupuestos"]],["Para consultar",["aprende","archivo"]]];
+const MENU=[["Actualidad",["en-marcha","internacional","ceuta-melilla","bulos"]],["Quién manda",["congreso","gobiernos","balance"]],["Tu bolsillo",["economia","presupuestos"]],["Para consultar",["aprende","archivo"]]];
 
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cap=s=>String(s||"").charAt(0).toLocaleUpperCase("es")+String(s||"").slice(1);
@@ -937,10 +959,14 @@ document.getElementById("menu-secs-m").innerHTML=enl(["hoy","Hoy","Resumen y not
 const cabezaSec=(id,ic,titulo)=>{document.getElementById(id).innerHTML=`${icono(ic)}<h1>${esc(titulo)}</h1>`};
 
 /* mapa de España (IGN, CC BY 4.0) */
+const PUNTO=new Set(["ceuta","melilla"]);
+const centro=dd=>{const n=dd.match(/-?\d+(\.\d+)?/g).map(Number),xs=n.filter((_,i)=>i%2===0),ys=n.filter((_,i)=>i%2===1);return [(Math.min(...xs)+Math.max(...xs))/2,(Math.min(...ys)+Math.max(...ys))/2]};
+const circulo=([cx,cy],r)=>`M${cx-r},${cy}a${r},${r} 0 1,0 ${2*r},0a${r},${r} 0 1,0 ${-2*r},0`;
 function mapaSVG(clase,claseDe,titulo,extraDefs=""){
 if(!MAPA)return "";const [x,y,w,h]=MAPA.vista;const r=MAPA.recuadro;
-const paths=Object.entries(MAPA.regiones).map(([k,dd])=>CCAA[k]?`<path class="r ${claseDe(k)}" data-cc="${k}" d="${dd}"><title>${esc(titulo(k))}</title></path>`:`<path class="ciudad" d="${dd}"><title>${k==="ceuta"?"Ceuta":"Melilla"} (ciudad autónoma)</title></path>`).join("");
-return `<svg class="mapa ${clase}" viewBox="${x} ${y} ${w} ${h}" role="img" aria-label="Mapa de las comunidades autónomas">${extraDefs}${r?`<rect class="inset" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}" rx="14"/>`:""}${paths}</svg>`;
+const paths=Object.entries(MAPA.regiones).map(([k,dd])=>CCAA[k]?`<path class="r ${claseDe(k)}${PUNTO.has(k)?" punto":""}" data-cc="${k}" d="${PUNTO.has(k)?circulo(centro(dd),16):dd}"><title>${esc(titulo(k))}</title></path>`:`<path class="ciudad" d="${dd}"><title>${k==="ceuta"?"Ceuta":"Melilla"} (ciudad autónoma)</title></path>`).join("");
+const labs=[...PUNTO].filter(k=>MAPA.regiones[k]).map(k=>{const [cx,cy]=centro(MAPA.regiones[k]);return `<text class="pt-lab" x="${cx+22}" y="${cy+(k==="ceuta"?-8:9)}">${esc(CCAA[k])}</text>`}).join("");
+return `<svg class="mapa ${clase}" viewBox="${x} ${y} ${w} ${h}" role="img" aria-label="Mapa de las comunidades autónomas y las ciudades de Ceuta y Melilla">${extraDefs}${r?`<rect class="inset" x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}" rx="14"/>`:""}${paths}${labs}</svg>`;
 }
 const ccHoy=new Set();if(last)(last.secciones||[]).forEach(s=>(s.items||[]).forEach(it=>ccaaDe(it).forEach(c=>ccHoy.add(c))));
 function pintaMapaMia(){
@@ -1185,6 +1211,27 @@ document.getElementById("int-vig").innerHTML=V.length?`<h2>Qué vigilar</h2><ul 
 document.getElementById("int-nota").innerHTML=`<span class="blk">${L(I.nota||"",u)} Los precios son medias nacionales; en tu gasolinera pueden ser distintos. Revisado el ${esc(fechaLarga(I.actualizado||""))}.</span>`;
 }
 
+/* Ceuta y Melilla */
+const CM_RE=/\b(Ceuta|Melilla)\b/g;
+let cmTodas=false;
+function pintaCM(){
+cabezaSec("cab-cm","frontera","Ceuta y Melilla");
+const D=CM||{},u=new Set();
+document.getElementById("cm-intro").innerHTML=L(D.intro||"",u);
+const donde=(txt,cc)=>{const s=new Set((cc||[]).filter(c=>c==="ceuta"||c==="melilla").map(c=>CCAA[c]));(txt.match(CM_RE)||[]).forEach(m=>s.add(m));return [...s].sort()};
+const N=[];
+todas.forEach(({b,it})=>{const t=`${it.txt||""} ${it.claro||""}`;const w=donde(t,ccaaDe(it));if(w.length)N.push({fecha:b.fecha,txt:it.txt,claro:it.claro,et:"Qué significa",src:it.src,url:it.url,of:tipoDe(it)==="oficial",ic:temasDe(it)[0]||"documento",w})});
+((INTER||{}).noticias||[]).forEach(n=>{const w=donde(`${n.titular||""} ${n.txt||""} ${n.claro||""}`,n.ccaa);if(w.length)N.push({fecha:n.fecha,tit:n.titular,txt:n.txt,claro:n.claro,et:"Cómo afecta a España",src:n.src,url:n.url,of:n.tipo==="oficial",ic:(ITEMA[n.tema]||ITEMA.otros)[1],w})});
+N.sort((a,b)=>(b.fecha||"").localeCompare(a.fecha||""));
+const ver=cmTodas?N:N.slice(0,8);
+document.getElementById("cm-lista").innerHTML=(ver.map(n=>`<article class="nota blk"><div class="pict">${icono(n.ic)}</div><div><p class="etq"><time datetime="${esc(n.fecha)}">${esc(fechaLarga(n.fecha))}</time>${n.w.map(x=>`<span class="pill tp">${esc(x)}</span>`).join("")}</p>${n.tit?`<h3>${esc(n.tit)}</h3>`:""}<p>${L(n.txt,u)}</p>${n.claro?`<p class="claro"><b>${n.et}:</b> ${L(n.claro,u)}</p>`:""}<p class="fuente">${n.of?"Fuente oficial":"Prensa"}: ${enlace(n.src,n.url)}</p></div></article>`).join("")||`<p class="vacio">Todavía no hay noticias de Ceuta o Melilla. Aparecerán aquí en cuanto las haya.</p>`)+(N.length>8&&!cmTodas?`<button type="button" class="btn cm-mas" data-cm-todas>Ver las ${N.length} noticias</button>`:"");
+document.getElementById("cm-claves").innerHTML=(D.claves||[]).map(k=>`<article class="card blk" id="cm-${esc(k.id)}"><h3>${esc(k.t)}</h3><p>${L(k.txt,u)}</p>${(k.fuentes||[]).length?`<p class="fuente">Fuentes: ${k.fuentes.map(f=>enlace(f.t,f.url)).join("; ")}.</p>`:""}</article>`).join("");
+const g=["ceuta","melilla"].map(id=>{const c=CCG[id];if(!c)return "";const p=PRESUPUESTOS.find(x=>x.id===id);const e=p&&(EST[p.estado]||EST.sincomprobar);
+return `<article class="card blk"><h3>${esc(c.nombre)}</h3><p class="who">${esc(personas(c.poblacion))}. Próximas elecciones: ${esc(c.proximas)}.</p><p>Preside <b>${esc(c.presidencia)}</b> (${esc(nomEn(c,c.partido))})${c.desde?`, desde ${esc(c.desde)}`:""}. ${esc(formulaTxt(c))}</p>${escanosHTML(c)}${p?`<p><span class="pill p-${e[2]}">${esc(e[0])}</span> <b>Presupuesto de 2027.</b> ${L(p.txt,u)}</p>${p.url?fuente(p):""}`:""}</article>`}).join("");
+document.getElementById("cm-gob").innerHTML=g||`<p class="vacio">Sin datos de gobierno.</p>`;
+document.getElementById("cm-nota").innerHTML=D.actualizado?`Las claves se revisaron el ${esc(fechaLarga(D.actualizado))}.`:"";
+}
+
 /* balance */
 const BAL=BALANCE&&BALANCE.anterior?BALANCE:null;
 const TEMAS_B={vivienda:["Vivienda","vivienda"],trabajo:["Trabajo y salarios","trabajo"],impuestos:["Impuestos","impuestos"],proteccion:["Pensiones y ayudas","pensiones"],sanidad:["Sanidad","salud"],educacion:["Educación","educacion"],inmigracion:["Inmigración","inmigracion"],instituciones:["Instituciones","instituciones"],territorio:["Comunidades autónomas","ccaa"],transporte:["Transporte","transporte"],igualdad:["Igualdad","igualdad"],energia:["Energía","energia"]};
@@ -1345,7 +1392,7 @@ cabezaSec("cab-pres","dinero","Presupuestos de 2027");
 const n={};PRESUPUESTOS.forEach(p=>n[p.estado]=(n[p.estado]||0)+1);
 const cc=PRESUPUESTOS.filter(p=>p.id!=="estado");const c=k=>cc.filter(p=>p.estado===k).length;const sinC=c("sincomprobar");
 const parts=[[c("aprobado"),"ya los tienen aprobados"],[c("proyecto"),"los debaten en su parlamento"],[c("elaboracion"),"todavía los preparan"],[c("prorroga"),"seguirán con los del año anterior"],[c("rechazado"),"los han visto rechazados"]].filter(x=>x[0]).map(x=>`${x[0]} ${x[1]}`);const txt=parts.length>1?parts.slice(0,-1).join(", ")+" y "+parts.at(-1):(parts[0]||"");
-document.getElementById("cuenta").innerHTML=(txt?`De las 17 comunidades, <b>${esc(txt)}</b>.`:"")+(sinC?` Faltan ${sinC} por comprobar.`:"")+` Toca una comunidad en el mapa para ver el detalle.`;
+document.getElementById("cuenta").innerHTML=(txt?`De las 17 comunidades y las ciudades de Ceuta y Melilla, <b>${esc(txt)}</b>.`:"")+(sinC?` Faltan ${sinC} por comprobar.`:"")+` Toca una comunidad en el mapa para ver el detalle.`;
 const est=PRESUPUESTOS.find(p=>p.id==="estado");
 if(est){const e=EST[est.estado]||EST.sincomprobar;const u=new Set();document.getElementById("estado-n").innerHTML=`<b>Estado</b><span class="pill p-${e[2]}">${esc(e[0])}</span><span class="blk" style="flex:1 1 300px">${L(est.txt,u)}</span>`}
 const cnt={};cc.forEach(p=>cnt[p.estado]=(cnt[p.estado]||0)+1);
@@ -1383,7 +1430,7 @@ res.innerHTML=hits.length?grupo("Resultados","lupa",hits.length,hits.map(h=>`<ar
 document.querySelectorAll(".auto").forEach(el=>{const u=new Set();el.querySelectorAll("p:not(.who)").forEach(p=>{if(!p.querySelector("a"))p.innerHTML=L(p.textContent,u)})});
 
 /* navegación */
-const VISTAS=["hoy","en-marcha","blog","congreso","balance","gobiernos","internacional","economia","presupuestos","bulos","aprende","archivo"];
+const VISTAS=["hoy","en-marcha","blog","congreso","balance","gobiernos","internacional","ceuta-melilla","economia","presupuestos","bulos","aprende","archivo"];
 const cierraMenus=()=>{document.querySelectorAll("details.dd[open]").forEach(x=>x.open=false);const pm=document.getElementById("panel-movil");if(!pm.hidden){pm.hidden=true;document.getElementById("btn-menu").setAttribute("aria-expanded","false")}};
 function ir(){
 let h=decodeURIComponent(location.hash.slice(1));if(h==="dias-anteriores")h="archivo";
@@ -1444,6 +1491,7 @@ if(e.target.closest("[data-vxmas]")){vxN+=30;pintaListaVX();return}
 if(e.target.closest("[data-vxtodas]")){vxSolo="";vxAbierto="";if(location.hash.startsWith("#vx-"))history.replaceState(null,"","#congreso");pintaListaVX();return}
 const ifl=e.target.closest("[data-ifil]");
 if(ifl){iFiltro=ifl.dataset.ifil;pintaInternacional();return}
+if(e.target.closest("[data-cm-todas]")){cmTodas=true;pintaCM();return}
 const bl=e.target.closest("[data-bleg]");
 if(bl){if(bLeg!==bl.dataset.bleg){bLeg=bl.dataset.bleg;pintaBalance()}return}
 const bf=e.target.closest("[data-bfil]");
@@ -1468,7 +1516,7 @@ let vxT;document.addEventListener("input",e=>{if(e.target.id!=="vxq")return;clea
 document.addEventListener("toggle",e=>{if(e.target.id==="vx"&&e.target.open)cargaVX()},true);
 document.addEventListener("toggle",e=>{const d=e.target;if(!d.matches||!d.matches("details.vxi")||!d.open||!VX)return;const v=VX.votos.find(x=>x.id===d.dataset.vx);const b=d.querySelector(".vxd");if(v&&b&&!b.innerHTML)b.innerHTML=detalleVX(v)},true);
 
-pintaMenus();pintaPortada();pintaLista();pintaMapaMia();pintaMia();pintaProx();pintaMarcha();pintaCongreso();pintaVXVI();pintaBLOG();pintaPresupuestos();pintaBalance();pintaInternacional();pintaGobiernos();pintaBulos();pintaGlosario();pintaArchivo();
+pintaMenus();pintaPortada();pintaLista();pintaMapaMia();pintaMia();pintaProx();pintaMarcha();pintaCongreso();pintaVXVI();pintaBLOG();pintaPresupuestos();pintaBalance();pintaInternacional();pintaCM();pintaGobiernos();pintaBulos();pintaGlosario();pintaArchivo();
 ir();
 })();
 </script>

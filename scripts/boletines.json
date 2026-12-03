@@ -151,6 +151,16 @@
    "boletin": "BOR",
    "portada": "https://web.larioja.org/bor-portada",
    "fuentes": []
+  },
+  "ceuta": {
+   "boletin": "BOCCE",
+   "portada": "https://www.ceuta.es/",
+   "fuentes": []
+  },
+  "melilla": {
+   "boletin": "BOME",
+   "portada": "https://bomemelilla.es/",
+   "fuentes": []
   }
  }
 }
