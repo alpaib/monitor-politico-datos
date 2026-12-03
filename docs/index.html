@@ -292,14 +292,12 @@ main.otras{padding-block:30px 56px}
 .gterm.marcado{background:var(--tqw);padding-inline:12px;border-radius:10px;border-bottom-color:transparent}
 dt{font-weight:700}
 dd{margin:4px 0 0;max-width:62ch}
-.metodo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;margin-top:14px}
-.metodo p+p{margin-top:10px}
-.metodo ul{padding-left:20px;margin:8px 0 0;display:grid;gap:6px}
 .dia{border-bottom:1px solid var(--rule)}
 .dia summary{cursor:pointer;padding:14px 0;min-height:52px;font-weight:700}
 .dia summary span{display:block;font-weight:400;color:var(--mute);font-size:16px}
 mark{background:color-mix(in srgb,var(--tqv) 30%,var(--bg));color:inherit;border-radius:2px}
 footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;color:var(--mute)}
+.pie-cred{display:block;margin-top:6px;font-size:13px}
 
 /* gobiernos */
 .seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
@@ -572,7 +570,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 .portada-in{grid-template-columns:minmax(0,1fr)}
 .hoy{grid-template-columns:minmax(0,1fr);grid-template-areas:"lista" "mia" "prox";gap:28px}
 .rail{display:contents}.h-mia{grid-area:mia}.h-prox{grid-area:prox}
-.dos,.hc-zona,.metodo,.gcols,.pres-zona,.gob-zona,.vxd{grid-template-columns:minmax(0,1fr)}
+.dos,.hc-zona,.gcols,.pres-zona,.gob-zona,.vxd{grid-template-columns:minmax(0,1fr)}
 .vxf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.vxf label:first-child{grid-column:1/-1}
 .vxd{padding:4px 12px 14px}
 .pgrid,.guia{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -789,30 +787,6 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 <div class="buscar"><label for="gq">Busca una palabra</label><input id="gq" type="search" placeholder="Ej.: investidura" autocomplete="off"></div>
 <div class="gcols" id="gloss"></div>
 </div>
-<div class="bloque" id="metodo">
-<h2>Cómo se hace este monitor</h2>
-<div class="metodo">
-<div>
-<p>Lo redacta cada mañana, de lunes a sábado, una inteligencia artificial (Claude) a partir de fuentes públicas. Cada noticia enlaza a su fuente y dice de qué tipo es: <b>fuente oficial</b> si sale del BOE, de un boletín autonómico, del Gobierno o de un parlamento; <b>prensa</b> si sale de un medio de comunicación. Si un resumen y la fuente oficial no coinciden, vale la fuente oficial.</p>
-<p>Está escrito para quien no sigue la política: frases cortas, palabras corrientes y, debajo de cada noticia, qué significa en la práctica. En la información cuenta lo que se aprueba y lo que cambia, sin adjetivos; la opinión va aparte, en el blog. Los sábados añade un resumen de la semana.</p>
-<p>Los colores de la web, turquesa y añil, se eligieron porque no se asocian a ningún partido. Solo el Congreso, los mapas de gobiernos y las columnas de PP y Vox del balance usan los colores habituales de cada partido, para reconocerlos de un vistazo. En el gráfico del Congreso los partidos se ordenan de forma aproximada de izquierda a derecha, como suelen hacerlo los medios; es solo una convención para dibujarlo.</p><p>El balance de legislaturas compara lo prometido con lo que de verdad se aprobó y enlaza la fuente de cada medida. Las propuestas de PP y Vox se resumen de sus programas, sin valorarlas.</p><p>La sección de economía usa series oficiales del INE y de Eurostat, que se descargan solas dos veces al mes. Las franjas de los gráficos marcan quién presidía el Gobierno y sirven solo para situarse en el tiempo: no atribuyen los datos a ningún Gobierno. Los sueldos «descontando la subida de precios» se calculan con el IPC armonizado.</p><p>La sección internacional solo recoge lo que tiene efecto en España y explica cuál. Los precios de la gasolina y el diésel son medias de las gasolineras que publica el Ministerio para la Transición Ecológica.</p><p>Las votaciones de la legislatura anterior salen de los datos abiertos del Congreso. Para comparar partidos se toma lo que votó la mayoría de cada uno en cada votación; los diputados del Grupo Mixto se cuentan con su partido.</p><p>La sección de bulos solo recoge lo que ya han revisado verificadores independientes (Maldita.es, Newtral, EFE Verifica y Verificat). Se resume con palabras propias y se enlaza siempre la verificación completa.</p>
-</div>
-<div>
-<h3>Fuentes</h3>
-<ul>
-<li><a href="https://www.boe.es/">Boletín Oficial del Estado</a> y los boletines de las comunidades autónomas, que se descargan cada mañana.</li>
-<li><a href="https://www.congreso.es/es/opendata/votaciones">Datos abiertos de votaciones del Congreso</a>: todas las votaciones del Pleno de la legislatura anterior, con el voto de cada diputado.</li>
-<li><a href="https://laadministracionaldia.inap.es/">La Administración al Día</a>, del Instituto Nacional de Administración Pública.</li>
-<li><a href="https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/index.aspx">Referencias del Consejo de Ministros</a>.</li>
-<li><a href="https://www.congreso.es/">Congreso</a>, <a href="https://www.senado.es/">Senado</a> y parlamentos autonómicos.</li>
-<li>Prensa, solo para contexto y siempre enlazada.</li>
-<li>Mapas: Instituto Geográfico Nacional, CNIG (licencia CC BY 4.0), a través de <a href="https://github.com/martgnz/es-atlas">es-atlas</a>.</li>
-<li>Población: cifras oficiales del INE a 1 de enero de 2025 (<a href="https://www.boe.es/eli/es/rd/2025/12/03/1117">Real Decreto 1117/2025</a>).</li>
-</ul>
-<p style="margin-top:12px">Puede haber errores. Si ves alguno, puedes avisar <a href="https://github.com/monitorpolitico/monitor-politico-datos/issues">abriendo una incidencia en GitHub</a>. El código y los datos son públicos en <a href="https://github.com/monitorpolitico/monitor-politico-datos">el mismo repositorio</a>.</p>
-</div>
-</div>
-</div>
 </div>
 </section>
 
@@ -826,7 +800,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px 28px;font-size:15px;c
 </div>
 </section>
 </main>
-<footer class="pad"><div class="wrap">Política explicada con datos y con mirada progresista. Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. <a href="#metodo">Cómo se hace</a></div></footer>
+<footer class="pad"><div class="wrap">Política explicada con datos y con mirada progresista. Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. <span class="pie-cred">Mapas: Instituto Geográfico Nacional, CNIG (CC BY 4.0).</span></div></footer>
 
 <script>
 (async()=>{
@@ -1415,7 +1389,7 @@ function ir(){
 let h=decodeURIComponent(location.hash.slice(1));if(h==="dias-anteriores")h="archivo";
 let v=VISTAS.includes(h)?h:"hoy",destino=null,t="";
 if(h.startsWith("tema-")&&TEMAS[h.slice(5)]){v="hoy";t=h.slice(5)}
-if(h.startsWith("g-")||h==="glosario"||h==="metodo"){v="aprende";destino=h}
+if(h.startsWith("g-")||h==="glosario"){v="aprende";destino=h}
 else if(h.startsWith("p-")){v="presupuestos";destino=h}
 else if(h.startsWith("vx-")){v="congreso";abreVX(h.slice(3))}
 else if(h.startsWith("blog-")){v="blog";destino=h}
