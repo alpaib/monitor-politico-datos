@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-03",
- "generado": "2026-12-03T09:47:51+00:00",
+ "generado": "2026-12-03T18:02:01+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -1425,6 +1425,16 @@
   "larioja": {
    "boletin": "BOR",
    "portada": "https://web.larioja.org/bor-portada",
+   "estado": "sin_fuente"
+  },
+  "ceuta": {
+   "boletin": "BOCCE",
+   "portada": "https://www.ceuta.es/",
+   "estado": "sin_fuente"
+  },
+  "melilla": {
+   "boletin": "BOME",
+   "portada": "https://bomemelilla.es/",
    "estado": "sin_fuente"
   }
  }
