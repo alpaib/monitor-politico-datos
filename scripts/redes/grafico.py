@@ -4,7 +4,7 @@ grafico(g, variante) devuelve el HTML del gráfico. g es portada.grafico del spe
   {"tipo": "hemiciclo", "si": 179, "no": 171, "abst": 0, "novota": 0, "mayoria": 176}
   {"tipo": "mapa", "ccaa": "galicia"}
   {"tipo": "cifra", "valor": "20", "unidad": "céntimos por litro", "texto": "Rebaja hasta el 31 de diciembre"}
-  {"tipo": "retrato", "id": "abascal"}   (ilustración hecha con IA, de scripts/redes/retratos.json)
+  {"tipo": "retrato", "id": "abascal"}   (ilustración hecha con IA de scripts/redes/retratos.json, ampliada como fondo)
 """
 import html, json, math, pathlib, re
 
@@ -29,7 +29,9 @@ CSS = """
 .graf .valor{font-size:250px;line-height:.9;font-weight:800;letter-spacing:-.04em}
 .graf .unidad{font-size:46px;font-weight:700;margin-top:14px}
 .graf .ctexto{font-size:34px;margin-top:12px}
-.graf.retrato img{position:absolute;left:0;bottom:0;height:100%;max-width:100%;aspect-ratio:1;object-fit:cover;border-radius:32px}
+.fondo{position:absolute;left:0;top:0;width:100%;aspect-ratio:1;overflow:hidden}
+.fondo img{display:block;width:100%;height:100%;object-fit:cover}
+.fondo::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,var(--bg,#fff) 0%,transparent 19%,transparent 48%,var(--bg,#fff) 86%)}
 """
 
 
@@ -104,17 +106,24 @@ def cifra(g, p):
             f'<p class="unidad">{e(g["unidad"])}</p>{texto}</div>')
 
 
-def retrato(g, p):
+def fondo(g):
+    """Retrato ampliado como fondo de la portada (lo usan carrusel.py y video.py)."""
     r = RETRATOS[g["id"]]
     src = (AQUI / "retratos" / r["archivo"]).resolve().as_uri()
-    return f'<div class="graf retrato"><img src="{src}" alt="Ilustración de {e(r["nombre"])}"></div>'
+    return f'<div class="fondo" aria-hidden="true"><img src="{src}" alt=""></div>'
+
+
+def es_fondo(g):
+    return bool(g) and g.get("tipo") == "retrato"
 
 
 def grafico(g, variante="claro"):
     if not g:
         return ""
     p = PALETA.get(variante, PALETA["claro"])
-    return {"hemiciclo": hemiciclo, "mapa": mapa, "cifra": cifra, "retrato": retrato}[g["tipo"]](g, p)
+    if es_fondo(g):
+        return fondo(g)
+    return {"hemiciclo": hemiciclo, "mapa": mapa, "cifra": cifra}[g["tipo"]](g, p)
 
 
 def valida(g):
