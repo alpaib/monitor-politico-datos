@@ -1,0 +1,71 @@
+{
+ "fecha": "Jueves, 3 de diciembre",
+ "portada": {
+  "titular": "¿Buscas piso de alquiler? Lo nuevo en Galicia y Madrid",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto."
+ },
+ "claves": [
+  {
+   "icono": "vivienda",
+   "etq": "Vivienda · Galicia",
+   "titular": "Pisos públicos de alquiler con precio limitado",
+   "txt": "Desde 2027, todos los pisos de las administraciones que se alquilen en Galicia serán protegidos: precio limitado y reparto por el registro de demandantes.",
+   "claro": "Incluye unos 2.400 pisos que eran de la Sareb. Lo anunció la Xunta en el Parlamento gallego.",
+   "fuente": "El Español (Quincemil)"
+  },
+  {
+   "icono": "vivienda",
+   "etq": "Vivienda · Madrid",
+   "titular": "Sorteo de 88 pisos de alquiler asequible en Vallecas",
+   "txt": "El alquiler no superará el 30% de los ingresos del hogar. Para entrar en el sorteo hay que ganar como mucho 3,5 veces el IPREM.",
+   "claro": "Los sortea la empresa municipal de vivienda, pensando sobre todo en jóvenes y familias con hijos. Aún no hay fecha.",
+   "fuente": "Qué!"
+  },
+  {
+   "icono": "justicia",
+   "etq": "Caso Leire Díez",
+   "titular": "La UCO pide seguir investigando a Sánchez",
+   "txt": "Un informe de la Guardia Civil le atribuye un «papel relevante» en la trama. Sánchez dice que es falso. El juez ha pedido opinión a la Fiscalía.",
+   "claro": "No está imputado. Por ser presidente en funciones, solo podría investigarlo el Tribunal Supremo.",
+   "fuente": "Euronews, El Folio y elDiario.es"
+  },
+  {
+   "icono": "congreso",
+   "etq": "Formar Gobierno",
+   "titular": "Vox quiere pactar con el PP antes de fin de año",
+   "txt": "Pide hablar primero de programa: bajar impuestos y dar preferencia a los españoles en ayudas y vivienda. El PP cree que será «relativamente sencillo».",
+   "claro": "Aún no hay negociación formal. Feijóo necesita 176 votos; PP, Vox y UPN suman 186.",
+   "fuente": "Europa Press y EFE"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "PSOE y CIS",
+   "titular": "Armengol dirigirá el PSOE y Tezanos deja el CIS",
+   "txt": "Armengol presidirá la gestora del PSOE hasta que elija nuevo líder; se nombra el sábado. Tezanos dimite del CIS y se irá cuando haya nuevo Gobierno.",
+   "fuente": "El Español y elDiario.es"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "variante": "claro",
+ "instagram": {
+  "texto": "Pisos de alquiler público: Galicia limitará su precio desde 2027, y Madrid sortea 88 pisos de alquiler asequible en Vallecas en los que no pagarás más del 30% de los ingresos de tu hogar.\n\nAdemás: la UCO pide seguir investigando a Pedro Sánchez por el caso Leire Díez (él dice que es falso), Vox quiere pactar con el PP antes de fin de año, Armengol dirigirá el PSOE de forma provisional y Tezanos deja el CIS.\n\nFuentes y más detalle en la web (enlace en la biografía). Contenido elaborado con IA a partir de fuentes públicas.\n\n#alquiler #vivienda #Madrid #Galicia #política #España",
+  "alt": [
+   "Portada: ¿Buscas piso de alquiler? Lo nuevo en Galicia y Madrid. Lo que ha pasado hoy en política, explicado en un minuto.",
+   "Galicia: desde 2027, todos los pisos de las administraciones que se alquilen serán viviendas protegidas, con precio limitado y reparto por el registro de demandantes. Incluye unos 2.400 pisos que eran de la Sareb.",
+   "Madrid: sorteo de 88 pisos de alquiler asequible en Vallecas. El alquiler no superará el 30% de los ingresos del hogar; hay que ganar como mucho 3,5 veces el IPREM. Aún no hay fecha.",
+   "La UCO pide seguir investigando a Pedro Sánchez por el caso Leire Díez. Sánchez dice que es falso. No está imputado; solo podría investigarlo el Tribunal Supremo.",
+   "Vox quiere pactar con el PP antes de fin de año y pide hablar primero de programa. El PP cree que será relativamente sencillo. PP, Vox y UPN suman 186 diputados.",
+   "Francina Armengol dirigirá el PSOE de forma provisional y José Félix Tezanos dimite como presidente del CIS.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "¿Buscas piso de alquiler? Lo nuevo en Galicia y Madrid, y lo demás de hoy en política",
+  "texto": "Pisos públicos de alquiler con precio limitado en Galicia desde 2027 y sorteo de 88 pisos asequibles en Vallecas. Además: la UCO y Sánchez, Vox y el PP, y el PSOE. Hecho con IA a partir de fuentes públicas. #alquiler #vivienda #política #España"
+ }
+}
