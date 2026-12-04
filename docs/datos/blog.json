@@ -1,5 +1,85 @@
 [
  {
+  "fecha": "2026-12-04",
+  "titulo": "¿Quién vigila las cuentas de los partidos, y por qué el examen llega cuatro años tarde?",
+  "entradilla": "El Tribunal de Cuentas no ha podido dar por buenas las cuentas de Vox de 2021 y 2022, y solo 7 de los 25 partidos revisados pasan sin ningún reparo. Explicamos quién vigila el dinero de los partidos, qué pasa cuando algo falla y por qué el examen llega años después de lo que marca la ley.",
+  "temas": [
+   "instituciones",
+   "dinero"
+  ],
+  "secciones": [
+   {
+    "h": "Qué ha dicho el Tribunal",
+    "p": [
+     "El Tribunal de Cuentas revisa las cuentas de los partidos que reciben dinero público. En su último informe, sobre 2021 y 2022, ha examinado 25. Solo 7 pasan sin reparos y 13 lo hacen con salvedades, es decir, con problemas concretos. Izquierda Unida, Más Madrid y Nueva Canarias reciben una opinión desfavorable. Y con Vox y el PDeCAT el Tribunal ni siquiera ha podido opinar, porque le faltó información: es lo que se llama «opinión denegada».",
+     "La decisión sobre Vox no fue unánime: hay un voto particular. El informe completo aún no es público, pero algunos medios han contado detalles: cajas de efectivo y cuentas bancarias que no aparecían en la contabilidad, facturas de asesoría por más de 1,9 millones con justificantes insuficientes y 5 millones transferidos en dos años a Disenso, la fundación que preside Santiago Abascal. Que falten papeles no prueba que el dinero se usara mal. Significa que nadie ha podido comprobar cómo se usó."
+    ]
+   },
+   {
+    "h": "Qué dice la ley y qué pasa en la realidad",
+    "p": [
+     "La ley de financiación de los partidos les obliga a entregar sus cuentas al Tribunal antes del 30 de junio del año siguiente, y le da al Tribunal seis meses para hacer su informe. Con esos plazos, y si todo se entrega a tiempo, las cuentas de 2021 tendrían que haber estado revisadas a finales de 2022. El informe ha llegado en diciembre de 2026.",
+     "No es poco dinero. Según El Constitucional, los 25 partidos revisados recibieron 350 millones de euros públicos en esos dos años. En el caso de Vox, el 64% de sus ingresos ordinarios de 2022 fue dinero público.",
+     "No colaborar con el Tribunal es una falta leve, la más baja de la escala. Las graves y muy graves quedan para casos como las donaciones prohibidas o no entregar las cuentas. Y las sanciones se pueden recurrir: en junio, el Tribunal Supremo anuló una multa de 862.496 euros que el Tribunal de Cuentas había puesto a Vox por donaciones en efectivo, porque no tenía base probatoria."
+    ]
+   },
+   {
+    "h": "El mejor argumento de quien piensa distinto",
+    "p": [
+     "Vox dice que entregó toda la documentación, que una auditora independiente dio el visto bueno sin salvedades a esas mismas cuentas y que el adelanto del informe, en plena negociación con el PP, es una «filtración interesada». Tiene argumentos que hay que tomarse en serio: una opinión denegada no es una condena, el Supremo ya tumbó una multa anterior del Tribunal por falta de pruebas, y a los consejeros del Tribunal los eligen el Congreso y el Senado, lo que alimenta la sospecha de que los partidos se reparten los puestos.",
+     "La respuesta es que una auditoría privada la elige y la paga el propio partido, y no tiene los poderes del Tribunal para pedir documentos. Las dos revisiones no son equivalentes: solo una es el control público que la ley exige."
+    ]
+   },
+   {
+    "h": "Qué no sabemos todavía",
+    "p": [
+     "No conocemos el informe completo ni el voto particular, que el Tribunal no ha publicado. Tampoco sabemos si abrirá un expediente de sanción a Vox, al PDeCAT y al Partido Nacionalista Canario por no atender sus peticiones, ni qué dirá la revisión especial de las cuentas de Disenso que las Cortes encargaron al Tribunal en diciembre de 2025."
+    ]
+   },
+   {
+    "h": "Nuestra lectura",
+    "p": [
+     "Los partidos viven en buena parte de dinero público, así que rendir cuentas no es un favor: es una obligación con quien paga. Y vale para todos. Que Izquierda Unida y Más Madrid, de la izquierda, reciban una opinión desfavorable también merece explicaciones. Pero que con Vox no se haya podido ni opinar es la señal más grave, porque impide saber si hay problemas o no. Si de verdad lo entregó todo, enseñar esos documentos despejaría las dudas.",
+     "El sistema, además, falla por los dos lados. Un examen que llega cuatro años tarde sirve de poco, y una falta leve por no colaborar sale barata. Creemos que el Tribunal necesita medios para cumplir el plazo de seis meses, que no entregar lo que pide debería tener consecuencias reales, como retener parte del dinero público hasta que llegue, y que las fundaciones ligadas a los partidos deberían pasar el mismo control. Esto no va de un partido: va de poder seguir el dinero de todos hasta el último euro."
+    ]
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "EFE (Infobae): la falta de documentos impide al Tribunal de Cuentas fiscalizar las cuentas de Vox de 2021 y 2022",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/03/falta-de-documentos-impide-al-tribunal-de-cuentas-fiscalizar-cuentas-de-vox-de-2021-y-2022/"
+   },
+   {
+    "t": "El Constitucional: el Tribunal de Cuentas rechaza avalar la contabilidad de Vox de 2021 y 2022",
+    "url": "https://www.elconstitucional.es/es/nacional/politica/nuevo-reves-ultraderecha-vox-en-plena-negociacion-con-pp-tribunal-cuentas-rechaza-avalar-su-contabilidad-2021-2022-por-falta-datos_11341_102.html"
+   },
+   {
+    "t": "Europa Press (elDiario.es): el Tribunal de Cuentas rechaza avalar la contabilidad de Vox",
+    "url": "https://www.eldiario.es/politica/tribunal-cuentas-rechaza-avalar-contabilidad-vox-limitaciones-informacion-entregado_1_13715677.html"
+   },
+   {
+    "t": "El Plural: voto particular y publicación del informe",
+    "url": "https://www.elplural.com/sociedad/tribunales/tribunal-cuentas-rechaza-avalar-contabilidad-vox-no-reflejar-imagen-fiel-situacion-financiera-patrimonial_806234102"
+   },
+   {
+    "t": "Mundiario: detalles del informe sobre Vox",
+    "url": "https://www.mundiario.com/politica/tribunal-cuentas-niega-avalar-cuentas-vox-falta-colaboracion-documentacion/20261204033945456579.html"
+   },
+   {
+    "t": "Europa Press (Diario en Positivo): la respuesta de Vox",
+    "url": "https://www.diarioenpositivo.com/politica/vox-niega-que-ocultara-informacion-tribunal-cuentas-subraya-que-auditoria-privada-valida-cuentas/20261203171628099575.html"
+   },
+   {
+    "t": "Poder Judicial: el Supremo anula una sanción de 862.496 euros del Tribunal de Cuentas a Vox",
+    "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-anula-una-sancion-de-860-000-euros-del-Tribunal-de-Cuentas-a-VOX-porque-carece-de-base-probatoria"
+   },
+   {
+    "t": "BOE: Ley Orgánica 8/2007 sobre financiación de los partidos políticos (texto consolidado)",
+    "url": "https://www.boe.es/buscar/pdf/2007/BOE-A-2007-13022-consolidado.pdf"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-03",
   "titulo": "¿Sirve de algo poner precio limitado a los pisos públicos de alquiler?",
   "entradilla": "La Xunta anunció el miércoles que, desde el 1 de enero de 2027, todos los pisos de las administraciones que se alquilen en Galicia serán viviendas protegidas, con precio limitado. Explicamos qué cambia, cuántos pisos hay en juego y qué puede esperar quien busca alquiler.",
