@@ -1,10 +1,17 @@
 """Vídeo vertical (1080x1920, 30 fps) para TikTok / Reels con la estética del Monitor político.
 
 Uso: python video.py entrada.json salida.mp4 [--muestras]
-Usa el mismo JSON que el carrusel.
+Usa el mismo JSON que el carrusel. El vídeo es más corto que el carrusel: un solo tema, entre 15 y 25 segundos.
+El bloque opcional «video» del spec decide qué sale (ver README, «Redes sociales»):
+  busqueda   frase que alguien escribiría en el buscador; va en la primera pantalla, visible desde el primer fotograma
+  gancho     sustituye a portada.titular en el vídeo
+  sub        sustituye a portada.sub en el vídeo
+  claves     lista de claves (1 = la primera) o "todas"; por defecto [1]
+  breve      true: de cada clave solo el titular y la fuente (para series de cifras)
+  completo   true: de cada clave, txt y «Qué significa» (por defecto solo «Qué significa», o txt si no lo hay)
+  compartir  frase final para animar a compartir («Mándaselo a quien vive de alquiler»)
 """
 import asyncio, html, json, os, pathlib, subprocess, sys
-from playwright.async_api import async_playwright
 
 AQUI = pathlib.Path(__file__).resolve().parent
 FUENTE = (AQUI / "fuentes" / "AtkinsonHyperlegibleNext.ttf").as_uri()
@@ -19,6 +26,10 @@ LOGO = ('<svg viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" s
 e = html.escape
 FPS = 30
 W, H = 1080, 1920
+LECTURA = 4.0      # palabras por segundo que da tiempo a leer en pantalla
+OBJETIVO = 25.0    # duración máxima recomendada (s)
+MAXIMO = 28.0      # por encima, se quitan claves del final
+DUR_CIERRE = 3.5
 
 CSS = """
 @font-face{font-family:'Atkinson Hyperlegible Next';src:url('FUENTE') format('truetype');font-weight:200 800}
@@ -50,6 +61,9 @@ h2{font-size:92px;line-height:1.06;font-weight:800;letter-spacing:-.015em;text-w
 .lista li::before{content:"";position:absolute;left:4px;top:.4em;width:28px;height:28px;border-radius:50%;background:#13a89e;box-shadow:0 0 0 8px #e0f4f1}
 .fuente{margin-top:36px;font-size:32px;color:#5a5f6b}
 .fecha{display:inline-block;font-size:42px;font-weight:700;color:#3d3ab8;background:#ecebfc;border-radius:99px;padding:12px 30px;margin-bottom:44px}
+.busca{display:inline-flex;align-items:center;gap:16px;font-size:46px;font-weight:800;color:#3d3ab8;background:#ecebfc;border-radius:99px;padding:14px 34px 14px 26px;margin-bottom:44px;max-width:100%}
+.busca svg{width:50px;height:50px;flex:none;fill:none;stroke:#3d3ab8;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.busca svg .b{fill:#13a89e;stroke:none}
 .sub{font-size:54px;line-height:1.3;margin-top:44px;color:#2b2f3a}
 .arcos{position:absolute;right:-170px;bottom:120px;width:860px;height:556px;opacity:0;animation:aparece 1.2s ease-out .6s both}
 .vgraf{position:relative;flex:0 0 360px;margin-top:64px;opacity:0;animation:aparece 1s ease-out 1.4s both}
@@ -57,7 +71,7 @@ h2{font-size:92px;line-height:1.06;font-weight:800;letter-spacing:-.015em;text-w
 .s.con-fondo{--bg:#fff}
 .s.con-fondo .barras,.s.con-fondo .marca,.s.con-fondo .cuerpo{position:relative;z-index:1}
 .s.con-fondo .fondo{z-index:0;top:230px}
-.s.con-fondo .cuerpo{margin-top:auto;margin-bottom:190px}
+.s.con-fondo .cuerpo{margin-top:auto;margin-bottom:400px}
 .s.con-fondo .fondo{animation:aparece 1.2s ease-out .2s both}
 @keyframes aparece{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
 .osc{background:#17191f;color:#fff}
@@ -73,16 +87,70 @@ def barras(i, total, dur):
         f'<i class="{"hecha" if k < i else "ahora" if k == i else ""}" style="--dur:{dur}s"></i>' for k in range(total)) + "</div>"
 
 
-def escena(d, i):
-    """Devuelve (html, duración) de la escena i."""
-    claves = d["claves"]
-    total = len(claves) + 2
-    if i == 0:
+def palabras(*textos):
+    return sum(len(str(t).split()) for t in textos if t)
+
+
+def opciones(d):
+    return d.get("video") or {}
+
+
+def seleccion(d):
+    """Índices (desde 1) de las claves que salen en el vídeo."""
+    sel = opciones(d).get("claves", [1])
+    return list(range(1, len(d["claves"]) + 1)) if sel == "todas" else list(sel)
+
+
+def textos_clave(c, v):
+    """Qué se ve de una clave en el vídeo, además de etiqueta, titular y fuente: (txt, lista, claro)."""
+    if v.get("breve"):
+        return None, None, None
+    if v.get("completo") or not c.get("claro"):
+        return c.get("txt"), c.get("lista"), c.get("claro") if v.get("completo") else None
+    return None, None, c["claro"]
+
+
+def dur_clave(c, v):
+    txt, lista, claro = textos_clave(c, v)
+    if v.get("breve"):
+        return round(min(4.5, max(2.5, 1.0 + palabras(c["titular"]) / LECTURA)), 2)
+    extra = 0.45 * len(lista) if lista else 0
+    return round(min(8.5, max(3.0, 1.0 + extra + palabras(c["titular"], txt, claro, *(lista or [])) / LECTURA)), 2)
+
+
+def escenas(d):
+    """Lista de escenas del vídeo [(tipo, clave, duración)], recortada para no pasar de MAXIMO segundos."""
+    v, p = opciones(d), d["portada"]
+    portada = ("portada", None, round(min(5.0, max(3.0, 1.0 + palabras(v.get("gancho") or p["titular"], v.get("sub") or p["sub"]) / LECTURA)), 2))
+    claves = [("clave", d["claves"][i - 1], dur_clave(d["claves"][i - 1], v)) for i in seleccion(d)]
+    cierre = ("cierre", None, DUR_CIERRE)
+    while len(claves) > 1 and portada[2] + sum(x[2] for x in claves) + DUR_CIERRE > MAXIMO:
+        claves.pop()
+    lista = [portada] + claves + [cierre]
+    fijas = d.get("duraciones")
+    if fijas and len(fijas) == len(lista):
+        lista = [(t, c, f) for (t, c, _), f in zip(lista, fijas)]
+    return lista
+
+
+def duracion(d):
+    return round(sum(x[2] for x in escenas(d)), 1)
+
+
+def escena(d, i, lista=None):
+    """Devuelve (html, duración) de la escena i del vídeo."""
+    lista = lista or escenas(d)
+    tipo, c, dur = lista[i]
+    total = len(lista)
+    v = opciones(d)
+    if tipo == "portada":
         p = d["portada"]
-        dur = 4.5
-        cuerpo = (f'<div class="cuerpo"><span class="fecha a" style="animation-delay:.5s">{e(d["fecha"])}</span>'
-                  f'<h1 class="a" style="animation-delay:0s">{e(p["titular"])}</h1>'
-                  f'<p class="sub a" style="animation-delay:.9s">{e(p["sub"])}</p></div>'
+        # Lo primero que se ve está ya en pantalla en el primer fotograma: sin animación de entrada.
+        busca = (f'<span class="busca"><svg viewBox="0 0 24 24">{IC["lupa"]}</svg>{e(v["busqueda"])}</span>' if v.get("busqueda")
+                 else f'<span class="fecha">{e(d["fecha"])}</span>')
+        cuerpo = (f'<div class="cuerpo">{busca}'
+                  f'<h1>{e(v.get("gancho") or p["titular"])}</h1>'
+                  f'<p class="sub a" style="animation-delay:.9s">{e(v.get("sub") or p["sub"])}</p></div>'
                   + ("" if GR.es_fondo(p.get("grafico")) else f'<div class="vgraf">{GR.grafico(p["grafico"], "claro")}</div>' if p.get("grafico") else
                   '<svg class="arcos" viewBox="0 0 34 22"><path d="M3 20a14 14 0 0 1 28 0" fill="none" stroke="#c8ebe6" stroke-width="3.6" stroke-linecap="round"/>'
                   '<path d="M9 20a8 8 0 0 1 16 0" fill="none" stroke="#dddcf9" stroke-width="3.6" stroke-linecap="round"/></svg>'))
@@ -90,30 +158,31 @@ def escena(d, i):
         if GR.es_fondo(p.get("grafico")):
             cuerpo = GR.fondo(p["grafico"]) + cuerpo
             clase = "con-fondo"
-    elif i <= len(claves):
-        c = claves[i - 1]
-        dur = 6.0 if c.get("claro") else 4.2
-        claro = (f'<p class="claro a" style="animation-delay:1.7s"><b>{e(c.get("claro_t","Qué significa"))}</b>{e(c["claro"])}</p>' if c.get("claro") else "")
-        lista = ('<ul class="lista">' + "".join(f'<li class="a" style="animation-delay:{0.9+0.45*k:.2f}s">{e(x)}</li>' for k, x in enumerate(c["lista"])) + "</ul>") if c.get("lista") else ""
-        txt = f'<p class="txt a" style="animation-delay:.9s">{e(c["txt"])}</p>' if c.get("txt") else ""
-        fuente = f'<p class="fuente a" style="animation-delay:{2.1 if claro else 1.3}s">Fuente: {e(c["fuente"])}</p>' if c.get("fuente") else ""
-        if c.get("lista"):
-            dur = 1.6 + 0.45 * len(c["lista"]) + 2.4
+    elif tipo == "clave":
+        txt, lista_c, claro = textos_clave(c, v)
+        t = 0.9
+        html_txt = ""
+        if txt:
+            html_txt += f'<p class="txt a" style="animation-delay:{t:.2f}s">{e(txt)}</p>'
+            t += 0.8
+        if lista_c:
+            html_txt += '<ul class="lista">' + "".join(f'<li class="a" style="animation-delay:{t+0.45*k:.2f}s">{e(x)}</li>' for k, x in enumerate(lista_c)) + "</ul>"
+            t += 0.45 * len(lista_c) + 0.4
+        if claro:
+            html_txt += f'<p class="claro a" style="animation-delay:{t:.2f}s"><b>{e(c.get("claro_t","Qué significa"))}</b>{e(claro)}</p>'
+            t += 0.4
+        fuente = f'<p class="fuente a" style="animation-delay:{t:.2f}s">Fuente: {e(c["fuente"])}</p>' if c.get("fuente") else ""
         cuerpo = (f'<div class="cuerpo"><div class="ico a" style="animation-delay:.05s"><svg viewBox="0 0 24 24">{IC.get(c["icono"], IC["documento"])}</svg></div>'
                   f'<p class="etq a" style="animation-delay:.2s">{e(c["etq"])}</p>'
                   f'<h2 class="a" style="animation-delay:.35s">{e(c["titular"])}</h2>'
-                  f'{txt}{lista}{claro}{fuente}</div>')
+                  f'{html_txt}{fuente}</div>')
         clase = ""
     else:
         ci = d["cierre"]
-        dur = 4.5
-        cuerpo = (f'<div class="cuerpo"><h2 class="a" style="animation-delay:.1s">{e(ci["titular"])}</h2>'
-                  f'<p class="txt a" style="animation-delay:.6s">{e(ci["txt"])}</p>'
-                  f'<p class="web a" style="animation-delay:1.1s">{e(ci["web"])}</p>'
-                  f'<p class="aviso a" style="animation-delay:1.5s">{e(ci["aviso"])}</p></div>')
+        cuerpo = (f'<div class="cuerpo"><h2 class="a" style="animation-delay:.1s">{e(v.get("compartir") or ci["titular"])}</h2>'
+                  f'<p class="web a" style="animation-delay:.5s">{e(ci["web"])}</p>'
+                  f'<p class="aviso a" style="animation-delay:.9s">{e(d["fecha"])} · {e(ci["aviso"])}</p></div>')
         clase = "osc"
-    if d.get("duraciones"):
-        dur = d["duraciones"][i]
     color = "#ffffff" if clase == "osc" else "#17191f"
     page = (f'<!doctype html><html lang="es"><meta charset="utf-8"><style>{CSS.replace("FUENTE", FUENTE)}{GR.CSS}</style><body class="{clase}">'
             f'<section class="s {clase}">{barras(i, total, dur)}<div class="marca">{LOGO.format(c=color)}Monitor político</div>{cuerpo}</section></body></html>')
@@ -121,8 +190,11 @@ def escena(d, i):
 
 
 async def render(entrada, salida, muestras=False):
+    from playwright.async_api import async_playwright  # aquí, para poder validar sin tener playwright
     d = json.load(open(entrada))
-    n = len(d["claves"]) + 2
+    lista = escenas(d)
+    n = len(lista)
+    print(f"vídeo: {n} escenas, {duracion(d)} s", flush=True)
     tmp = pathlib.Path(salida).with_suffix("")
     tmp.mkdir(parents=True, exist_ok=True)
     async with async_playwright() as p:
@@ -130,7 +202,7 @@ async def render(entrada, salida, muestras=False):
         pg = await b.new_page(viewport={"width": W, "height": H})
         partes = []
         for i in range(n):
-            page, dur = escena(d, i)
+            page, dur = escena(d, i, lista)
             html_f = tmp / f"escena-{i+1:02d}.html"
             html_f.write_text(page)
             await pg.goto(html_f.resolve().as_uri())

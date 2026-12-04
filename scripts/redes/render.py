@@ -4,14 +4,80 @@ Uso: python scripts/redes/render.py [carpeta ...]   (sin argumentos: todas las p
      python scripts/redes/render.py --validar carpeta   (solo comprueba el spec, sin generar nada)
 Crea carrusel-01.png ... y video.mp4 junto a spec.json.
 """
-import asyncio, json, pathlib, shutil, sys
+import asyncio, json, pathlib, re, shutil, sys, unicodedata
 AQUI = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import grafico as GR
 
 RAIZ = AQUI.parent.parent / "docs" / "redes"
 IC = json.load(open(AQUI / "iconos.json"))
-LIM = {"titular_portada": 80, "titular": 60, "txt": 170, "claro": 130, "lista": 60}
+LIM = {"titular_portada": 80, "titular": 60, "txt": 170, "claro": 130, "lista": 60,
+       "busqueda": 40, "gancho": 80, "sub": 90, "compartir": 60, "tiktok_titulo": 90, "tiktok_texto": 300}
+# Hashtags que no ayudan a encontrar el vídeo (demasiado genéricos): no se usan en TikTok.
+GENERICOS = {"politica", "espana", "actualidad", "noticias"}
+
+
+def plano(t):
+    """Minúsculas y sin tildes, para comparar textos."""
+    return "".join(ch for ch in unicodedata.normalize("NFD", t.lower()) if unicodedata.category(ch) != "Mn")
+
+
+def valida_video(d):
+    """Bloque «video» y texto de TikTok: el vídeo corto de un solo tema y las reglas de búsqueda."""
+    err = []
+    v = d.get("video")
+    if not isinstance(v, dict):
+        return ["falta «video» (al menos con «busqueda»)"]
+    b = v.get("busqueda", "")
+    if not 3 <= len(b) <= LIM["busqueda"]:
+        err.append(f"video.busqueda: entre 3 y {LIM['busqueda']} caracteres")
+    for k in ("gancho", "sub", "compartir"):
+        if len(v.get(k, "")) > LIM[k]:
+            err.append(f"video.{k} demasiado largo ({len(v[k])} > {LIM[k]})")
+    sel = v.get("claves", [1])
+    n = len(d["claves"])
+    if sel != "todas" and (not isinstance(sel, list) or not sel or len(set(sel)) != len(sel)
+                           or not all(isinstance(i, int) and 1 <= i <= n for i in sel)):
+        err.append(f"video.claves: «todas» o una lista de números entre 1 y {n} sin repetir")
+    tt = d["tiktok"]
+    if len(tt.get("titulo", "")) > LIM["tiktok_titulo"]:
+        err.append(f"tiktok.titulo demasiado largo ({len(tt['titulo'])} > {LIM['tiktok_titulo']})")
+    texto = tt.get("texto", "")
+    if len(texto) > LIM["tiktok_texto"]:
+        err.append(f"tiktok.texto demasiado largo ({len(texto)} > {LIM['tiktok_texto']})")
+    if b and plano(b) not in plano(texto[:150]):
+        err.append("tiktok.texto: la frase de video.busqueda tiene que estar al principio (en los primeros 150 caracteres)")
+    if "hecho con ia" in plano(texto):
+        err.append("tiktok.texto: sin «Hecho con IA» (TikTok ya pone su etiqueta de contenido con IA)")
+    tags = [plano(x) for x in re.findall(r"#(\w+)", texto)]
+    malos = sorted({x for x in tags if x in GENERICOS})
+    if malos:
+        err.append("tiktok.texto: quita los hashtags genéricos " + ", ".join("#" + x for x in malos))
+    if len(tags) > 4:
+        err.append(f"tiktok.texto: como mucho 4 hashtags ({len(tags)})")
+    return err
+
+
+def avisos(d, nombre):
+    """Duración del vídeo y cosas que no bloquean pero conviene mirar."""
+    import video
+    v = d.get("video") or {}
+    dur = video.duracion(d)
+    pedidas, salen = len(video.seleccion(d)), len(video.escenas(d)) - 2
+    av = [f"vídeo de {dur} s con {salen} clave(s)"]
+    if salen < pedidas:
+        av.append(f"aviso: el vídeo pasaba de {video.MAXIMO:.0f} s; se quedan {salen} de las {pedidas} claves pedidas")
+    elif dur > video.OBJETIVO:
+        av.append("aviso: mejor entre 15 y 25 s; quita una clave o usa «breve»")
+    texto = d["tiktok"].get("texto", "")
+    n = len(re.findall(r"#\w+", texto))
+    if n < 3:
+        av.append(f"aviso: tiktok.texto, mejor 3 o 4 hashtags concretos del tema (hay {n})")
+    if re.search(r"\badem[aá]s\b", texto, re.I):
+        av.append("aviso: tiktok.texto, un solo tema por vídeo; lo demás del día, en la web")
+    if v.get("busqueda") and plano(v["busqueda"]) not in plano(d["tiktok"].get("titulo", "")):
+        av.append("aviso: conviene que tiktok.titulo lleve la frase de video.busqueda")
+    return [f"{nombre}: {x}" for x in av]
 
 
 def valida(d, nombre):
@@ -50,6 +116,8 @@ def valida(d, nombre):
         err.append("instagram.texto vacío o de más de 2.200 caracteres")
     if not d["tiktok"].get("titulo") or not d["tiktok"].get("texto"):
         err.append("tiktok: falta titulo o texto")
+    else:
+        err += valida_video(d)
     return [f"{nombre}: {e}" for e in err]
 
 
@@ -62,7 +130,11 @@ def main(args):
     if args and args[0] == "--validar":
         errores = []
         for a in args[1:]:
-            errores += valida(json.load(open(RAIZ / a / "spec.json")), a)
+            d = json.load(open(RAIZ / a / "spec.json"))
+            e = valida(d, a)
+            errores += e
+            if not e:
+                print("\n".join(avisos(d, a)))
         print("\n".join(errores) if errores else "OK")
         sys.exit(1 if errores else 0)
     import carrusel, video

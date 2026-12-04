@@ -137,9 +137,11 @@ def main():
                    + [f"{c['titular']}. {c['txt']}" for c in claves]
                    + ["Busca tu año en la web. Enlace en la biografía."],
         },
+        "video": {"busqueda": f"si naciste en {anio}", "claves": "todas", "breve": True,
+                  "compartir": "Mándaselo a alguien de tu quinta"},
         "tiktok": {
             "titulo": f"Si naciste en {anio}: cuánto han subido el alquiler, la vivienda y los sueldos",
-            "texto": f"Del {anio} a {fin}, con datos oficiales. Busca tu año en la web. Hecho con IA a partir de fuentes públicas. #alquiler #vivienda #sueldos #economía",
+            "texto": f"Si naciste en {anio}: así han cambiado el alquiler, la vivienda, los sueldos y el paro joven hasta {fin}, con datos oficiales. Busca tu año en la web (enlace en la biografía). #alquiler #vivienda #sueldos #economía",
         },
     }
     out = RAIZ / "docs" / "redes" / a.fecha / "spec.json"
