@@ -1,0 +1,72 @@
+{
+ "fecha": "Viernes, 4 de diciembre",
+ "portada": {
+  "titular": "El Tribunal de Cuentas no da por buenas las cuentas de Vox",
+  "sub": "Lo que ha pasado hoy en política, explicado en un minuto.",
+  "grafico": {"tipo": "retrato", "id": "abascal"}
+ },
+ "claves": [
+  {
+   "icono": "lupa",
+   "etq": "Tribunal de Cuentas",
+   "titular": "No ha podido comprobar las cuentas de Vox",
+   "txt": "Dice que le faltó información para saber si las cuentas de 2021 y 2022 reflejan su situación real. Lo llama «opinión denegada».",
+   "claro": "No es una multa. De 25 partidos revisados, solo con Vox y el PDeCAT no ha podido dar una opinión.",
+   "fuente": "Europa Press y EFE"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "La respuesta de Vox",
+   "titular": "Vox dice que lo entregó todo",
+   "txt": "Niega haber ocultado información. Dice que una auditora privada revisó esas mismas cuentas y les dio el visto bueno sin reparos.",
+   "fuente": "Europa Press"
+  },
+  {
+   "icono": "justicia",
+   "etq": "Caso Leire Díez",
+   "titular": "La Fiscalía no pide investigar a Sánchez, por ahora",
+   "txt": "Antes quiere que el juez escuche a Santos Cerdán, Leire Díez y Javier Pérez Dolset, que ya están investigados.",
+   "claro": "Si viera indicios contra Sánchez, el caso iría al Supremo, porque es presidente en funciones.",
+   "fuente": "ElNacional.cat y El Folio"
+  },
+  {
+   "icono": "vivienda",
+   "etq": "Vivienda",
+   "titular": "Faltan viviendas protegidas en las comunidades",
+   "txt": "El Tribunal de Cuentas dice que no hay bastantes para toda la gente que las pide, y que muchas dejan de ser protegidas cuando acaba su plazo.",
+   "claro": "Solo son protegidas para siempre en Baleares, Navarra y el País Vasco.",
+   "fuente": "Infobae"
+  },
+  {
+   "icono": "transporte",
+   "etq": "Galicia",
+   "titular": "Hasta 400 € por sacarte el carné si estás en paro",
+   "txt": "Para jóvenes de 18 a 30 años: 400 euros por el carné de coche y 200 por el de moto (A2). Se piden del 15 de diciembre al 15 de marzo.",
+   "claro": "Hay que llevar un año empadronado en Galicia. Se reparten por orden de llegada hasta que se acabe el dinero.",
+   "fuente": "Diario Oficial de Galicia"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "variante": "color",
+ "instagram": {
+  "texto": "Tribunal de Cuentas y Vox: el Tribunal no da por buenas las cuentas de Vox de 2021 y 2022 porque le faltó información para comprobarlas. No es una multa. Vox niega haber ocultado nada y dice que una auditora privada dio el visto bueno a esas cuentas.\n\nAdemás: la Fiscalía no pide por ahora investigar a Pedro Sánchez en el caso Leire Díez, el Tribunal de Cuentas avisa de que faltan viviendas protegidas, y en Galicia hay hasta 400 euros para el carné de conducir si tienes de 18 a 30 años y estás en paro.\n\nFuentes y más detalle en la web (enlace en la biografía). Contenido elaborado con IA a partir de fuentes públicas.\n\n#TribunalDeCuentas #Vox #vivienda #política #España",
+  "alt": [
+   "Portada: El Tribunal de Cuentas no da por buenas las cuentas de Vox. Lo que ha pasado hoy en política, explicado en un minuto. De fondo, ampliada, una ilustración hecha con IA de Santiago Abascal con una franja oscura sobre los ojos.",
+   "El Tribunal de Cuentas no ha podido comprobar las cuentas de Vox de 2021 y 2022: dice que le faltó información, lo que llama opinión denegada. No es una multa. De 25 partidos revisados, solo con Vox y el PDeCAT no ha podido dar una opinión.",
+   "La respuesta de Vox: niega haber ocultado información y dice que una auditora privada revisó esas mismas cuentas y les dio el visto bueno sin reparos.",
+   "Caso Leire Díez: la Fiscalía no pide por ahora investigar a Pedro Sánchez. Antes quiere que el juez escuche a Santos Cerdán, Leire Díez y Javier Pérez Dolset. Si viera indicios, el caso iría al Supremo.",
+   "Vivienda: el Tribunal de Cuentas dice que faltan viviendas protegidas en las comunidades y que muchas dejan de ser protegidas al acabar su plazo. Solo lo son para siempre en Baleares, Navarra y el País Vasco.",
+   "Galicia: hasta 400 euros por el carné de coche y 200 por el de moto para jóvenes de 18 a 30 años en paro. Se piden del 15 de diciembre al 15 de marzo.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "El Tribunal de Cuentas no da por buenas las cuentas de Vox: qué significa",
+  "texto": "Tribunal de Cuentas y Vox: no ha podido comprobar sus cuentas de 2021 y 2022. Vox dice que lo entregó todo. Además: la Fiscalía y Sánchez, vivienda protegida y ayudas al carné en Galicia. Hecho con IA a partir de fuentes públicas. #TribunalDeCuentas #Vox #política #España"
+ }
+}
