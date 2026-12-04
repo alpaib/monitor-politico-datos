@@ -1,5 +1,212 @@
 [
  {
+  "fecha": "2026-12-04",
+  "titular": "El Tribunal de Cuentas no da por buenas las cuentas de Vox de 2021 y 2022 porque le faltó información para comprobarlas. La Fiscalía no pide por ahora investigar a Sánchez y empieza el recuento oficial de votos.",
+  "resumen": [
+   "El Tribunal de Cuentas no ha podido validar las cuentas de Vox de 2021 y 2022 por falta de información. Vox dice que entregó todo lo que le pidieron.",
+   "La Fiscalía Anticorrupción no pide por ahora investigar a Pedro Sánchez: quiere que el juez escuche antes a Santos Cerdán, Leire Díez y Javier Pérez Dolset.",
+   "Hoy empieza el recuento oficial de las elecciones, que suma el voto desde el extranjero y acaba el lunes. Feijóo y Abascal ya se han reunido para negociar un Gobierno.",
+   "El Gobierno de Melilla anuncia que impugnará el resultado en la ciudad, donde ganó el PSOE. La Delegación del Gobierno dice que no hay ninguna investigación abierta.",
+   "Vivienda y jóvenes: el Tribunal de Cuentas avisa de que falta vivienda protegida en las comunidades, y Galicia abre el 15 de diciembre sus ayudas de hasta 400 euros para el carné de conducir a jóvenes en paro."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "La Fiscalía Anticorrupción no pide por ahora que se investigue a Pedro Sánchez en el caso de Leire Díez, como quería la UCO. Ha pedido al juez Santiago Pedraz que antes tome declaración a Santos Cerdán, Leire Díez y Javier Pérez Dolset, que ya están investigados, para aclarar si Sánchez participó de verdad en sus reuniones y decisiones.",
+      "claro": "No significa que la Fiscalía descarte nada: quiere más datos antes de decidir. Si al final viera indicios suficientes contra Sánchez, el caso tendría que ir al Tribunal Supremo, porque es presidente del Gobierno en funciones. Sánchez dice que lo que le atribuye la UCO es falso.",
+      "src": "ElNacional.cat y El Folio",
+      "url": "https://elfolio.es/fiscalia-cerdan-leire-diez-dolset-investigacion-pedro-sanchez/",
+      "tipo": "prensa",
+      "temas": [
+       "justicia",
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "El BOE publica el acuerdo del Consejo de Ministros del 17 de noviembre que fija cómo tiene que reservar la Administración del Estado una parte de sus contratos públicos para centros especiales de empleo de iniciativa social y empresas de inserción.",
+      "claro": "Son empresas que dan trabajo sobre todo a personas con discapacidad o en riesgo de exclusión. La ley de contratos obliga a reservarles una parte de los contratos públicos; este acuerdo pone las condiciones para los ministerios y organismos del Estado.",
+      "src": "BOE, Orden PJC/1318/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25532",
+      "tipo": "oficial",
+      "temas": [
+       "trabajo",
+       "igualdad"
+      ]
+     },
+     {
+      "txt": "El BOE publica dos órdenes del Ministerio de Transportes que fijan los costes de referencia de 2025 para calcular cuánto se compensa a las empresas por llevar mercancías por mar o por aire desde y hacia Canarias.",
+      "claro": "Son ayudas para que la distancia no encarezca tanto lo que se compra y se vende en las islas. Una orden es para productos agrícolas y otra para el resto de mercancías.",
+      "src": "BOE, Órdenes TRM/1311/2026 y TRM/1312/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25480",
+      "tipo": "oficial",
+      "temas": [
+       "transporte"
+      ],
+      "ccaa": [
+       "canarias"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "El Tribunal de Cuentas, el organismo que revisa las cuentas de los partidos, no da por buenas las de Vox de 2021 y 2022. Dice que le faltó información para comprobar si reflejan su situación económica real: es lo que se llama «opinión denegada». La decisión no fue unánime. Según detalles del informe completo publicados por la prensa, el Tribunal señala cajas con movimientos sin contabilizar, pone en duda los justificantes de más de 1,9 millones pagados en asesorías y avisa de que pasar dinero a su fundación, Disenso, que preside Santiago Abascal, puede poner en riesgo la situación financiera del partido: fueron 5 millones en esos dos años.",
+      "claro": "No es una multa ni una condena: el Tribunal dice que no ha podido comprobar esas cuentas. Por no atender sus peticiones de información, Vox podría ser sancionado por una falta leve, igual que el PDeCAT y el Partido Nacionalista Canario. De los 25 partidos revisados, 7 pasan sin reparos y 13 con salvedades; Izquierda Unida, Más Madrid y Nueva Canarias reciben una opinión desfavorable, y solo con Vox y el PDeCAT el Tribunal no ha podido opinar. El informe completo llegará a las Cortes en los próximos días.",
+      "src": "Europa Press (elDiario.es), EFE (Infobae) y Mundiario",
+      "url": "https://www.eldiario.es/politica/tribunal-cuentas-rechaza-avalar-contabilidad-vox-limitaciones-informacion-entregado_1_13715677.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "Vox niega haber ocultado información al Tribunal de Cuentas. Dice que entregó todo lo que le pidieron y que una auditora privada independiente revisó esas mismas cuentas y les dio el visto bueno sin reparos.",
+      "claro": "La auditoría privada la contrata el propio partido. La del Tribunal de Cuentas es la revisión pública que la ley exige a todos los partidos.",
+      "src": "Europa Press (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/03/vox-niega-que-ocultara-informacion-al-tribunal-de-cuentas-y-subraya-que-una-auditoria-privada-valida-sus-cuentas/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones",
+       "dinero"
+      ]
+     },
+     {
+      "txt": "Hoy empieza el recuento oficial de los votos de las elecciones del 29 de noviembre. Las juntas electorales tienen hasta el lunes 7 y suman el voto de quienes viven en el extranjero: hay 2.663.407 inscritos. Más de 163.000 de esos votos se apartan sin contar, a la espera de lo que decida el Tribunal Supremo sobre la llamada «ley de nietos».",
+      "claro": "El resultado del domingo era provisional y todavía puede cambiar algún escaño. El más ajustado es el último de Asturias: lo ganó el PSOE por 122 votos frente a Frente Amplio. Según las agencias, el voto del extranjero no cambiaría la mayoría absoluta que suman PP y Vox.",
+      "src": "Agencias (PressDigital)",
+      "url": "https://www.pressdigital.es/articulo/politica/2026-12-03/6119699-juntas-electorales-abren-manana-recuento-voto-exterior-escano-asturias-pendiente-122-votos",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "asturias"
+      ]
+     },
+     {
+      "txt": "Alberto Núñez Feijóo y Santiago Abascal se reunieron el miércoles en un hotel de Madrid para empezar a negociar la formación de un Gobierno. En un comunicado conjunto, PP y Vox dicen que hablarán con la máxima discreción, con equipos pequeños cuyos nombres no harán públicos, y que solo anunciarán acuerdos cerrados, «sin cláusulas ocultas».",
+      "claro": "Los dos partidos quieren cerrar un acuerdo en diciembre. Vox todavía no ha dicho si quiere entrar en el Gobierno. Con un acuerdo, Feijóo podría presentarse a la investidura, que todavía no tiene fecha.",
+      "src": "Qué!",
+      "url": "https://www.que.es/2026/12/03/pacto-pp-vox-negociacion-gobierno/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "El Tribunal de Cuentas ha revisado cómo gestionan las 17 comunidades la vivienda protegida en 2023 y 2024. Concluye que hay pocas viviendas protegidas para toda la gente que las pide, y que el problema puede empeorar, porque muchas dejan de ser protegidas cuando se acaba el plazo que marca la ley.",
+      "claro": "En la mayoría de comunidades, una vivienda protegida deja de serlo pasado un tiempo y se puede vender o alquilar a precio libre. Solo es para siempre en Baleares, Navarra y el País Vasco, y el Tribunal recomienda al resto hacer lo mismo. También pide registros de demandantes que funcionen bien y más inspecciones para comprobar que quien vive en esos pisos cumple las condiciones.",
+      "src": "Infobae",
+      "url": "https://www.infobae.com/espana/2026/12/03/el-tribunal-de-cuentas-detecta-fallos-en-la-gestion-autonomica-de-vivienda-protegida-y-advierte-que-el-parque-publico-actual-es-insuficiente/",
+      "tipo": "prensa",
+      "temas": [
+       "vivienda"
+      ],
+      "ccaa": [
+       "baleares",
+       "navarra",
+       "paisvasco",
+       "aragon",
+       "madrid",
+       "cantabria",
+       "asturias",
+       "valenciana",
+       "extremadura",
+       "murcia",
+       "andalucia",
+       "larioja"
+      ]
+     },
+     {
+      "txt": "Galicia: el Diario Oficial de Galicia publica las ayudas de 2027 para jóvenes que se han sacado el carné de conducir: 400 euros por el de coche (B) y 200 por el de moto (A2), que antes eran 150. Son para personas de 18 a 30 años en paro o haciendo prácticas de sus estudios, empadronadas en Galicia desde hace al menos un año. Se pueden pedir del 15 de diciembre al 15 de marzo.",
+      "claro": "Sirven para recuperar parte de lo que ha costado un carné sacado desde el 26 de septiembre de 2025. Los ingresos del hogar no pueden pasar de cinco veces el IPREM. Hay 800.000 euros y se reparten por orden de llegada hasta que se acaben: en la edición anterior hubo 5.732 solicitudes y 2.029 ayudas.",
+      "src": "Diario Oficial de Galicia, Orden de 25 de noviembre de 2026, y Galicia Confidencial",
+      "url": "https://www.galiciaconfidencial.com/noticia/6115276-abrese-prazo-novas-axudas-mocidade-obter-carne-conducir-15-decembro",
+      "tipo": "prensa",
+      "temas": [
+       "trabajo",
+       "transporte"
+      ],
+      "ccaa": [
+       "galicia"
+      ]
+     },
+     {
+      "txt": "Melilla: el Gobierno de la ciudad, del PP, anuncia que hoy pedirá a la Junta Electoral que investigue el censo y que se repitan en Melilla las elecciones generales. Allí ganó el PSOE con el 50% de los votos (19.990), frente al 38% del PP (15.308), y se llevó el diputado de la ciudad. El presidente Juan José Imbroda habla de irregularidades en el censo y en el paso de votantes por la frontera.",
+      "claro": "La Delegación del Gobierno, la Guardia Civil y la Policía dicen que no hay ninguna investigación abierta y que el paso por la frontera de Beni Enzar fue normal ese día. Acusar no es probar: para repetir unas elecciones, la justicia tiene que ver irregularidades graves que cambien el resultado. Ha pasado una vez en Melilla, con las generales de 1989.",
+      "src": "101 TV, El Constitucional y Europa Press (PressDigital)",
+      "url": "https://www.101tv.es/espana/melilla-desafia-el-resultado-de-las-urnas-el-pp-exige-repetir-las-elecciones-por-presuntas-irregularidades/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "melilla"
+      ]
+     },
+     {
+      "txt": "Ceuta: el Gobierno de la ciudad adjudicó en noviembre, por la vía de emergencia, un contrato de hasta 2 millones de euros al Colegio de la Abogacía de Ceuta para dar asistencia legal a los menores que llegaron solos este verano. Paga 234 euros por cada intervención.",
+      "claro": "Según The Objective, los trámites de esos menores estaban parados desde septiembre por falta de abogados. El Gobierno de Ceuta dice que tiene acogidos a 3.840 menores migrantes, un 13% más de los que puede atender su sistema.",
+      "src": "The Objective y Ceuta TV",
+      "url": "https://theobjective.com/espana/2026-12-04/ceuta-adjudica-dos-millones-abogados-menores-migrantes/",
+      "tipo": "prensa",
+      "temas": [
+       "migracion",
+       "justicia"
+      ],
+      "ccaa": [
+       "ceuta"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Presupuestos",
+    "items": [
+     {
+      "txt": "País Vasco: el Parlamento Vasco debate hoy las cuatro enmiendas a la totalidad que ha presentado toda la oposición contra los presupuestos vascos de 2027, de 17.629 millones de euros.",
+      "claro": "Si se rechazan, los presupuestos siguen su camino en el Parlamento. PNV y PSE, que gobiernan juntos, tienen mayoría absoluta. La votación final está prevista el 21 de diciembre.",
+      "src": "Orain y EFE",
+      "url": "https://orain.eus/es/politica/2026/11/26/toda-la-oposicion-enmienda-la-totalidad-los-presupuestos-la-cav-2027/",
+      "tipo": "prensa",
+      "temas": [
+       "dinero"
+      ],
+      "ccaa": [
+       "paisvasco"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Lo que no hemos podido comprobar",
+    "items": [
+     {
+      "txt": "El Mundo publica que el PP negociará con Vox cinco presupuestos, los de toda la legislatura, para un «pacto de legislatura».",
+      "claro": "Ni el PP ni Vox lo han confirmado, y su comunicado conjunto no habla de presupuestos.",
+      "src": "El Mundo (vía PressDigital)",
+      "url": "https://www.pressdigital.es/articulo/economia/2026-12-04/6120587-principales-titulares-periodicos-viernes-4-diciembre",
+      "tipo": "prensa",
+      "temas": [
+       "dinero",
+       "instituciones"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-03",
   "titular": "La UCO pide seguir investigando a Pedro Sánchez por la trama de Leire Díez y él lo niega. Armengol dirigirá el PSOE de forma provisional y Tezanos deja el CIS.",
   "resumen": [

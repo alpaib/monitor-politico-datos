@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "intro": "Las dos ciudades autónomas del norte de África. Su frontera con Marruecos es la única frontera terrestre de la Unión Europea en ese continente: aquí se juntan la migración, la relación con Marruecos, la convivencia entre culturas y una política local propia.",
   "claves": [
     {
@@ -81,7 +81,7 @@
     {
       "id": "menores",
       "t": "Menores que llegan solos",
-      "txt": "Los menores migrantes que llegan sin familia quedan bajo la tutela de la ciudad. Desde 2025, la Ley de Extranjería prevé trasladarlos a otras comunidades cuando un territorio está en «contingencia migratoria», es decir, tiene muchos más menores de los que puede atender, como ha pasado en Canarias, Ceuta y Melilla. Hasta marzo de 2026 se trasladaron 437 desde Ceuta, y el Gobierno decidió mantener el sistema. Tras la entrada de julio, en Ceuta había unos 2.100 menores, según el Ministerio de Juventud e Infancia.",
+      "txt": "Los menores migrantes que llegan sin familia quedan bajo la tutela de la ciudad. Desde 2025, la Ley de Extranjería prevé trasladarlos a otras comunidades cuando un territorio está en «contingencia migratoria», es decir, tiene muchos más menores de los que puede atender, como ha pasado en Canarias, Ceuta y Melilla. Hasta marzo de 2026 se trasladaron 437 desde Ceuta, y el Gobierno decidió mantener el sistema. El 1 de diciembre de 2026, el Gobierno contó 3.835 menores en el sistema de la ciudad y dijo que 398 habían salido hacia la Península: 182 para reunirse con su familia y 216 trasladados a otras comunidades.",
       "fuentes": [
         {
           "t": "Ministerio de Política Territorial: balance de traslados",
@@ -98,6 +98,10 @@
         {
           "t": "Euronews: 2.100 menores siguen en Ceuta",
           "url": "https://es.euronews.com/2026/09/12/2100-inmigrantes-menores-y-practicamente-11000-adultos-siguen-en-ceuta"
+        },
+        {
+          "t": "Ceuta TV: datos de la ministra portavoz, Elma Saiz (1 de diciembre de 2026)",
+          "url": "https://www.ceutatv.com/sociedad/ceuta-registra-17016-retornos-marruecos-mantiene-4900-adultos-recursos-acogida/20261201130053262768.html"
         }
       ]
     },

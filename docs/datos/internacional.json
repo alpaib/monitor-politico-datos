@@ -1,44 +1,44 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,482",
+   "valor": "1,474",
    "u": "€ por litro",
-   "fecha": "2026-12-01",
-   "cambio": "2,3 céntimos menos que el 27 de noviembre",
-   "tend": "baja",
+   "fecha": "2026-12-03",
+   "cambio": "0,1 céntimos más que el día antes: primera subida tras varias semanas de bajadas",
+   "tend": "sube",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica, vía El Folio",
-    "url": "https://elfolio.es/precio-gasolina-y-diesel-1-diciembre-2026/"
+    "t": "Autopista, con datos de dieselogasolina.com",
+    "url": "https://www.autopista.es/noticias-motor/gasolina-diesel-vuelven-subir-justo-antes-puente-llenar-deposito-ya-es-mas-caro_337191_102.html"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,713",
+   "valor": "1,708",
    "u": "€ por litro",
-   "fecha": "2026-12-01",
-   "cambio": "2,4 céntimos menos que el 27 de noviembre",
-   "tend": "baja",
+   "fecha": "2026-12-03",
+   "cambio": "0,1 céntimos más que el día antes: primera subida tras varias semanas de bajadas",
+   "tend": "sube",
    "fuente": {
-    "t": "Ministerio para la Transición Ecológica, vía El Folio",
-    "url": "https://elfolio.es/precio-gasolina-y-diesel-1-diciembre-2026/"
+    "t": "Autopista, con datos de dieselogasolina.com",
+    "url": "https://www.autopista.es/noticias-motor/gasolina-diesel-vuelven-subir-justo-antes-puente-llenar-deposito-ya-es-mas-caro_337191_102.html"
    }
   },
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "94,79",
+   "valor": "92,94",
    "u": "dólares por barril",
-   "fecha": "2026-12-01",
-   "cambio": "Un 4,8% más en un día, tras nuevos incidentes en Ormuz",
-   "tend": "sube",
+   "fecha": "2026-12-03",
+   "cambio": "Un 2,5% menos en un día: suben las reservas de crudo de Estados Unidos",
+   "tend": "baja",
    "fuente": {
-    "t": "El Folio",
-    "url": "https://elfolio.es/precio-del-petroleo-hoy-1-de-diciembre-de-2026/"
+    "t": "EFE (Infobae)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/03/el-crudo-brent-cae-251-hasta-9294-dolares-entre-perspectivas-de-superavit-de-oferta/"
    }
   },
   {
@@ -69,6 +69,33 @@
   }
  ],
  "noticias": [
+  {
+   "id": "rey-ceuta-regiones",
+   "fecha": "2026-12-03",
+   "region": "Unión Europea",
+   "tema": "migracion",
+   "titular": "Felipe VI y Vivas piden en Bruselas más apoyo europeo para Ceuta",
+   "txt": "En el pleno del Comité Europeo de las Regiones, en Bruselas, el rey Felipe VI llamó «gravísimo atentado» contra las fronteras españolas y europeas a la entrada masiva en Ceuta del verano y pidió solidaridad a la UE. El presidente de Ceuta, Juan Jesús Vivas, pidió apoyo europeo para que la ciudad vuelva a la normalidad, reforzar la frontera con ayuda de Frontex y devolver a quienes entraron de forma irregular.",
+   "claro": "Fue el primer pleno en el que Ceuta participa como miembro de la delegación española, en turnos con Melilla. Por ahora son peticiones: la UE no ha anunciado nuevas ayudas ni medios para Ceuta.",
+   "src": "EFE (Infobae)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/03/felipe-vi-y-vivas-piden-en-bruselas-solidaridad-y-mas-respaldo-de-la-ue-para-ceuta/",
+   "tipo": "prensa",
+   "ccaa": [
+    "ceuta"
+   ]
+  },
+  {
+   "id": "tjue-jove-salvado",
+   "fecha": "2026-12-03",
+   "region": "Unión Europea",
+   "tema": "ue",
+   "titular": "La justicia europea no frena la amnistía de Jové y Salvadó",
+   "txt": "El Tribunal de Justicia de la UE ha rechazado las preguntas del Tribunal Superior de Justicia de Cataluña sobre si se puede amnistiar a Josep Maria Jové y Lluís Salvadó, dirigentes de ERC acusados de malversación por el referéndum del 1 de octubre de 2017. Entre otras cosas, dice que no cuenta como daño al dinero de la UE lo que España dejaría de aportarle si una parte del país se independizara.",
+   "claro": "La ley de amnistía no se aplica a delitos que perjudiquen el dinero de la UE. Ahora el tribunal catalán tiene que decidir si les aplica la amnistía; no hay fecha.",
+   "src": "Infobae",
+   "url": "https://www.infobae.com/espana/2026/12/03/el-tribunal-de-justicia-de-la-union-europea-allana-la-amnistia-para-josep-maria-jove-y-lluis-salvado-dos-de-los-principales-organizadores-del-1-o/",
+   "tipo": "prensa"
+  },
   {
    "id": "naufragio-mauritania",
    "fecha": "2026-12-02",
