@@ -6,7 +6,7 @@
    "El Comité Federal del PSOE aprueba hoy una gestora de 22 personas, presidida por Francina Armengol, que dirigirá el partido hasta que elija nuevo líder.",
    "Ione Belarra dimite como secretaria general de Podemos, que se ha quedado sin representación propia en el Congreso. El partido elegirá nueva dirección en marzo.",
    "El PP de Melilla anuncia que llevará a la Junta Electoral las irregularidades que dice haber visto el 29 de noviembre. El PSOE le pide que acepte el resultado.",
-   "Empieza el puente de diciembre: Tráfico prevé 7,5 millones de viajes largos por carretera hasta el martes, un 6% más que el año pasado.",
+   "Vivienda: el BOE publica la ley de Castilla-La Mancha que permite hacer vivienda protegida en suelo para comercios u oficinas que está sin usar y acorta los trámites en los pueblos.",
    "Ceuta: desde agosto han vuelto a Marruecos 17.016 de las personas que entraron en la ciudad, según el Gobierno. El presidente de la ciudad pide ayuda a Frontex."
   ],
   "secciones": [
@@ -77,6 +77,19 @@
    {
     "t": "Comunidades autónomas",
     "items": [
+     {
+      "txt": "Castilla-La Mancha: el BOE publica la ley regional de medidas urgentes para la vivienda (Ley 7/2026). Permite construir vivienda con protección pública en suelo reservado para comercios u oficinas que está sin usar, crea programas para renovar barrios garantizando antes una nueva vivienda a quienes viven en ellos y acorta los trámites de los planes de vivienda en los pueblos. También permite convertir en viviendas edificios de la Junta.",
+      "claro": "No baja precios ni da ayudas directas: busca que haya más suelo y menos trámites para construir vivienda protegida. Según el Gobierno regional, se podrá construir hasta un 20% más en esos terrenos y los trámites de los planes rurales se reducirán a la mitad. La ley ya se publicó en el diario oficial de la región el 29 de octubre; el BOE la recoge ahora, como hace con todas las leyes autonómicas.",
+      "src": "BOE, Ley 7/2026 de Castilla-La Mancha, y Gobierno de Castilla-La Mancha",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25580",
+      "tipo": "oficial",
+      "temas": [
+       "vivienda"
+      ],
+      "ccaa": [
+       "castillalamancha"
+      ]
+     },
      {
       "txt": "Melilla: el PP de la ciudad anuncia que presentará un escrito a la Junta Electoral con las irregularidades que dice haber visto en las elecciones generales, en las que ganó el PSOE por 4.682 votos. El Gobierno de la ciudad, del PP, pide repetirlas. El PSOE de Melilla responde que «los votos de todos los melillenses valen lo mismo» y pide al presidente, Juan José Imbroda, que acepte el resultado.",
       "claro": "Durante el recuento, la Junta Electoral no puede anular votos: solo corrige errores. Para anular, hay que recurrir al Tribunal Supremo en los tres días siguientes a la proclamación de los elegidos, y solo se repite la votación si las irregularidades cambian el reparto de escaños. La Delegación del Gobierno dijo el jueves que no hay ninguna investigación abierta.",
