@@ -1,5 +1,99 @@
 [
  {
+  "fecha": "2026-12-05",
+  "titular": "El PSOE nombra hoy la dirección provisional que sustituye a Pedro Sánchez, y Ione Belarra deja el liderazgo de Podemos.",
+  "resumen": [
+   "El Comité Federal del PSOE aprueba hoy una gestora de 22 personas, presidida por Francina Armengol, que dirigirá el partido hasta que elija nuevo líder.",
+   "Ione Belarra dimite como secretaria general de Podemos, que se ha quedado sin representación propia en el Congreso. El partido elegirá nueva dirección en marzo.",
+   "El PP de Melilla anuncia que llevará a la Junta Electoral las irregularidades que dice haber visto el 29 de noviembre. El PSOE le pide que acepte el resultado.",
+   "Empieza el puente de diciembre: Tráfico prevé 7,5 millones de viajes largos por carretera hasta el martes, un 6% más que el año pasado.",
+   "Igualdad: el Poder Judicial propone medidas para proteger mejor a las mujeres de pueblos que sufren violencia de género."
+  ],
+  "secciones": [
+   {
+    "t": "Gobierno de España",
+    "items": [
+     {
+      "txt": "Tráfico (DGT) pone en marcha la operación especial del puente de la Constitución y la Inmaculada. Prevé 7,5 millones de desplazamientos largos por carretera hasta la medianoche del martes 8, un 6% más que en 2025.",
+      "claro": "Si viajas estos días, habrá más tráfico a la salida y a la vuelta del puente. Ya se aplican las normas en vigor desde el 1 de octubre: si nieva, hay que ir por el carril derecho y no se puede adelantar.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/04/hoy-sera-noticia-sabado-5-de-diciembre/",
+      "tipo": "prensa",
+      "temas": [
+       "transporte"
+      ]
+     },
+     {
+      "txt": "El Consejo General del Poder Judicial, el órgano que gobierna a los jueces, ha preparado una guía para proteger mejor a las mujeres del medio rural que sufren violencia de género.",
+      "claro": "En un pueblo pequeño, víctima y agresor suelen cruzarse a diario. Por eso la guía propone proteger el anonimato de los testigos, salas de espera separadas en los juzgados y, en lugar de solo órdenes de alejamiento, prohibir al agresor vivir en el mismo pueblo que la víctima.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/04/temas-del-dia-de-efe-espana-del-sabado-5-de-diciembre-de-2026/",
+      "tipo": "prensa",
+      "temas": [
+       "igualdad",
+       "justicia"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Congreso y Senado",
+    "items": [
+     {
+      "txt": "El Comité Federal del PSOE, su máximo órgano entre congresos, se reúne hoy a las 11.00 en Madrid con un solo punto: aprobar una gestora de 22 personas de todas las federaciones, presidida por Francina Armengol. La ha preparado la secretaria de Organización, Rebeca Torró, y está pactada con las federaciones regionales.",
+      "claro": "Una gestora es una dirección provisional. Llevará el PSOE desde la salida de Pedro Sánchez de la Secretaría General hasta un congreso extraordinario que elegirá a su sucesor, todavía sin fecha. Sánchez sigue como presidente del Gobierno en funciones.",
+      "src": "EFE (Infobae)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/04/hoy-sera-noticia-sabado-5-de-diciembre/",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     },
+     {
+      "txt": "Ione Belarra dimite como secretaria general de Podemos y no se presentará a la reelección. Convoca una asamblea ciudadana en marzo para elegir una nueva dirección. Podemos no consiguió representación propia en las elecciones del 29 de noviembre.",
+      "claro": "Tres personas vinculadas a Podemos sí tendrán escaño porque fueron en las listas de ERC y de Compromís. Tras las elecciones, ya han dejado la dirección de su partido Pedro Sánchez en el PSOE y Belarra en Podemos.",
+      "src": "Canal Sur y El Diario de Madrid",
+      "url": "https://www.canalsur.es/noticias/espana/belarra-dimite-secretaria-general-quedar_1_1459015.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Comunidades autónomas",
+    "items": [
+     {
+      "txt": "Melilla: el PP de la ciudad anuncia que presentará un escrito a la Junta Electoral con las irregularidades que dice haber visto en las elecciones generales, en las que ganó el PSOE por 4.682 votos. El Gobierno de la ciudad, del PP, pide repetirlas. El PSOE de Melilla responde que «los votos de todos los melillenses valen lo mismo» y pide al presidente, Juan José Imbroda, que acepte el resultado.",
+      "claro": "Durante el recuento, la Junta Electoral no puede anular votos: solo corrige errores. Para anular, hay que recurrir al Tribunal Supremo en los tres días siguientes a la proclamación de los elegidos, y solo se repite la votación si las irregularidades cambian el reparto de escaños. La Delegación del Gobierno dijo el jueves que no hay ninguna investigación abierta.",
+      "src": "Estrella Digital y EFE (Infobae)",
+      "url": "https://www.estrelladigital.es/espana/melilla-repetir-elecciones-29n-imbroda-junta-electoral-ley-anular-escano-4682-votos/20261204120000454609.html",
+      "tipo": "prensa",
+      "temas": [
+       "instituciones"
+      ],
+      "ccaa": [
+       "melilla"
+      ]
+     }
+    ]
+   }
+  ],
+  "semana": {
+   "desde": "2026-11-30",
+   "hasta": "2026-12-05",
+   "titular": "La semana después de las elecciones: PP y Vox empiezan a negociar un Gobierno y el PSOE y Podemos cambian de dirección.",
+   "puntos": [
+    "El PP ganó las elecciones del 29 de noviembre. Con Vox suma 184 de los 350 diputados en el recuento provisional; el oficial, con el voto desde el extranjero, acaba el lunes 7.",
+    "Feijóo y Abascal se reunieron el miércoles para negociar un Gobierno. Quieren cerrar un acuerdo en diciembre; la investidura sería, previsiblemente, en enero.",
+    "Pedro Sánchez dejó la dirección del PSOE y sigue como presidente en funciones. Hoy el PSOE nombra una gestora presidida por Francina Armengol, e Ione Belarra deja el liderazgo de Podemos.",
+    "El paro registrado de noviembre es el más bajo para ese mes desde 2007, pero entre los menores de 25 años hay 14.395 parados más que hace un año.",
+    "La UCO pidió seguir investigando a Pedro Sánchez en el caso Leire Díez y la Fiscalía no lo pide por ahora. El Tribunal de Cuentas no ha podido validar las cuentas de Vox de 2021 y 2022."
+   ]
+  }
+ },
+ {
   "fecha": "2026-12-04",
   "titular": "El Tribunal de Cuentas no da por buenas las cuentas de Vox de 2021 y 2022 porque le faltó información para comprobarlas. La Fiscalía no pide por ahora investigar a Sánchez y empieza el recuento oficial de votos.",
   "resumen": [
