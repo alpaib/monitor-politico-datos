@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-05",
- "generado": "2026-12-05T06:26:34+00:00",
+ "generado": "2026-12-05T08:21:42+00:00",
  "ccaa": {
   "andalucia": {
    "boletin": "BOJA",
@@ -41,6 +41,13 @@
    "boletin": "BOIB",
    "portada": "https://www.caib.es/eboibfront/es",
    "items": [
+    {
+     "titulo": "BOIB Núm 156/2026",
+     "url": "https://www.caib.es/eboibfront/es/2026/12370",
+     "fecha": "2026-12-05",
+     "seccion": "Boletines publicados",
+     "disposicion": false
+    },
     {
      "titulo": "BOIB Núm 155/2026",
      "url": "https://www.caib.es/eboibfront/es/2026/12369",
@@ -458,8 +465,121 @@
   "madrid": {
    "boletin": "BOCM",
    "portada": "https://www.bocm.es/",
-   "items": [],
-   "estado": "vacio"
+   "items": [
+    {
+     "titulo": "Convenio colectivo – Resolución de 12 de noviembre de 2026, de la Dirección General de Trabajo de la Consejería de Economía, Hacienda y Empleo, sobre registro, depósito y publicación del acta de 29 de octubre de 2026, de la Comisión Negociadora por la que aprueba el calendario laboral y la prórroga para el año 2027 del convenio colectivo del Sector de la Construcción y Obras Públicas (Código n.o 28001055011982) Orden Nº 1 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-1 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-1",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio colectivo – Resolución de 12 de noviembre de 2026, de la Dirección General de Trabajo de la Consejería de Economía, Hacienda y Empleo, sobre registro, depósito y publicación del Convenio Colectivo del Sector Limpieza de Edificios y Locales suscrito por las organizaciones empresariales AELMA y ASPEL y por la representación sindical CC. OO. y UGT (código n.o 28002585011981) Orden Nº 2 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-2 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-2",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda tercera de 4 de noviembre de 2026, de prórroga del convenio en materia de asistencia jurídica entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y Metro de Madrid, S. A., de fecha 7 de noviembre de 2023 Orden Nº 3 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-3 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-3",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda de 6 de noviembre de 2026, de modificación del convenio de 23 de diciembre de 2025, entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y el Colegio Oficial de Farmacéuticos de Madrid, para la concesión directa por razones excepcionales de interés público y social de una subvención por un importe total de 346.593,03 euros, destinada a financiar el desarrollo de servicios farmacéuticos asistenciales en la farmacia rural en los municipios de menos de 2.500 habitantes de la Comunidad de Madrid Orden Nº 4 del Boletín Nº 292 / año 2026 con CVE",
+     "url": "https://www.bocm.es/bocm-20261205-4",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda de 9 de noviembre de 2026, de prórroga del convenio en materia de asistencia jurídica entre la Comunidad de Madrid (Consejería de Presidencia, Justicia y Administración Local) y la Institución Ferial de Madrid (IFEMA Madrid) Orden Nº 5 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-5 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-5",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 21 de octubre de 2026, entre la Comunidad de Madrid, a través de la Consejería de Sanidad, el Servicio Madrileño de Salud y la entidad Sanitas Mayores, S. L., para el establecimiento de un depósito de medicamentos vinculado a una oficina de farmacia en centros residenciales Orden Nº 6 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-6 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-6",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 12 de noviembre de 2026, entre la Comunidad de Madrid, a través de la Consejería de Sanidad, el Servicio Madrileño de Salud y la Asociación Española de Aniridia AEA, para mejorar la calidad de vida de los pacientes con aniridia, mediante el acompañamiento en los centros sanitarios del Servicio Madrileño de Salud, a través de actividades de apoyo e información Orden Nº 7 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-7 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-7",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 19 de octubre de 2026, entre la Comunidad de Madrid a través de la Consejería de Medio Ambiente, Agricultura e Interior, el Instituto Madrileño de Investigación y Desarrollo Rural, Agrario y Alimentario (IMIDRA) y la Universidad Pontificia Comillas, a través del Madrid Culinary Campus, para la creación de la cátedra “Gastronomía, territorio y sector agroalimentario” Orden Nº 8 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-8 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-8",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda de 5 de noviembre de 2026, de prórroga para el año 2027, del convenio de colaboración entre la Comunidad de Madrid y la Mancomunidad Sierra Oeste para la realización de actuaciones contra la violencia de género y para la promoción de la igualdad de oportunidades entre mujeres y hombres Orden Nº 9 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-9 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-9",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda de 5 de noviembre de 2026, de prórroga para el año 2027, del convenio de colaboración entre la Comunidad de Madrid y la Mancomunidad Los Pinares para la realización de actuaciones contra la violencia de género y para la promoción de la igualdad de oportunidades entre mujeres y hombres Orden Nº 10 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-10 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-10",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda de 5 de noviembre de 2026, de prórroga para el año 2027, del convenio de colaboración entre la Comunidad de Madrid y el Ayuntamiento Orden Nº 11 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-11 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-11",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Adenda de 5 de noviembre de 2026, de prórroga para el año 2027, del convenio de colaboración entre la Comunidad de Madrid y la Mancomunidad Las Vegas, para la realización de actuaciones contra la violencia de género y para la promoción de la igualdad de oportunidades entre mujeres y hombres Orden Nº 12 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-12 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-12",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 10 de noviembre de 2026, entre la Comunidad de Madrid, a través de la Consejería de Cultura, Turismo y Deporte, y el Comité Olímpico Español para la colaboración en la realización del proyecto “Tod@s Olímpic@s” Orden Nº 13 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-13 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-13",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 6 de noviembre de 2026, entre la Comunidad de Madrid, a través de la Consejería de Cultura, Turismo y Deporte, y el Ayuntamiento de San Sebastián de los Reyes, para el desarrollo de los proyectos “Prescripción ejercicio físico con taller de iniciación: receta deportiva atención primaria” y “Prescripción ejercicio físico taller de iniciación: receta deportiva pacientes oncológicos” en el marco de la XI edición del Programa de colaboración institucional en proyectos de actividad física y salud Orden Nº 14 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-14 publicado el ",
+     "url": "https://www.bocm.es/bocm-20261205-14",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "Convenio – Convenio de 10 de noviembre de 2026, entre la Comunidad de Madrid, a través de la Consejería de Cultura, Turismo y Deporte, y el Ayuntamiento de Valdemoro, para el desarrollo del Proyecto «Valdemoro se Mueve 2.5» en el marco de la XI edición del Programa de colaboración institucional en proyectos de actividad física y salud Orden Nº 15 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-15 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-15",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    },
+    {
+     "titulo": "– El Boalo. Régimen económico. Extracto convocatoria subvenciones Orden Nº 16 del Boletín Nº 292 / año 2026 con CVE BOCM-20261205-16 publicado el Sábado, Diciembre 5, 2026 - Boletín Oficial de la Comunidad de Madrid.",
+     "url": "https://www.bocm.es/bocm-20261205-16",
+     "fecha": null,
+     "seccion": "Último boletín",
+     "disposicion": false
+    }
+   ],
+   "estado": "ok"
   },
   "murcia": {
    "boletin": "BORM",

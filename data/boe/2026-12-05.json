@@ -1,0 +1,3546 @@
+{
+ "status": {
+  "code": "200",
+  "text": "ok"
+ },
+ "data": {
+  "sumario": {
+   "metadatos": {
+    "publicacion": "BOE",
+    "fecha_publicacion": "20261205"
+   },
+   "diario": [
+    {
+     "numero": "302",
+     "sumario_diario": {
+      "identificador": "BOE-S-2026-302",
+      "url_pdf": {
+       "szBytes": "383499",
+       "szKBytes": "375",
+       "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-S-2026-302.pdf"
+      }
+     },
+     "seccion": [
+      {
+       "codigo": "1",
+       "nombre": "I. Disposiciones generales",
+       "departamento": [
+        {
+         "codigo": "9562",
+         "nombre": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+         "epigrafe": [
+          {
+           "nombre": "Organización",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25570",
+             "control": "2026/18944",
+             "titulo": "Orden AUC/1326/2026, de 26 de noviembre, por la que se crea la Oficina Consular Honoraria de España en Numea, con categoría de Consulado Honorario, y se modifica la categoría de la Oficina Consular Honoraria de España en Papeete.",
+             "url_pdf": {
+              "szBytes": "203370",
+              "szKBytes": "199",
+              "pagina_inicial": "166240",
+              "pagina_final": "166241",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25570.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25570",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25570"
+            },
+            {
+             "identificador": "BOE-A-2026-25571",
+             "control": "2026/18945",
+             "titulo": "Orden AUC/1327/2026, de 26 de noviembre, por la que se crea la Oficina Consular Honoraria de España en Santo Domingo Este, con categoría de Consulado Honorario, en la República Dominicana.",
+             "url_pdf": {
+              "szBytes": "202320",
+              "szKBytes": "198",
+              "pagina_inicial": "166242",
+              "pagina_final": "166243",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25571.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25571",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25571"
+            },
+            {
+             "identificador": "BOE-A-2026-25572",
+             "control": "2026/18946",
+             "titulo": "Orden AUC/1328/2026, de 26 de noviembre, por la que se crea la Oficina Consular Honoraria en Valera, con categoría de Viceconsulado Honorario, y se modifica la circunscripción consular de la Oficina Consular Honoraria en Mérida, en la República Bolivariana de Venezuela.",
+             "url_pdf": {
+              "szBytes": "201325",
+              "szKBytes": "197",
+              "pagina_inicial": "166244",
+              "pagina_final": "166245",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25572.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25572",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25572"
+            },
+            {
+             "identificador": "BOE-A-2026-25573",
+             "control": "2026/18947",
+             "titulo": "Orden AUC/1329/2026, de 26 de noviembre, por la que se crean las Oficinas Consulares Honorarias de España en Banská Bystrica, Zilina y Nitra, con categoría de Consulados Honorarios, en la República Eslovaca.",
+             "url_pdf": {
+              "szBytes": "206371",
+              "szKBytes": "202",
+              "pagina_inicial": "166246",
+              "pagina_final": "166248",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25573.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25573",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25573"
+            },
+            {
+             "identificador": "BOE-A-2026-25574",
+             "control": "2026/18948",
+             "titulo": "Orden AUC/1330/2026, de 26 de noviembre, por la que se crean las Oficinas Consulares Honorarias de España en Punta del Este, Colonia del Sacramento y Salto, con categoría de Consulados Honorarios, en la República Oriental del Uruguay.",
+             "url_pdf": {
+              "szBytes": "204727",
+              "szKBytes": "200",
+              "pagina_inicial": "166249",
+              "pagina_final": "166251",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25574.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25574",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25574"
+            },
+            {
+             "identificador": "BOE-A-2026-25575",
+             "control": "2026/18949",
+             "titulo": "Orden AUC/1331/2026, de 26 de noviembre, por la que se eleva a la categoría de Consulado Honorario la Oficina Consular Honoraria de España en Thorshavn (Islas Feroe).",
+             "url_pdf": {
+              "szBytes": "199240",
+              "szKBytes": "195",
+              "pagina_inicial": "166252",
+              "pagina_final": "166253",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25575.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25575",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25575"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "5140",
+         "nombre": "MINISTERIO DE HACIENDA",
+         "epigrafe": [
+          {
+           "nombre": "Tabaco. Precios",
+           "item": {
+            "identificador": "BOE-A-2026-25576",
+            "control": "2026/19248",
+            "titulo": "Resolución de 4 de diciembre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área del Monopolio.",
+            "url_pdf": {
+             "szBytes": "373978",
+             "szKBytes": "365",
+             "pagina_inicial": "166254",
+             "pagina_final": "166263",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25576.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25576",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25576"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "1040",
+         "nombre": "COMISIÓN NACIONAL DEL MERCADO DE VALORES",
+         "epigrafe": [
+          {
+           "nombre": "Instituciones de inversión colectiva",
+           "item": {
+            "identificador": "BOE-A-2026-25577",
+            "control": "2026/19163",
+            "titulo": "Circular 2/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, por la que se modifican la Circular 4/2008, de 11 de septiembre, la Circular 6/2009, de 9 de diciembre, la Circular 3/2022, de 21 de julio y la Circular 1/2014, de 26 de febrero.",
+            "url_pdf": {
+             "szBytes": "274158",
+             "szKBytes": "268",
+             "pagina_inicial": "166264",
+             "pagina_final": "166277",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25577.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25577",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25577"
+           }
+          },
+          {
+           "nombre": "Mercado de valores",
+           "item": {
+            "identificador": "BOE-A-2026-25578",
+            "control": "2026/18863",
+            "titulo": "Circular 1/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, relativa a los informes financieros semestrales a publicar por los emisores con valores admitidos a negociación en mercados regulados.",
+            "url_pdf": {
+             "szBytes": "3094370",
+             "szKBytes": "3022",
+             "pagina_inicial": "166278",
+             "pagina_final": "166330",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25578.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25578",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25578"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "8060",
+         "nombre": "COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA",
+         "epigrafe": [
+          {
+           "nombre": "Espectáculos públicos y actividades recreativas",
+           "item": {
+            "identificador": "BOE-A-2026-25579",
+            "control": "2026/18955",
+            "titulo": "Ley 6/2026, de 1 de octubre, de Espectáculos Públicos y Actividades Recreativas de Castilla-La Mancha.",
+            "url_pdf": {
+             "szBytes": "623457",
+             "szKBytes": "609",
+             "pagina_inicial": "166331",
+             "pagina_final": "166387",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25579.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25579",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25579"
+           }
+          },
+          {
+           "nombre": "Urbanismo",
+           "item": {
+            "identificador": "BOE-A-2026-25580",
+            "control": "2026/18956",
+            "titulo": "Ley 7/2026, de 23 de octubre, de medidas urgentes para la movilización de suelo, el impulso de la vivienda y la simplificación urbanística de Castilla-La Mancha.",
+            "url_pdf": {
+             "szBytes": "353225",
+             "szKBytes": "345",
+             "pagina_inicial": "166388",
+             "pagina_final": "166414",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25580.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25580",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25580"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "8080",
+         "nombre": "COMUNIDAD AUTÓNOMA DE EXTREMADURA",
+         "epigrafe": [
+          {
+           "nombre": "Ayudas",
+           "item": {
+            "identificador": "BOE-A-2026-25581",
+            "control": "2026/18957",
+            "titulo": "Decreto-ley 6/2026, de 27 de octubre, por el que se regula la concesión de ayuda extraordinaria a explotaciones de cereza afectadas por adversidades climáticas y la concesión de ayuda de emergencia a explotaciones de cereal y apícolas por el incremento de costes provocado por la crisis en oriente próximo y se modifica la Ley 6/2015, de 24 de marzo, agraria de Extremadura.",
+            "url_pdf": {
+             "szBytes": "2083292",
+             "szKBytes": "2034",
+             "pagina_inicial": "166415",
+             "pagina_final": "166447",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25581.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25581",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25581"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "2A",
+       "nombre": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+       "departamento": [
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-25582",
+            "control": "2026/19122",
+            "titulo": "Resolución de 26 de noviembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se corrigen errores en la de 16 de noviembre de 2026, por la que se resuelve el concurso para la provisión de notarías vacantes, convocado por Resolución de 14 de octubre de 2026, y se dispone su publicación y comunicación a las comunidades autónomas para que se proceda a los nombramientos.",
+            "url_pdf": {
+             "szBytes": "210517",
+             "szKBytes": "206",
+             "pagina_inicial": "166448",
+             "pagina_final": "166449",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25582.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25582",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25582"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9590",
+         "nombre": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+         "epigrafe": [
+          {
+           "nombre": "Ceses y nombramientos",
+           "item": {
+            "identificador": "BOE-A-2026-25583",
+            "control": "2026/18964",
+            "titulo": "Orden EFD/1332/2026, de 26 de noviembre, por la que se dispone el cese y nombramiento de miembros del Consejo Escolar del Estado por el grupo del profesorado de la enseñanza pública y privada.",
+            "url_pdf": {
+             "szBytes": "196315",
+             "szKBytes": "192",
+             "pagina_inicial": "166450",
+             "pagina_final": "166451",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25583.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25583",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25583"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9565",
+         "nombre": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-25584",
+            "control": "2026/18965",
+            "titulo": "Resolución de 25 de noviembre de 2026, de la Presidencia de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 1 de septiembre de 2026.",
+            "url_pdf": {
+             "szBytes": "237638",
+             "szKBytes": "232",
+             "pagina_inicial": "166452",
+             "pagina_final": "166453",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25584.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25584",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25584"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Nombramientos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25585",
+             "control": "2026/18875",
+             "titulo": "Resolución de 24 de noviembre de 2026, de la Universidad de Girona, por la que se nombra Catedrático de Universidad a don Marc Yeste Oliveras.",
+             "url_pdf": {
+              "szBytes": "193320",
+              "szKBytes": "189",
+              "pagina_inicial": "166454",
+              "pagina_final": "166454",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25585.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25585",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25585"
+            },
+            {
+             "identificador": "BOE-A-2026-25586",
+             "control": "2026/18768",
+             "titulo": "Resolución de 25 de noviembre de 2026, de la Universidad Complutense de Madrid, por la que se nombra personal funcionario de cuerpos docentes universitarios.",
+             "url_pdf": {
+              "szBytes": "210575",
+              "szKBytes": "206",
+              "pagina_inicial": "166455",
+              "pagina_final": "166456",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25586.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25586",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25586"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "2B",
+       "nombre": "II. Autoridades y personal. - B. Oposiciones y concursos",
+       "departamento": [
+        {
+         "codigo": "1820",
+         "nombre": "CONSEJO GENERAL DEL PODER JUDICIAL",
+         "epigrafe": [
+          {
+           "nombre": "Carreras Judicial y Fiscal",
+           "item": {
+            "identificador": "BOE-A-2026-25587",
+            "control": "2026/19183",
+            "titulo": "Acuerdo de 1 de diciembre de 2026, de la Comisión de Selección prevista en el artículo 305 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, por el que se publica la relación de aspirantes que han superado la primera fase de las pruebas selectivas convocadas por Acuerdo de 29 de octubre de 2025.",
+            "url_pdf": {
+             "szBytes": "512064",
+             "szKBytes": "500",
+             "pagina_inicial": "166457",
+             "pagina_final": "166464",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25587.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25587",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25587"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpo de Letrados de la Administración de Justicia",
+           "item": {
+            "identificador": "BOE-A-2026-25588",
+            "control": "2026/19062",
+            "titulo": "Orden PJC/1333/2026, de 1 de diciembre, por la que se convoca concurso específico para la provisión de puestos de trabajo para el Cuerpo de Letrados de la Administración de Justicia.",
+            "url_pdf": {
+             "szBytes": "503894",
+             "szKBytes": "492",
+             "pagina_inicial": "166465",
+             "pagina_final": "166478",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25588.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25588",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25588"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9589",
+         "nombre": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpo de Inspectores del SOIVRE",
+           "item": {
+            "identificador": "BOE-A-2026-25589",
+            "control": "2026/19064",
+            "titulo": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de personas aprobadas en la fase de oposición del proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Inspectores del SOIVRE, convocado por Resolución de 22 de diciembre de 2025.",
+            "url_pdf": {
+             "szBytes": "211966",
+             "szKBytes": "207",
+             "pagina_inicial": "166479",
+             "pagina_final": "166480",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25589.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25589",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25589"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9595",
+         "nombre": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+         "epigrafe": [
+          {
+           "nombre": "Personal laboral",
+           "item": {
+            "identificador": "BOE-A-2026-25590",
+            "control": "2026/19190",
+            "titulo": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se aprueba la relación definitiva de personas admitidas y excluidas del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, como personal laboral fijo en los grupos profesionales M1 y E2 sujetos al IV Convenio colectivo único para el personal laboral de la Administración General del Estado, convocado por Resolución de 7 de julio de 2026.",
+            "url_pdf": {
+             "szBytes": "257589",
+             "szKBytes": "252",
+             "pagina_inicial": "166481",
+             "pagina_final": "166484",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25590.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25590",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25590"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "8121",
+         "nombre": "COMUNIDAD AUTÓNOMA DE LAS ILLES BALEARS",
+         "epigrafe": [
+          {
+           "nombre": "Procedimientos de libre designación",
+           "item": {
+            "identificador": "BOE-A-2026-25591",
+            "control": "2026/18985",
+            "titulo": "Resolución de 24 de noviembre de 2026, de la Consejería de Trabajo, Función Pública y Diálogo Social, por la que se publica la convocatoria para la provisión de puestos de trabajo por el sistema de libre designación.",
+            "url_pdf": {
+             "szBytes": "248589",
+             "szKBytes": "243",
+             "pagina_inicial": "166485",
+             "pagina_final": "166486",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25591.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25591",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25591"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9525",
+         "nombre": "ADMINISTRACIÓN LOCAL",
+         "epigrafe": [
+          {
+           "nombre": "Personal funcionario",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25592",
+             "control": "2026/106528",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Alcobendas (Madrid), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+             "url_pdf": {
+              "szBytes": "190272",
+              "szKBytes": "186",
+              "pagina_inicial": "166487",
+              "pagina_final": "166487",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25592.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25592",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25592"
+            },
+            {
+             "identificador": "BOE-A-2026-25593",
+             "control": "2026/106529",
+             "titulo": "Resolución de 30 de noviembre de 2026, de la Diputación Provincial de Cuenca, referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+             "url_pdf": {
+              "szBytes": "190431",
+              "szKBytes": "186",
+              "pagina_inicial": "166488",
+              "pagina_final": "166488",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25593.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25593",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25593"
+            }
+           ]
+          },
+          {
+           "nombre": "Personal funcionario y laboral",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25594",
+             "control": "2026/106553",
+             "titulo": "Resolución de 23 de noviembre de 2026, del Ayuntamiento de Almodóvar del Campo (Ciudad Real), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190624",
+              "szKBytes": "186",
+              "pagina_inicial": "166489",
+              "pagina_final": "166489",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25594.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25594",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25594"
+            },
+            {
+             "identificador": "BOE-A-2026-25595",
+             "control": "2026/106541",
+             "titulo": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Jerez de la Frontera (Cádiz), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191328",
+              "szKBytes": "187",
+              "pagina_inicial": "166490",
+              "pagina_final": "166490",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25595.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25595",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25595"
+            },
+            {
+             "identificador": "BOE-A-2026-25596",
+             "control": "2026/106530",
+             "titulo": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Manises (Valencia/València), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190896",
+              "szKBytes": "186",
+              "pagina_inicial": "166491",
+              "pagina_final": "166491",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25596.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25596",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25596"
+            },
+            {
+             "identificador": "BOE-A-2026-25597",
+             "control": "2026/106531",
+             "titulo": "Resolución de 27 de noviembre de 2026, del Consejo Insular de Gran Canaria (Las Palmas), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190795",
+              "szKBytes": "186",
+              "pagina_inicial": "166492",
+              "pagina_final": "166492",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25597.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25597",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25597"
+            },
+            {
+             "identificador": "BOE-A-2026-25598",
+             "control": "2026/106548",
+             "titulo": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Sant Joan d'Alacant (Alicante/Alacant), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190491",
+              "szKBytes": "186",
+              "pagina_inicial": "166493",
+              "pagina_final": "166493",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25598.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25598",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25598"
+            },
+            {
+             "identificador": "BOE-A-2026-25599",
+             "control": "2026/106551",
+             "titulo": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Malpica de Tajo (Toledo), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190341",
+              "szKBytes": "186",
+              "pagina_inicial": "166494",
+              "pagina_final": "166494",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25599.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25599",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25599"
+            },
+            {
+             "identificador": "BOE-A-2026-25600",
+             "control": "2026/106535",
+             "titulo": "Resolución de 29 de noviembre de 2026, del Ayuntamiento de El Campillo (Huelva), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "191246",
+              "szKBytes": "187",
+              "pagina_inicial": "166495",
+              "pagina_final": "166495",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25600.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25600",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25600"
+            },
+            {
+             "identificador": "BOE-A-2026-25601",
+             "control": "2026/106537",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de La Puebla de Alfindén (Zaragoza), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190522",
+              "szKBytes": "186",
+              "pagina_inicial": "166496",
+              "pagina_final": "166496",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25601.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25601",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25601"
+            },
+            {
+             "identificador": "BOE-A-2026-25602",
+             "control": "2026/106544",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Consejo Insular de Eivissa (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "191314",
+              "szKBytes": "187",
+              "pagina_inicial": "166497",
+              "pagina_final": "166497",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25602.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25602",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25602"
+            },
+            {
+             "identificador": "BOE-A-2026-25603",
+             "control": "2026/106547",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Oliva (Valencia/València), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190427",
+              "szKBytes": "186",
+              "pagina_inicial": "166498",
+              "pagina_final": "166498",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25603.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25603",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25603"
+            },
+            {
+             "identificador": "BOE-A-2026-25604",
+             "control": "2026/106549",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Palafrugell (Girona), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "191020",
+              "szKBytes": "187",
+              "pagina_inicial": "166499",
+              "pagina_final": "166499",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25604.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25604",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25604"
+            },
+            {
+             "identificador": "BOE-A-2026-25605",
+             "control": "2026/106550",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Consejo Insular de Formentera (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190820",
+              "szKBytes": "186",
+              "pagina_inicial": "166500",
+              "pagina_final": "166500",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25605.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25605",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25605"
+            },
+            {
+             "identificador": "BOE-A-2026-25606",
+             "control": "2026/106552",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Campos (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190459",
+              "szKBytes": "186",
+              "pagina_inicial": "166501",
+              "pagina_final": "166501",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25606.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25606",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25606"
+            },
+            {
+             "identificador": "BOE-A-2026-25607",
+             "control": "2026/106554",
+             "titulo": "Resolución de 30 de noviembre de 2026, de la Diputación Provincial de Cuenca, referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "189985",
+              "szKBytes": "186",
+              "pagina_inicial": "166502",
+              "pagina_final": "166502",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25607.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25607",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25607"
+            },
+            {
+             "identificador": "BOE-A-2026-25608",
+             "control": "2026/106555",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Palencia, referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190276",
+              "szKBytes": "186",
+              "pagina_inicial": "166503",
+              "pagina_final": "166503",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25608.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25608",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25608"
+            },
+            {
+             "identificador": "BOE-A-2026-25609",
+             "control": "2026/106556",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Beasain (Gipuzkoa), referente a la convocatoria para proveer varias plazas.",
+             "url_pdf": {
+              "szBytes": "190389",
+              "szKBytes": "186",
+              "pagina_inicial": "166504",
+              "pagina_final": "166504",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25609.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25609",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25609"
+            },
+            {
+             "identificador": "BOE-A-2026-25610",
+             "control": "2026/106557",
+             "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Palafrugell (Girona), referente a la convocatoria para proveer una plaza.",
+             "url_pdf": {
+              "szBytes": "190886",
+              "szKBytes": "186",
+              "pagina_inicial": "166505",
+              "pagina_final": "166505",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25610.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25610",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25610"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "310",
+         "nombre": "UNIVERSIDADES",
+         "epigrafe": [
+          {
+           "nombre": "Cuerpos docentes universitarios",
+           "item": {
+            "identificador": "BOE-A-2026-25611",
+            "control": "2026/18990",
+            "titulo": "Resolución de 27 de noviembre de 2026, de la Universidad de Valladolid, por la que se corrigen errores en la de 26 de octubre de 2026, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Técnicos de Gestión.",
+            "url_pdf": {
+             "szBytes": "195556",
+             "szKBytes": "191",
+             "pagina_inicial": "166506",
+             "pagina_final": "166507",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25611.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25611",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25611"
+           }
+          },
+          {
+           "nombre": "Personal técnico, de gestión y de administración y servicios",
+           "item": {
+            "identificador": "BOE-A-2026-25612",
+            "control": "2026/18988",
+            "titulo": "Resolución de 26 de noviembre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se publica la relación de aspirantes que han superado el proceso selectivo para ingreso, por el sistema general de acceso libre, en la Escala de Auxiliares Administrativos, convocado por Resolución de 22 de octubre de 2025.",
+            "url_pdf": {
+             "szBytes": "238259",
+             "szKBytes": "233",
+             "pagina_inicial": "166508",
+             "pagina_final": "166510",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25612.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25612",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25612"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "3",
+       "nombre": "III. Otras disposiciones",
+       "departamento": [
+        {
+         "codigo": "9590",
+         "nombre": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+         "epigrafe": [
+          {
+           "nombre": "Bachillerato",
+           "item": {
+            "identificador": "BOE-A-2026-25613",
+            "control": "2026/18824",
+            "titulo": "Resolución de 25 de noviembre de 2026, de la Secretaría de Estado de Educación, por la que se convoca en el año 2027 la prueba para la obtención del título de Bachiller para personas mayores de veinte años en el ámbito de gestión del Ministerio de Educación, Formación Profesional y Deportes.",
+            "url_pdf": {
+             "szBytes": "679359",
+             "szKBytes": "663",
+             "pagina_inicial": "166511",
+             "pagina_final": "166544",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25613.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25613",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25613"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9573",
+         "nombre": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+         "epigrafe": [
+          {
+           "nombre": "Convenios colectivos de trabajo",
+           "item": {
+            "identificador": "BOE-A-2026-25614",
+            "control": "2026/18619",
+            "titulo": "Resolución de 20 de noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo del Grupo de empresas LIDL, compuesto por LIDL Supermercados, SAU, y Fulfilment Center International, SLU.",
+            "url_pdf": {
+             "szBytes": "646298",
+             "szKBytes": "631",
+             "pagina_inicial": "166545",
+             "pagina_final": "166600",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25614.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25614",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25614"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "3120",
+         "nombre": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad Autónoma del Principado de Asturias. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-25615",
+            "control": "2026/18908",
+            "titulo": "Resolución de 26 de noviembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Entidad Estatal de Seguros Agrarios, O.A., y el Principado de Asturias, para el intercambio de datos a efectos de gestión y control de subvenciones a los seguros agrarios de los beneficiarios de su comunidad autónoma.",
+            "url_pdf": {
+             "szBytes": "313955",
+             "szKBytes": "307",
+             "pagina_inicial": "166601",
+             "pagina_final": "166610",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25615.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25615",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25615"
+           }
+          },
+          {
+           "nombre": "Seguros agrarios combinados",
+           "item": {
+            "identificador": "BOE-A-2026-25616",
+            "control": "2026/18833",
+            "titulo": "Resolución de 25 de noviembre de 2026, de la Subsecretaría, por la que se publica el Acuerdo de Consejo de Ministros de 24 de noviembre de 2026, por el que se aprueba el Cuadragésimo Octavo Plan de Seguros Agrarios Combinados.",
+            "url_pdf": {
+             "szBytes": "401537",
+             "szKBytes": "392",
+             "pagina_inicial": "166611",
+             "pagina_final": "166627",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25616.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25616",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25616"
+           }
+          },
+          {
+           "nombre": "Variedades comerciales de plantas",
+           "item": {
+            "identificador": "BOE-A-2026-25617",
+            "control": "2026/19070",
+            "titulo": "Orden APA/1334/2026, de 1 de diciembre, por la que se dispone la inclusión de diversas variedades de distintas especies en el Registro de Variedades Comerciales.",
+            "url_pdf": {
+             "szBytes": "223444",
+             "szKBytes": "218",
+             "pagina_inicial": "166628",
+             "pagina_final": "166633",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25617.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25617",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25617"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9575",
+         "nombre": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+         "epigrafe": [
+          {
+           "nombre": "Impacto ambiental",
+           "item": {
+            "identificador": "BOE-A-2026-25618",
+            "control": "2026/19007",
+            "titulo": "Resolución de 17 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Modificaciones para la planta solar fotovoltaica \"EBISU\", y su infraestructura de evacuación, en las provincias de Toledo y Madrid».",
+            "url_pdf": {
+             "szBytes": "7748715",
+             "szKBytes": "7567",
+             "pagina_inicial": "166634",
+             "pagina_final": "166650",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25618.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25618",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25618"
+           }
+          },
+          {
+           "nombre": "Instalaciones eléctricas",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25619",
+             "control": "2026/18837",
+             "titulo": "Resolución de 22 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Naturgy Renovables, SLU, la autorización administrativa previa y la autorización administrativa de construcción del módulo de almacenamiento por baterías «Hibridación Villanueva del Rey», de 22,572 MW de potencia instalada, y para su infraestructura de evacuación, para su hibridación con el parque solar fotovoltaico existente «Villanueva del Rey», de 50 MW de potencia instalada, en La Luisiana (Sevilla).",
+             "url_pdf": {
+              "szBytes": "228865",
+              "szKBytes": "224",
+              "pagina_inicial": "166651",
+              "pagina_final": "166656",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25619.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25619",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25619"
+            },
+            {
+             "identificador": "BOE-A-2026-25620",
+             "control": "2026/18839",
+             "titulo": "Resolución de 26 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se corrigen errores en la de 16 de diciembre de 2025, por la que se otorga a Encina Desarrollos Fotovoltaicos España, SL, la autorización administrativa previa para la instalación fotovoltaica «PSFV Zafiro», de 51 MW de potencia instalada, y su infraestructura de evacuación, en Cabra (Córdoba).",
+             "url_pdf": {
+              "szBytes": "196692",
+              "szKBytes": "192",
+              "pagina_inicial": "166657",
+              "pagina_final": "166658",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25620.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25620",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25620"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "9587",
+         "nombre": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+         "epigrafe": [
+          {
+           "nombre": "Comunidad Autónoma de Galicia. Convenio",
+           "item": {
+            "identificador": "BOE-A-2026-25621",
+            "control": "2026/19224",
+            "titulo": "Resolución de 24 de noviembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Comunidad Autónoma de Galicia, para la ejecución del Plan Estatal de Vivienda 2026-2030.",
+            "url_pdf": {
+             "szBytes": "469061",
+             "szKBytes": "458",
+             "pagina_inicial": "166659",
+             "pagina_final": "166676",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25621.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25621",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25621"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "4110",
+         "nombre": "MINISTERIO DE CULTURA",
+         "epigrafe": [
+          {
+           "nombre": "Premios",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-25622",
+             "control": "2026/18847",
+             "titulo": "Orden CLT/1335/2026, de 23 de noviembre, por la que se concede el Premio Nacional a la Mejor Traducción, correspondiente al año 2026.",
+             "url_pdf": {
+              "szBytes": "192387",
+              "szKBytes": "188",
+              "pagina_inicial": "166677",
+              "pagina_final": "166677",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25622.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25622",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25622"
+            },
+            {
+             "identificador": "BOE-A-2026-25623",
+             "control": "2026/18848",
+             "titulo": "Orden CLT/1336/2026, de 23 de noviembre, por la que se concede el Premio Nacional de las Letras Españolas, correspondiente al año 2026.",
+             "url_pdf": {
+              "szBytes": "192231",
+              "szKBytes": "188",
+              "pagina_inicial": "166678",
+              "pagina_final": "166678",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25623.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25623",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25623"
+            },
+            {
+             "identificador": "BOE-A-2026-25624",
+             "control": "2026/19294",
+             "titulo": "Orden CLT/1337/2026, de 1 de diciembre, por la que se concede el Premio de Literatura en Lengua Castellana «Miguel de Cervantes», correspondiente al año 2026.",
+             "url_pdf": {
+              "szBytes": "192343",
+              "szKBytes": "188",
+              "pagina_inicial": "166679",
+              "pagina_final": "166679",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25624.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25624",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25624"
+            },
+            {
+             "identificador": "BOE-A-2026-25625",
+             "control": "2026/19295",
+             "titulo": "Orden CLT/1338/2026, de 2 de diciembre, por la que se concede el Premio a las Mejores Encuadernaciones Artísticas correspondiente al año 2026.",
+             "url_pdf": {
+              "szBytes": "195792",
+              "szKBytes": "191",
+              "pagina_inicial": "166680",
+              "pagina_final": "166681",
+              "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25625.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25625",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25625"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "4335",
+         "nombre": "MINISTERIO DE SANIDAD",
+         "epigrafe": [
+          {
+           "nombre": "Subvenciones",
+           "item": {
+            "identificador": "BOE-A-2026-25626",
+            "control": "2026/18851",
+            "titulo": "Orden SND/1339/2026, de 25 de noviembre, por la que se aprueban las bases reguladoras y se convoca la selección de operaciones destinadas a entidades locales en el marco del programa «Tardes con Plan», del Programa de Inclusión Social, Garantía Infantil y Lucha contra la Pobreza, cofinanciado por el Fondo Social Europeo Plus (FSE+).",
+            "url_pdf": {
+             "szBytes": "626272",
+             "szKBytes": "612",
+             "pagina_inicial": "166682",
+             "pagina_final": "166723",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25626.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25626",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25626"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9595",
+         "nombre": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
+         "epigrafe": [
+          {
+           "nombre": "Convenios",
+           "item": {
+            "identificador": "BOE-A-2026-25627",
+            "control": "2026/19025",
+            "titulo": "Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales, por la que se publica el Convenio con Digi Spain Telecom, SA, para la participación en el procedimiento de consulta e intercambio de información previsto en el Reglamento regulador de las infraestructuras comunes de telecomunicaciones para el acceso a los servicios de telecomunicación en el interior de las edificaciones, aprobado por Real Decreto 346/2011, de 11 de marzo.",
+            "url_pdf": {
+             "szBytes": "247001",
+             "szKBytes": "241",
+             "pagina_inicial": "166724",
+             "pagina_final": "166732",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25627.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25627",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25627"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "1020",
+         "nombre": "BANCO DE ESPAÑA",
+         "epigrafe": [
+          {
+           "nombre": "Mercado de divisas",
+           "item": {
+            "identificador": "BOE-A-2026-25628",
+            "control": "2026/19301",
+            "titulo": "Resolución de 4 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 4 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
+            "url_pdf": {
+             "szBytes": "216268",
+             "szKBytes": "211",
+             "pagina_inicial": "166733",
+             "pagina_final": "166734",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25628.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25628",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25628"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9534",
+         "nombre": "COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA",
+         "epigrafe": [
+          {
+           "nombre": "Recursos",
+           "item": {
+            "identificador": "BOE-A-2026-25629",
+            "control": "2026/18796",
+            "titulo": "Resolución de 26 de noviembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 4/1360/2026, interpuesto ante la Audiencia Nacional contra la Resolución de 18 de septiembre de 2026, por la que se establece la retribución de las empresas titulares de instalaciones de distribución de energía eléctrica para el año 2023.",
+            "url_pdf": {
+             "szBytes": "191260",
+             "szKBytes": "187",
+             "pagina_inicial": "166735",
+             "pagina_final": "166735",
+             "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-A-2026-25629.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25629",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25629"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "4",
+       "nombre": "IV. Administración de Justicia",
+       "departamento": [
+        {
+         "codigo": "9551",
+         "nombre": "AUDIENCIAS PROVINCIALES",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40113",
+           "titulo": "BARCELONA",
+           "url_pdf": {
+            "szBytes": "198259",
+            "szKBytes": "194",
+            "pagina_inicial": "65041",
+            "pagina_final": "65041",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40113.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40113",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40113"
+          },
+          {
+           "identificador": "BOE-B-2026-40114",
+           "titulo": "BARCELONA",
+           "url_pdf": {
+            "szBytes": "198252",
+            "szKBytes": "194",
+            "pagina_inicial": "65042",
+            "pagina_final": "65042",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40114.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40114",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40114"
+          }
+         ]
+        },
+        {
+         "codigo": "9602",
+         "nombre": "TRIBUNALES DE INSTANCIA. SECCIÓN CIVIL Y DE INSTRUCCIÓN",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40115",
+           "titulo": "ALCORCON",
+           "url_pdf": {
+            "szBytes": "198090",
+            "szKBytes": "193",
+            "pagina_inicial": "65043",
+            "pagina_final": "65043",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40115.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40115",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40115"
+          },
+          {
+           "identificador": "BOE-B-2026-40116",
+           "titulo": "ARENYS MAR",
+           "url_pdf": {
+            "szBytes": "198170",
+            "szKBytes": "194",
+            "pagina_inicial": "65044",
+            "pagina_final": "65044",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40116.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40116",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40116"
+          },
+          {
+           "identificador": "BOE-B-2026-40117",
+           "titulo": "AVILA",
+           "url_pdf": {
+            "szBytes": "197761",
+            "szKBytes": "193",
+            "pagina_inicial": "65045",
+            "pagina_final": "65045",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40117.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40117",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40117"
+          },
+          {
+           "identificador": "BOE-B-2026-40118",
+           "titulo": "BAENA",
+           "url_pdf": {
+            "szBytes": "198060",
+            "szKBytes": "193",
+            "pagina_inicial": "65046",
+            "pagina_final": "65046",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40118.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40118",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40118"
+          },
+          {
+           "identificador": "BOE-B-2026-40119",
+           "titulo": "BAEZA",
+           "url_pdf": {
+            "szBytes": "197939",
+            "szKBytes": "193",
+            "pagina_inicial": "65047",
+            "pagina_final": "65047",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40119.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40119",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40119"
+          },
+          {
+           "identificador": "BOE-B-2026-40120",
+           "titulo": "BECERREA",
+           "url_pdf": {
+            "szBytes": "198278",
+            "szKBytes": "194",
+            "pagina_inicial": "65048",
+            "pagina_final": "65048",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40120.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40120",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40120"
+          },
+          {
+           "identificador": "BOE-B-2026-40121",
+           "titulo": "BENAVENTE",
+           "url_pdf": {
+            "szBytes": "198211",
+            "szKBytes": "194",
+            "pagina_inicial": "65049",
+            "pagina_final": "65049",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40121.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40121",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40121"
+          },
+          {
+           "identificador": "BOE-B-2026-40122",
+           "titulo": "CAMBADOS",
+           "url_pdf": {
+            "szBytes": "198422",
+            "szKBytes": "194",
+            "pagina_inicial": "65050",
+            "pagina_final": "65050",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40122.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40122",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40122"
+          },
+          {
+           "identificador": "BOE-B-2026-40123",
+           "titulo": "CASPE",
+           "url_pdf": {
+            "szBytes": "197999",
+            "szKBytes": "193",
+            "pagina_inicial": "65051",
+            "pagina_final": "65051",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40123.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40123",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40123"
+          },
+          {
+           "identificador": "BOE-B-2026-40124",
+           "titulo": "CASPE",
+           "url_pdf": {
+            "szBytes": "198128",
+            "szKBytes": "193",
+            "pagina_inicial": "65052",
+            "pagina_final": "65052",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40124.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40124",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40124"
+          },
+          {
+           "identificador": "BOE-B-2026-40125",
+           "titulo": "CHICLANA DE LA FRONTERA",
+           "url_pdf": {
+            "szBytes": "198665",
+            "szKBytes": "194",
+            "pagina_inicial": "65053",
+            "pagina_final": "65053",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40125.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40125",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40125"
+          },
+          {
+           "identificador": "BOE-B-2026-40126",
+           "titulo": "CHICLANA DE LA FRONTERA",
+           "url_pdf": {
+            "szBytes": "198474",
+            "szKBytes": "194",
+            "pagina_inicial": "65054",
+            "pagina_final": "65054",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40126.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40126",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40126"
+          },
+          {
+           "identificador": "BOE-B-2026-40127",
+           "titulo": "CIUDAD REAL",
+           "url_pdf": {
+            "szBytes": "198470",
+            "szKBytes": "194",
+            "pagina_inicial": "65055",
+            "pagina_final": "65055",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40127.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40127",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40127"
+          },
+          {
+           "identificador": "BOE-B-2026-40128",
+           "titulo": "CORNELLA DE LLOBREGAT",
+           "url_pdf": {
+            "szBytes": "198778",
+            "szKBytes": "194",
+            "pagina_inicial": "65056",
+            "pagina_final": "65056",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40128.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40128",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40128"
+          },
+          {
+           "identificador": "BOE-B-2026-40129",
+           "titulo": "DAROCA",
+           "url_pdf": {
+            "szBytes": "198199",
+            "szKBytes": "194",
+            "pagina_inicial": "65057",
+            "pagina_final": "65057",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40129.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40129",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40129"
+          },
+          {
+           "identificador": "BOE-B-2026-40130",
+           "titulo": "EIBAR",
+           "url_pdf": {
+            "szBytes": "197949",
+            "szKBytes": "193",
+            "pagina_inicial": "65058",
+            "pagina_final": "65058",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40130.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40130",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40130"
+          },
+          {
+           "identificador": "BOE-B-2026-40131",
+           "titulo": "EJEA CABALLEROS",
+           "url_pdf": {
+            "szBytes": "198568",
+            "szKBytes": "194",
+            "pagina_inicial": "65059",
+            "pagina_final": "65059",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40131.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40131",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40131"
+          },
+          {
+           "identificador": "BOE-B-2026-40132",
+           "titulo": "EL VENDRELL",
+           "url_pdf": {
+            "szBytes": "198090",
+            "szKBytes": "193",
+            "pagina_inicial": "65060",
+            "pagina_final": "65060",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40132.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40132",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40132"
+          },
+          {
+           "identificador": "BOE-B-2026-40133",
+           "titulo": "EL VENDRELL",
+           "url_pdf": {
+            "szBytes": "197986",
+            "szKBytes": "193",
+            "pagina_inicial": "65061",
+            "pagina_final": "65061",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40133.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40133",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40133"
+          },
+          {
+           "identificador": "BOE-B-2026-40134",
+           "titulo": "ESTELLA",
+           "url_pdf": {
+            "szBytes": "198046",
+            "szKBytes": "193",
+            "pagina_inicial": "65062",
+            "pagina_final": "65062",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40134.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40134",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40134"
+          },
+          {
+           "identificador": "BOE-B-2026-40135",
+           "titulo": "ESTEPONA",
+           "url_pdf": {
+            "szBytes": "198308",
+            "szKBytes": "194",
+            "pagina_inicial": "65063",
+            "pagina_final": "65063",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40135.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40135",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40135"
+          },
+          {
+           "identificador": "BOE-B-2026-40136",
+           "titulo": "FREGENAL DE LA SIERRA",
+           "url_pdf": {
+            "szBytes": "198651",
+            "szKBytes": "194",
+            "pagina_inicial": "65064",
+            "pagina_final": "65064",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40136.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40136",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40136"
+          },
+          {
+           "identificador": "BOE-B-2026-40137",
+           "titulo": "IGUALADA",
+           "url_pdf": {
+            "szBytes": "198363",
+            "szKBytes": "194",
+            "pagina_inicial": "65065",
+            "pagina_final": "65065",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40137.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40137",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40137"
+          },
+          {
+           "identificador": "BOE-B-2026-40138",
+           "titulo": "IGUALADA",
+           "url_pdf": {
+            "szBytes": "198273",
+            "szKBytes": "194",
+            "pagina_inicial": "65066",
+            "pagina_final": "65066",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40138.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40138",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40138"
+          },
+          {
+           "identificador": "BOE-B-2026-40139",
+           "titulo": "LEGANES",
+           "url_pdf": {
+            "szBytes": "198410",
+            "szKBytes": "194",
+            "pagina_inicial": "65067",
+            "pagina_final": "65067",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40139.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40139",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40139"
+          },
+          {
+           "identificador": "BOE-B-2026-40140",
+           "titulo": "LORA RIO",
+           "url_pdf": {
+            "szBytes": "198240",
+            "szKBytes": "194",
+            "pagina_inicial": "65068",
+            "pagina_final": "65068",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40140.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40140",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40140"
+          },
+          {
+           "identificador": "BOE-B-2026-40141",
+           "titulo": "MANRESA",
+           "url_pdf": {
+            "szBytes": "198336",
+            "szKBytes": "194",
+            "pagina_inicial": "65069",
+            "pagina_final": "65069",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40141.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40141",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40141"
+          },
+          {
+           "identificador": "BOE-B-2026-40142",
+           "titulo": "MANRESA",
+           "url_pdf": {
+            "szBytes": "198216",
+            "szKBytes": "194",
+            "pagina_inicial": "65070",
+            "pagina_final": "65070",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40142.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40142",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40142"
+          },
+          {
+           "identificador": "BOE-B-2026-40143",
+           "titulo": "MOLLET DEL VALLES",
+           "url_pdf": {
+            "szBytes": "198679",
+            "szKBytes": "194",
+            "pagina_inicial": "65071",
+            "pagina_final": "65071",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40143.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40143",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40143"
+          },
+          {
+           "identificador": "BOE-B-2026-40144",
+           "titulo": "OLOT",
+           "url_pdf": {
+            "szBytes": "197852",
+            "szKBytes": "193",
+            "pagina_inicial": "65072",
+            "pagina_final": "65072",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40144.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40144",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40144"
+          },
+          {
+           "identificador": "BOE-B-2026-40145",
+           "titulo": "RODA (LA)",
+           "url_pdf": {
+            "szBytes": "198393",
+            "szKBytes": "194",
+            "pagina_inicial": "65073",
+            "pagina_final": "65073",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40145.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40145",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40145"
+          },
+          {
+           "identificador": "BOE-B-2026-40146",
+           "titulo": "ROQUETAS DE MAR",
+           "url_pdf": {
+            "szBytes": "198931",
+            "szKBytes": "194",
+            "pagina_inicial": "65074",
+            "pagina_final": "65074",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40146.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40146",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40146"
+          },
+          {
+           "identificador": "BOE-B-2026-40147",
+           "titulo": "SANTA FE",
+           "url_pdf": {
+            "szBytes": "198297",
+            "szKBytes": "194",
+            "pagina_inicial": "65075",
+            "pagina_final": "65075",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40147.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40147",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40147"
+          },
+          {
+           "identificador": "BOE-B-2026-40148",
+           "titulo": "SANTA MARIA DE GUIA",
+           "url_pdf": {
+            "szBytes": "198954",
+            "szKBytes": "194",
+            "pagina_inicial": "65076",
+            "pagina_final": "65076",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40148.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40148",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40148"
+          },
+          {
+           "identificador": "BOE-B-2026-40149",
+           "titulo": "SANTA MARIA LA REAL DE NIEVA",
+           "url_pdf": {
+            "szBytes": "198959",
+            "szKBytes": "194",
+            "pagina_inicial": "65077",
+            "pagina_final": "65077",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40149.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40149",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40149"
+          },
+          {
+           "identificador": "BOE-B-2026-40150",
+           "titulo": "SEGOVIA",
+           "url_pdf": {
+            "szBytes": "198541",
+            "szKBytes": "194",
+            "pagina_inicial": "65078",
+            "pagina_final": "65078",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40150.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40150",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40150"
+          },
+          {
+           "identificador": "BOE-B-2026-40151",
+           "titulo": "SEGOVIA",
+           "url_pdf": {
+            "szBytes": "198647",
+            "szKBytes": "194",
+            "pagina_inicial": "65079",
+            "pagina_final": "65079",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40151.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40151",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40151"
+          },
+          {
+           "identificador": "BOE-B-2026-40152",
+           "titulo": "VERA",
+           "url_pdf": {
+            "szBytes": "197984",
+            "szKBytes": "193",
+            "pagina_inicial": "65080",
+            "pagina_final": "65080",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40152.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40152",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40152"
+          },
+          {
+           "identificador": "BOE-B-2026-40153",
+           "titulo": "VILANOVA I LA GELTRU",
+           "url_pdf": {
+            "szBytes": "198923",
+            "szKBytes": "194",
+            "pagina_inicial": "65081",
+            "pagina_final": "65081",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40153.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40153",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40153"
+          },
+          {
+           "identificador": "BOE-B-2026-40154",
+           "titulo": "VILANOVA I LA GELTRU",
+           "url_pdf": {
+            "szBytes": "198658",
+            "szKBytes": "194",
+            "pagina_inicial": "65082",
+            "pagina_final": "65082",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40154.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40154",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40154"
+          },
+          {
+           "identificador": "BOE-B-2026-40155",
+           "titulo": "VIVEIRO",
+           "url_pdf": {
+            "szBytes": "198195",
+            "szKBytes": "194",
+            "pagina_inicial": "65083",
+            "pagina_final": "65083",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40155.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40155",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40155"
+          },
+          {
+           "identificador": "BOE-B-2026-40156",
+           "titulo": "VIVEIRO",
+           "url_pdf": {
+            "szBytes": "198010",
+            "szKBytes": "193",
+            "pagina_inicial": "65084",
+            "pagina_final": "65084",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40156.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40156",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40156"
+          }
+         ]
+        },
+        {
+         "codigo": "9603",
+         "nombre": "TRIBUNALES DE INSTANCIA. SECCIÓN CIVIL",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40157",
+           "titulo": "ALCALA DE HENARES",
+           "url_pdf": {
+            "szBytes": "198582",
+            "szKBytes": "194",
+            "pagina_inicial": "65085",
+            "pagina_final": "65085",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40157.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40157",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40157"
+          },
+          {
+           "identificador": "BOE-B-2026-40158",
+           "titulo": "ALCOBENDAS",
+           "url_pdf": {
+            "szBytes": "198305",
+            "szKBytes": "194",
+            "pagina_inicial": "65086",
+            "pagina_final": "65086",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40158.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40158",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40158"
+          },
+          {
+           "identificador": "BOE-B-2026-40159",
+           "titulo": "ALGECIRAS",
+           "url_pdf": {
+            "szBytes": "198542",
+            "szKBytes": "194",
+            "pagina_inicial": "65087",
+            "pagina_final": "65087",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40159.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40159",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40159"
+          },
+          {
+           "identificador": "BOE-B-2026-40160",
+           "titulo": "BENIDORM",
+           "url_pdf": {
+            "szBytes": "198262",
+            "szKBytes": "194",
+            "pagina_inicial": "65088",
+            "pagina_final": "65088",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40160.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40160",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40160"
+          },
+          {
+           "identificador": "BOE-B-2026-40161",
+           "titulo": "BURGOS",
+           "url_pdf": {
+            "szBytes": "198335",
+            "szKBytes": "194",
+            "pagina_inicial": "65089",
+            "pagina_final": "65089",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40161.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40161",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40161"
+          },
+          {
+           "identificador": "BOE-B-2026-40162",
+           "titulo": "BURGOS",
+           "url_pdf": {
+            "szBytes": "198380",
+            "szKBytes": "194",
+            "pagina_inicial": "65090",
+            "pagina_final": "65090",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40162.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40162",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40162"
+          },
+          {
+           "identificador": "BOE-B-2026-40163",
+           "titulo": "CASTELLON DE LA PLANA",
+           "url_pdf": {
+            "szBytes": "198626",
+            "szKBytes": "194",
+            "pagina_inicial": "65091",
+            "pagina_final": "65091",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40163.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40163",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40163"
+          },
+          {
+           "identificador": "BOE-B-2026-40164",
+           "titulo": "CORDOBA",
+           "url_pdf": {
+            "szBytes": "198147",
+            "szKBytes": "194",
+            "pagina_inicial": "65092",
+            "pagina_final": "65092",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40164.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40164",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40164"
+          },
+          {
+           "identificador": "BOE-B-2026-40165",
+           "titulo": "CORDOBA",
+           "url_pdf": {
+            "szBytes": "198243",
+            "szKBytes": "194",
+            "pagina_inicial": "65093",
+            "pagina_final": "65093",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40165.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40165",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40165"
+          },
+          {
+           "identificador": "BOE-B-2026-40166",
+           "titulo": "DONOSTIA-SAN SEBASTIAN",
+           "url_pdf": {
+            "szBytes": "198431",
+            "szKBytes": "194",
+            "pagina_inicial": "65094",
+            "pagina_final": "65094",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40166.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40166",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40166"
+          },
+          {
+           "identificador": "BOE-B-2026-40167",
+           "titulo": "FUENGIROLA",
+           "url_pdf": {
+            "szBytes": "198618",
+            "szKBytes": "194",
+            "pagina_inicial": "65095",
+            "pagina_final": "65095",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40167.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40167",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40167"
+          },
+          {
+           "identificador": "BOE-B-2026-40168",
+           "titulo": "GIRONA",
+           "url_pdf": {
+            "szBytes": "198212",
+            "szKBytes": "194",
+            "pagina_inicial": "65096",
+            "pagina_final": "65096",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40168.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40168",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40168"
+          },
+          {
+           "identificador": "BOE-B-2026-40169",
+           "titulo": "GRANADA",
+           "url_pdf": {
+            "szBytes": "198035",
+            "szKBytes": "193",
+            "pagina_inicial": "65097",
+            "pagina_final": "65097",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40169.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40169",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40169"
+          },
+          {
+           "identificador": "BOE-B-2026-40170",
+           "titulo": "LAS PALMAS DE GRAN CANARIA",
+           "url_pdf": {
+            "szBytes": "198926",
+            "szKBytes": "194",
+            "pagina_inicial": "65098",
+            "pagina_final": "65098",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40170.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40170",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40170"
+          },
+          {
+           "identificador": "BOE-B-2026-40171",
+           "titulo": "MADRID",
+           "url_pdf": {
+            "szBytes": "197899",
+            "szKBytes": "193",
+            "pagina_inicial": "65099",
+            "pagina_final": "65099",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40171.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40171",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40171"
+          },
+          {
+           "identificador": "BOE-B-2026-40172",
+           "titulo": "MADRID",
+           "url_pdf": {
+            "szBytes": "197866",
+            "szKBytes": "193",
+            "pagina_inicial": "65100",
+            "pagina_final": "65100",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40172.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40172",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40172"
+          },
+          {
+           "identificador": "BOE-B-2026-40173",
+           "titulo": "MALAGA",
+           "url_pdf": {
+            "szBytes": "198224",
+            "szKBytes": "194",
+            "pagina_inicial": "65101",
+            "pagina_final": "65101",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40173.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40173",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40173"
+          },
+          {
+           "identificador": "BOE-B-2026-40174",
+           "titulo": "MALAGA",
+           "url_pdf": {
+            "szBytes": "198180",
+            "szKBytes": "194",
+            "pagina_inicial": "65102",
+            "pagina_final": "65102",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40174.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40174",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40174"
+          },
+          {
+           "identificador": "BOE-B-2026-40175",
+           "titulo": "MANACOR",
+           "url_pdf": {
+            "szBytes": "198096",
+            "szKBytes": "193",
+            "pagina_inicial": "65103",
+            "pagina_final": "65103",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40175.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40175",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40175"
+          },
+          {
+           "identificador": "BOE-B-2026-40176",
+           "titulo": "MARBELLA",
+           "url_pdf": {
+            "szBytes": "198109",
+            "szKBytes": "193",
+            "pagina_inicial": "65104",
+            "pagina_final": "65104",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40176.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40176",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40176"
+          },
+          {
+           "identificador": "BOE-B-2026-40177",
+           "titulo": "MARBELLA",
+           "url_pdf": {
+            "szBytes": "197997",
+            "szKBytes": "193",
+            "pagina_inicial": "65105",
+            "pagina_final": "65105",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40177.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40177",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40177"
+          },
+          {
+           "identificador": "BOE-B-2026-40178",
+           "titulo": "OASIS DEL SUR",
+           "url_pdf": {
+            "szBytes": "198340",
+            "szKBytes": "194",
+            "pagina_inicial": "65106",
+            "pagina_final": "65106",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40178.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40178",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40178"
+          },
+          {
+           "identificador": "BOE-B-2026-40179",
+           "titulo": "ORIHUELA",
+           "url_pdf": {
+            "szBytes": "198315",
+            "szKBytes": "194",
+            "pagina_inicial": "65107",
+            "pagina_final": "65107",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40179.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40179",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40179"
+          },
+          {
+           "identificador": "BOE-B-2026-40180",
+           "titulo": "PALMA DE MALLORCA",
+           "url_pdf": {
+            "szBytes": "198354",
+            "szKBytes": "194",
+            "pagina_inicial": "65108",
+            "pagina_final": "65108",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40180.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40180",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40180"
+          },
+          {
+           "identificador": "BOE-B-2026-40181",
+           "titulo": "SABADELL",
+           "url_pdf": {
+            "szBytes": "198135",
+            "szKBytes": "193",
+            "pagina_inicial": "65109",
+            "pagina_final": "65109",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40181.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40181",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40181"
+          },
+          {
+           "identificador": "BOE-B-2026-40182",
+           "titulo": "SANTIAGO DE COMPOSTELA",
+           "url_pdf": {
+            "szBytes": "198864",
+            "szKBytes": "194",
+            "pagina_inicial": "65110",
+            "pagina_final": "65110",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40182.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40182",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40182"
+          },
+          {
+           "identificador": "BOE-B-2026-40183",
+           "titulo": "SEVILLA",
+           "url_pdf": {
+            "szBytes": "197850",
+            "szKBytes": "193",
+            "pagina_inicial": "65111",
+            "pagina_final": "65111",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40183.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40183",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40183"
+          },
+          {
+           "identificador": "BOE-B-2026-40184",
+           "titulo": "TARRAGONA",
+           "url_pdf": {
+            "szBytes": "198201",
+            "szKBytes": "194",
+            "pagina_inicial": "65112",
+            "pagina_final": "65112",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40184.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40184",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40184"
+          },
+          {
+           "identificador": "BOE-B-2026-40185",
+           "titulo": "TERRASSA",
+           "url_pdf": {
+            "szBytes": "198053",
+            "szKBytes": "193",
+            "pagina_inicial": "65113",
+            "pagina_final": "65113",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40185.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40185",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40185"
+          },
+          {
+           "identificador": "BOE-B-2026-40186",
+           "titulo": "TORREMOLINOS",
+           "url_pdf": {
+            "szBytes": "198151",
+            "szKBytes": "194",
+            "pagina_inicial": "65114",
+            "pagina_final": "65114",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40186.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40186",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40186"
+          },
+          {
+           "identificador": "BOE-B-2026-40187",
+           "titulo": "TORREVIEJA",
+           "url_pdf": {
+            "szBytes": "198222",
+            "szKBytes": "194",
+            "pagina_inicial": "65115",
+            "pagina_final": "65115",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40187.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40187",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40187"
+          },
+          {
+           "identificador": "BOE-B-2026-40188",
+           "titulo": "TORREVIEJA",
+           "url_pdf": {
+            "szBytes": "198332",
+            "szKBytes": "194",
+            "pagina_inicial": "65116",
+            "pagina_final": "65116",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40188.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40188",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40188"
+          },
+          {
+           "identificador": "BOE-B-2026-40189",
+           "titulo": "TORREVIEJA",
+           "url_pdf": {
+            "szBytes": "198328",
+            "szKBytes": "194",
+            "pagina_inicial": "65117",
+            "pagina_final": "65117",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40189.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40189",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40189"
+          }
+         ]
+        },
+        {
+         "codigo": "9606",
+         "nombre": "TRIBUNALES DE INSTANCIA. SECCIÓN DE LO MERCANTIL",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40190",
+           "titulo": "BARCELONA",
+           "url_pdf": {
+            "szBytes": "198401",
+            "szKBytes": "194",
+            "pagina_inicial": "65118",
+            "pagina_final": "65118",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40190.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40190",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40190"
+          },
+          {
+           "identificador": "BOE-B-2026-40191",
+           "titulo": "MADRID",
+           "url_pdf": {
+            "szBytes": "198105",
+            "szKBytes": "193",
+            "pagina_inicial": "65119",
+            "pagina_final": "65119",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40191.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40191",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40191"
+          }
+         ]
+        },
+        {
+         "codigo": "9604",
+         "nombre": "TRIBUNALES DE INSTANCIA. SECCIÓN DE LO SOCIAL",
+         "item": {
+          "identificador": "BOE-B-2026-40192",
+          "titulo": "CUENCA",
+          "url_pdf": {
+           "szBytes": "198039",
+           "szKBytes": "193",
+           "pagina_inicial": "65120",
+           "pagina_final": "65120",
+           "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40192.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40192",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40192"
+         }
+        },
+        {
+         "codigo": "9546",
+         "nombre": "JUZGADOS DE PRIMERA INSTANCIA E INSTRUCCIÓN",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40193",
+           "titulo": "DOS HERMANAS",
+           "url_pdf": {
+            "szBytes": "198726",
+            "szKBytes": "194",
+            "pagina_inicial": "65121",
+            "pagina_final": "65121",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40193.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40193",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40193"
+          },
+          {
+           "identificador": "BOE-B-2026-40194",
+           "titulo": "GRANOLLERS",
+           "url_pdf": {
+            "szBytes": "198625",
+            "szKBytes": "194",
+            "pagina_inicial": "65122",
+            "pagina_final": "65122",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40194.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40194",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40194"
+          },
+          {
+           "identificador": "BOE-B-2026-40195",
+           "titulo": "SALAMANCA",
+           "url_pdf": {
+            "szBytes": "198331",
+            "szKBytes": "194",
+            "pagina_inicial": "65123",
+            "pagina_final": "65123",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40195.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40195",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40195"
+          },
+          {
+           "identificador": "BOE-B-2026-40196",
+           "titulo": "TARRAGONA",
+           "url_pdf": {
+            "szBytes": "198468",
+            "szKBytes": "194",
+            "pagina_inicial": "65124",
+            "pagina_final": "65124",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40196.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40196",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40196"
+          }
+         ]
+        },
+        {
+         "codigo": "9571",
+         "nombre": "SERVICIOS COMUNES PROCESALES",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40197",
+           "titulo": "MURCIA",
+           "url_pdf": {
+            "szBytes": "198064",
+            "szKBytes": "193",
+            "pagina_inicial": "65125",
+            "pagina_final": "65125",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40197.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40197",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40197"
+          },
+          {
+           "identificador": "BOE-B-2026-40198",
+           "titulo": "MURCIA",
+           "url_pdf": {
+            "szBytes": "198101",
+            "szKBytes": "193",
+            "pagina_inicial": "65126",
+            "pagina_final": "65126",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40198.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40198",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40198"
+          },
+          {
+           "identificador": "BOE-B-2026-40199",
+           "titulo": "MURCIA",
+           "url_pdf": {
+            "szBytes": "198105",
+            "szKBytes": "193",
+            "pagina_inicial": "65127",
+            "pagina_final": "65127",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40199.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40199",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40199"
+          },
+          {
+           "identificador": "BOE-B-2026-40200",
+           "titulo": "VALENCIA",
+           "url_pdf": {
+            "szBytes": "198107",
+            "szKBytes": "193",
+            "pagina_inicial": "65128",
+            "pagina_final": "65128",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40200.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40200",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40200"
+          },
+          {
+           "identificador": "BOE-B-2026-40201",
+           "titulo": "VALENCIA",
+           "url_pdf": {
+            "szBytes": "198193",
+            "szKBytes": "194",
+            "pagina_inicial": "65129",
+            "pagina_final": "65129",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40201.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40201",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40201"
+          },
+          {
+           "identificador": "BOE-B-2026-40202",
+           "titulo": "VALENCIA",
+           "url_pdf": {
+            "szBytes": "198161",
+            "szKBytes": "194",
+            "pagina_inicial": "65130",
+            "pagina_final": "65130",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40202.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40202",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40202"
+          },
+          {
+           "identificador": "BOE-B-2026-40203",
+           "titulo": "VALENCIA",
+           "url_pdf": {
+            "szBytes": "197920",
+            "szKBytes": "193",
+            "pagina_inicial": "65131",
+            "pagina_final": "65131",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40203.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40203",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40203"
+          },
+          {
+           "identificador": "BOE-B-2026-40204",
+           "titulo": "VALENCIA",
+           "url_pdf": {
+            "szBytes": "197911",
+            "szKBytes": "193",
+            "pagina_inicial": "65132",
+            "pagina_final": "65132",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40204.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40204",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40204"
+          },
+          {
+           "identificador": "BOE-B-2026-40205",
+           "titulo": "VELEZ-MALAGA",
+           "url_pdf": {
+            "szBytes": "198212",
+            "szKBytes": "194",
+            "pagina_inicial": "65133",
+            "pagina_final": "65133",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40205.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40205",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40205"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "5B",
+       "nombre": "V. Anuncios. - B. Otros anuncios oficiales",
+       "departamento": [
+        {
+         "codigo": "9562",
+         "nombre": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+         "item": {
+          "identificador": "BOE-B-2026-40206",
+          "titulo": "Extracto de la Orden de 3 de diciembre de 2026, por la que se aprueba la convocatoria del programa de becas de prácticas 2027 para nacionales españoles Másteres ED y CEI",
+          "url_pdf": {
+           "szBytes": "205250",
+           "szKBytes": "200",
+           "pagina_inicial": "65134",
+           "pagina_final": "65134",
+           "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40206.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40206",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40206"
+         }
+        },
+        {
+         "codigo": "5140",
+         "nombre": "MINISTERIO DE HACIENDA",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40207",
+           "titulo": "E.R. SUBASTAS.SEDE BADAJOZ",
+           "url_pdf": {
+            "szBytes": "198836",
+            "szKBytes": "194",
+            "pagina_inicial": "65135",
+            "pagina_final": "65135",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40207.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40207",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40207"
+          },
+          {
+           "identificador": "BOE-B-2026-40208",
+           "titulo": "U.R. SUBASTAS CANTABRIA",
+           "url_pdf": {
+            "szBytes": "198612",
+            "szKBytes": "194",
+            "pagina_inicial": "65136",
+            "pagina_final": "65136",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40208.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40208",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40208"
+          },
+          {
+           "identificador": "BOE-B-2026-40209",
+           "titulo": "U.R. SUBASTAS CANTABRIA",
+           "url_pdf": {
+            "szBytes": "198674",
+            "szKBytes": "194",
+            "pagina_inicial": "65137",
+            "pagina_final": "65137",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40209.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40209",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40209"
+          },
+          {
+           "identificador": "BOE-B-2026-40210",
+           "titulo": "E.R. SUBASTAS.SEDE BADAJOZ",
+           "url_pdf": {
+            "szBytes": "198829",
+            "szKBytes": "194",
+            "pagina_inicial": "65138",
+            "pagina_final": "65138",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40210.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40210",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40210"
+          },
+          {
+           "identificador": "BOE-B-2026-40211",
+           "titulo": "U.R. SUBASTAS VALENCIA",
+           "url_pdf": {
+            "szBytes": "198885",
+            "szKBytes": "194",
+            "pagina_inicial": "65139",
+            "pagina_final": "65139",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40211.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40211",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40211"
+          },
+          {
+           "identificador": "BOE-B-2026-40212",
+           "titulo": "E.R. SUBASTAS.SEDE BADAJOZ",
+           "url_pdf": {
+            "szBytes": "198827",
+            "szKBytes": "194",
+            "pagina_inicial": "65140",
+            "pagina_final": "65140",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40212.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40212",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40212"
+          },
+          {
+           "identificador": "BOE-B-2026-40213",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198589",
+            "szKBytes": "194",
+            "pagina_inicial": "65141",
+            "pagina_final": "65141",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40213.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40213",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40213"
+          },
+          {
+           "identificador": "BOE-B-2026-40214",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198482",
+            "szKBytes": "194",
+            "pagina_inicial": "65142",
+            "pagina_final": "65142",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40214.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40214",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40214"
+          },
+          {
+           "identificador": "BOE-B-2026-40215",
+           "titulo": "U.R. SUBASTAS GALICIA",
+           "url_pdf": {
+            "szBytes": "198606",
+            "szKBytes": "194",
+            "pagina_inicial": "65143",
+            "pagina_final": "65143",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40215.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40215",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40215"
+          },
+          {
+           "identificador": "BOE-B-2026-40216",
+           "titulo": "U.R. SUBASTAS GALICIA",
+           "url_pdf": {
+            "szBytes": "198673",
+            "szKBytes": "194",
+            "pagina_inicial": "65144",
+            "pagina_final": "65144",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40216.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40216",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40216"
+          },
+          {
+           "identificador": "BOE-B-2026-40217",
+           "titulo": "U.R. SUBASTAS GALICIA",
+           "url_pdf": {
+            "szBytes": "198750",
+            "szKBytes": "194",
+            "pagina_inicial": "65145",
+            "pagina_final": "65145",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40217.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40217",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40217"
+          },
+          {
+           "identificador": "BOE-B-2026-40218",
+           "titulo": "U.R. SUBASTAS GALICIA",
+           "url_pdf": {
+            "szBytes": "198732",
+            "szKBytes": "194",
+            "pagina_inicial": "65146",
+            "pagina_final": "65146",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40218.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40218",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40218"
+          },
+          {
+           "identificador": "BOE-B-2026-40219",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198666",
+            "szKBytes": "194",
+            "pagina_inicial": "65147",
+            "pagina_final": "65147",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40219.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40219",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40219"
+          },
+          {
+           "identificador": "BOE-B-2026-40220",
+           "titulo": "U.R. SUBASTAS VALENCIA",
+           "url_pdf": {
+            "szBytes": "198825",
+            "szKBytes": "194",
+            "pagina_inicial": "65148",
+            "pagina_final": "65148",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40220.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40220",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40220"
+          },
+          {
+           "identificador": "BOE-B-2026-40221",
+           "titulo": "U.R. SUBASTAS VALENCIA",
+           "url_pdf": {
+            "szBytes": "198967",
+            "szKBytes": "194",
+            "pagina_inicial": "65149",
+            "pagina_final": "65149",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40221.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40221",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40221"
+          },
+          {
+           "identificador": "BOE-B-2026-40222",
+           "titulo": "U.R. SUBASTAS VALENCIA",
+           "url_pdf": {
+            "szBytes": "198823",
+            "szKBytes": "194",
+            "pagina_inicial": "65150",
+            "pagina_final": "65150",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40222.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40222",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40222"
+          },
+          {
+           "identificador": "BOE-B-2026-40223",
+           "titulo": "U.R. SUBASTAS VALENCIA",
+           "url_pdf": {
+            "szBytes": "198806",
+            "szKBytes": "194",
+            "pagina_inicial": "65151",
+            "pagina_final": "65151",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40223.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40223",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40223"
+          },
+          {
+           "identificador": "BOE-B-2026-40224",
+           "titulo": "U.R. SUBASTAS VALENCIA",
+           "url_pdf": {
+            "szBytes": "198699",
+            "szKBytes": "194",
+            "pagina_inicial": "65152",
+            "pagina_final": "65152",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40224.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40224",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40224"
+          },
+          {
+           "identificador": "BOE-B-2026-40225",
+           "titulo": "U.R. SUBASTAS VALENCIA",
+           "url_pdf": {
+            "szBytes": "198701",
+            "szKBytes": "194",
+            "pagina_inicial": "65153",
+            "pagina_final": "65153",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40225.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40225",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40225"
+          },
+          {
+           "identificador": "BOE-B-2026-40226",
+           "titulo": "U.R. SUBASTAS VALENCIA",
+           "url_pdf": {
+            "szBytes": "198699",
+            "szKBytes": "194",
+            "pagina_inicial": "65154",
+            "pagina_final": "65154",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40226.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40226",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40226"
+          },
+          {
+           "identificador": "BOE-B-2026-40227",
+           "titulo": "U.R. SUBASTAS VALENCIA",
+           "url_pdf": {
+            "szBytes": "198773",
+            "szKBytes": "194",
+            "pagina_inicial": "65155",
+            "pagina_final": "65155",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40227.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40227",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40227"
+          },
+          {
+           "identificador": "BOE-B-2026-40228",
+           "titulo": "U.R. SUBASTAS VALENCIA",
+           "url_pdf": {
+            "szBytes": "198824",
+            "szKBytes": "194",
+            "pagina_inicial": "65156",
+            "pagina_final": "65156",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40228.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40228",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40228"
+          },
+          {
+           "identificador": "BOE-B-2026-40229",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198740",
+            "szKBytes": "194",
+            "pagina_inicial": "65157",
+            "pagina_final": "65157",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40229.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40229",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40229"
+          },
+          {
+           "identificador": "BOE-B-2026-40230",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198606",
+            "szKBytes": "194",
+            "pagina_inicial": "65158",
+            "pagina_final": "65158",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40230.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40230",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40230"
+          },
+          {
+           "identificador": "BOE-B-2026-40231",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198601",
+            "szKBytes": "194",
+            "pagina_inicial": "65159",
+            "pagina_final": "65159",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40231.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40231",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40231"
+          },
+          {
+           "identificador": "BOE-B-2026-40232",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198538",
+            "szKBytes": "194",
+            "pagina_inicial": "65160",
+            "pagina_final": "65160",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40232.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40232",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40232"
+          },
+          {
+           "identificador": "BOE-B-2026-40233",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198519",
+            "szKBytes": "194",
+            "pagina_inicial": "65161",
+            "pagina_final": "65161",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40233.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40233",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40233"
+          },
+          {
+           "identificador": "BOE-B-2026-40234",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198488",
+            "szKBytes": "194",
+            "pagina_inicial": "65162",
+            "pagina_final": "65162",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40234.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40234",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40234"
+          },
+          {
+           "identificador": "BOE-B-2026-40235",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198488",
+            "szKBytes": "194",
+            "pagina_inicial": "65163",
+            "pagina_final": "65163",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40235.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40235",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40235"
+          },
+          {
+           "identificador": "BOE-B-2026-40236",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198488",
+            "szKBytes": "194",
+            "pagina_inicial": "65164",
+            "pagina_final": "65164",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40236.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40236",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40236"
+          },
+          {
+           "identificador": "BOE-B-2026-40237",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198487",
+            "szKBytes": "194",
+            "pagina_inicial": "65165",
+            "pagina_final": "65165",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40237.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40237",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40237"
+          },
+          {
+           "identificador": "BOE-B-2026-40238",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198608",
+            "szKBytes": "194",
+            "pagina_inicial": "65166",
+            "pagina_final": "65166",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40238.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40238",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40238"
+          },
+          {
+           "identificador": "BOE-B-2026-40239",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198597",
+            "szKBytes": "194",
+            "pagina_inicial": "65167",
+            "pagina_final": "65167",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40239.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40239",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40239"
+          },
+          {
+           "identificador": "BOE-B-2026-40240",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198673",
+            "szKBytes": "194",
+            "pagina_inicial": "65168",
+            "pagina_final": "65168",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40240.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40240",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40240"
+          },
+          {
+           "identificador": "BOE-B-2026-40241",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198666",
+            "szKBytes": "194",
+            "pagina_inicial": "65169",
+            "pagina_final": "65169",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40241.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40241",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40241"
+          },
+          {
+           "identificador": "BOE-B-2026-40242",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198676",
+            "szKBytes": "194",
+            "pagina_inicial": "65170",
+            "pagina_final": "65170",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40242.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40242",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40242"
+          },
+          {
+           "identificador": "BOE-B-2026-40243",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198600",
+            "szKBytes": "194",
+            "pagina_inicial": "65171",
+            "pagina_final": "65171",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40243.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40243",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40243"
+          },
+          {
+           "identificador": "BOE-B-2026-40244",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198610",
+            "szKBytes": "194",
+            "pagina_inicial": "65172",
+            "pagina_final": "65172",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40244.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40244",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40244"
+          },
+          {
+           "identificador": "BOE-B-2026-40245",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198611",
+            "szKBytes": "194",
+            "pagina_inicial": "65173",
+            "pagina_final": "65173",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40245.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40245",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40245"
+          },
+          {
+           "identificador": "BOE-B-2026-40246",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198676",
+            "szKBytes": "194",
+            "pagina_inicial": "65174",
+            "pagina_final": "65174",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40246.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40246",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40246"
+          },
+          {
+           "identificador": "BOE-B-2026-40247",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198676",
+            "szKBytes": "194",
+            "pagina_inicial": "65175",
+            "pagina_final": "65175",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40247.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40247",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40247"
+          },
+          {
+           "identificador": "BOE-B-2026-40248",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198678",
+            "szKBytes": "194",
+            "pagina_inicial": "65176",
+            "pagina_final": "65176",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40248.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40248",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40248"
+          },
+          {
+           "identificador": "BOE-B-2026-40249",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198777",
+            "szKBytes": "194",
+            "pagina_inicial": "65177",
+            "pagina_final": "65177",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40249.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40249",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40249"
+          },
+          {
+           "identificador": "BOE-B-2026-40250",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198749",
+            "szKBytes": "194",
+            "pagina_inicial": "65178",
+            "pagina_final": "65178",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40250.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40250",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40250"
+          },
+          {
+           "identificador": "BOE-B-2026-40251",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198779",
+            "szKBytes": "194",
+            "pagina_inicial": "65179",
+            "pagina_final": "65179",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40251.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40251",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40251"
+          },
+          {
+           "identificador": "BOE-B-2026-40252",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198710",
+            "szKBytes": "194",
+            "pagina_inicial": "65180",
+            "pagina_final": "65180",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40252.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40252",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40252"
+          },
+          {
+           "identificador": "BOE-B-2026-40253",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198709",
+            "szKBytes": "194",
+            "pagina_inicial": "65181",
+            "pagina_final": "65181",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40253.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40253",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40253"
+          },
+          {
+           "identificador": "BOE-B-2026-40254",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198712",
+            "szKBytes": "194",
+            "pagina_inicial": "65182",
+            "pagina_final": "65182",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40254.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40254",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40254"
+          },
+          {
+           "identificador": "BOE-B-2026-40255",
+           "titulo": "U.R. SUBASTAS MADRID",
+           "url_pdf": {
+            "szBytes": "198711",
+            "szKBytes": "194",
+            "pagina_inicial": "65183",
+            "pagina_final": "65183",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40255.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40255",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40255"
+          }
+         ]
+        },
+        {
+         "codigo": "9586",
+         "nombre": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+         "item": {
+          "identificador": "BOE-B-2026-40256",
+          "titulo": "Anuncio de la Dirección General de Transporte por Carretera y Ferrocarril sobre el otorgamiento de ayudas para la formación en relación con el transporte por carretera para el año 2026.",
+          "url_pdf": {
+           "szBytes": "202565",
+           "szKBytes": "198",
+           "pagina_inicial": "65184",
+           "pagina_final": "65184",
+           "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40256.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40256",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40256"
+         }
+        },
+        {
+         "codigo": "9575",
+         "nombre": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+         "item": {
+          "identificador": "BOE-B-2026-40257",
+          "titulo": "Anuncio de la Subdirección General de Energía Eléctrica por el que se da publicidad a la Resolución de la Dirección General de Política Energética y Minas por la que se acuerda la apertura del trámite de audiencia a los interesados en la elaboración de la propuesta de orden por la que se establecen los precios de los cargos del sistema eléctrico y se establecen diversos costes regulados del sistema eléctrico para el ejercicio 2027.",
+          "url_pdf": {
+           "szBytes": "204396",
+           "szKBytes": "200",
+           "pagina_inicial": "65185",
+           "pagina_final": "65185",
+           "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40257.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40257",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40257"
+         }
+        },
+        {
+         "codigo": "8070",
+         "nombre": "COMUNIDAD AUTÓNOMA DE CATALUÑA",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40258",
+           "titulo": "AGENCIA TRIBUTARIA DE CATALUÑA",
+           "url_pdf": {
+            "szBytes": "198869",
+            "szKBytes": "194",
+            "pagina_inicial": "65186",
+            "pagina_final": "65186",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40258.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40258",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40258"
+          },
+          {
+           "identificador": "BOE-B-2026-40259",
+           "titulo": "AGENCIA TRIBUTARIA DE CATALUÑA",
+           "url_pdf": {
+            "szBytes": "199042",
+            "szKBytes": "194",
+            "pagina_inicial": "65187",
+            "pagina_final": "65187",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40259.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40259",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40259"
+          },
+          {
+           "identificador": "BOE-B-2026-40260",
+           "titulo": "AGENCIA TRIBUTARIA DE CATALUÑA",
+           "url_pdf": {
+            "szBytes": "198792",
+            "szKBytes": "194",
+            "pagina_inicial": "65188",
+            "pagina_final": "65188",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40260.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40260",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40260"
+          }
+         ]
+        },
+        {
+         "codigo": "9525",
+         "nombre": "ADMINISTRACIÓN LOCAL",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40261",
+           "titulo": "AYUNTAMIENTO DE TORRENT",
+           "url_pdf": {
+            "szBytes": "198541",
+            "szKBytes": "194",
+            "pagina_inicial": "65189",
+            "pagina_final": "65189",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40261.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40261",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40261"
+          },
+          {
+           "identificador": "BOE-B-2026-40262",
+           "titulo": "AYUNTAMIENTO DE TORRENT",
+           "url_pdf": {
+            "szBytes": "198614",
+            "szKBytes": "194",
+            "pagina_inicial": "65190",
+            "pagina_final": "65190",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40262.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40262",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40262"
+          },
+          {
+           "identificador": "BOE-B-2026-40263",
+           "titulo": "AYUNTAMIENTO DE ALCOY",
+           "url_pdf": {
+            "szBytes": "198305",
+            "szKBytes": "194",
+            "pagina_inicial": "65191",
+            "pagina_final": "65191",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40263.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40263",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40263"
+          },
+          {
+           "identificador": "BOE-B-2026-40264",
+           "titulo": "AYUNTAMIENTO DE ALCOY",
+           "url_pdf": {
+            "szBytes": "198307",
+            "szKBytes": "194",
+            "pagina_inicial": "65192",
+            "pagina_final": "65192",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40264.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40264",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40264"
+          },
+          {
+           "identificador": "BOE-B-2026-40265",
+           "titulo": "AYUNTAMIENTO DE ALCOY",
+           "url_pdf": {
+            "szBytes": "198369",
+            "szKBytes": "194",
+            "pagina_inicial": "65193",
+            "pagina_final": "65193",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40265.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40265",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40265"
+          },
+          {
+           "identificador": "BOE-B-2026-40266",
+           "titulo": "AYUNTAMIENTO DE LLEIDA",
+           "url_pdf": {
+            "szBytes": "198263",
+            "szKBytes": "194",
+            "pagina_inicial": "65194",
+            "pagina_final": "65194",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40266.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40266",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40266"
+          },
+          {
+           "identificador": "BOE-B-2026-40267",
+           "titulo": "AYUNTAMIENTO DE LLEIDA",
+           "url_pdf": {
+            "szBytes": "198420",
+            "szKBytes": "194",
+            "pagina_inicial": "65195",
+            "pagina_final": "65195",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40267.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40267",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40267"
+          },
+          {
+           "identificador": "BOE-B-2026-40268",
+           "titulo": "AYUNTAMIENTO DE LLEIDA",
+           "url_pdf": {
+            "szBytes": "198465",
+            "szKBytes": "194",
+            "pagina_inicial": "65196",
+            "pagina_final": "65196",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40268.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40268",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40268"
+          },
+          {
+           "identificador": "BOE-B-2026-40269",
+           "titulo": "AGENCIA MUNICIPAL TRIBUTARIA DEL AYUNTAMIENTO DE MURCIA",
+           "url_pdf": {
+            "szBytes": "199065",
+            "szKBytes": "194",
+            "pagina_inicial": "65197",
+            "pagina_final": "65197",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40269.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40269",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40269"
+          },
+          {
+           "identificador": "BOE-B-2026-40270",
+           "titulo": "AGENCIA MUNICIPAL TRIBUTARIA DEL AYUNTAMIENTO DE MURCIA",
+           "url_pdf": {
+            "szBytes": "199104",
+            "szKBytes": "194",
+            "pagina_inicial": "65198",
+            "pagina_final": "65198",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40270.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40270",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40270"
+          }
+         ]
+        },
+        {
+         "codigo": "9536",
+         "nombre": "OTROS ENTES",
+         "item": [
+          {
+           "identificador": "BOE-B-2026-40271",
+           "titulo": "Anuncio de la Comunidad de Regantes del Canal de San Frontis sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202228",
+            "szKBytes": "197",
+            "pagina_inicial": "65199",
+            "pagina_final": "65199",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40271.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40271",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40271"
+          },
+          {
+           "identificador": "BOE-B-2026-40272",
+           "titulo": "Anuncio de la Comunidad General de Regantes de los Canales de Urgel sobre convocatoria de Junta General ordinaria.",
+           "url_pdf": {
+            "szBytes": "201903",
+            "szKBytes": "197",
+            "pagina_inicial": "65200",
+            "pagina_final": "65200",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40272.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40272",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40272"
+          },
+          {
+           "identificador": "BOE-B-2026-40273",
+           "titulo": "Anuncio de la Comunidad de Regantes A-19-20 sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "204052",
+            "szKBytes": "199",
+            "pagina_inicial": "65201",
+            "pagina_final": "65201",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40273.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40273",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40273"
+          },
+          {
+           "identificador": "BOE-B-2026-40274",
+           "titulo": "Anuncio de la Comunidad General de Regants del Canal de Pinyana sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202768",
+            "szKBytes": "198",
+            "pagina_inicial": "65202",
+            "pagina_final": "65202",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40274.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40274",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40274"
+          },
+          {
+           "identificador": "BOE-B-2026-40275",
+           "titulo": "Anuncio de la Comunidad de Regantes de la ciudad de Borja sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202574",
+            "szKBytes": "198",
+            "pagina_inicial": "65203",
+            "pagina_final": "65203",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40275.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40275",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40275"
+          },
+          {
+           "identificador": "BOE-B-2026-40276",
+           "titulo": "Anuncio de exposición pública del proyecto de Ordenanzas y Reglamentos de la Comunidad de Regantes Los Aguaos (en constitución).",
+           "url_pdf": {
+            "szBytes": "201227",
+            "szKBytes": "197",
+            "pagina_inicial": "65204",
+            "pagina_final": "65204",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40276.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40276",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40276"
+          },
+          {
+           "identificador": "BOE-B-2026-40277",
+           "titulo": "Anuncio de la Comunidad de Regantes de Valtierra (Navarra) sobre convocatoria de Junta General Ordinaria.",
+           "url_pdf": {
+            "szBytes": "201774",
+            "szKBytes": "197",
+            "pagina_inicial": "65205",
+            "pagina_final": "65205",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40277.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40277",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40277"
+          },
+          {
+           "identificador": "BOE-B-2026-40278",
+           "titulo": "Anuncio de la Comunidad de Regantes de Canal del Duero sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202496",
+            "szKBytes": "198",
+            "pagina_inicial": "65206",
+            "pagina_final": "65206",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40278.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40278",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40278"
+          },
+          {
+           "identificador": "BOE-B-2026-40279",
+           "titulo": "Anuncio de la Comunidad de Regantes de Riaza sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "201623",
+            "szKBytes": "197",
+            "pagina_inicial": "65207",
+            "pagina_final": "65207",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40279.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40279",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40279"
+          },
+          {
+           "identificador": "BOE-B-2026-40280",
+           "titulo": "Anuncio de la Comunidad de Regantes La Nevera sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202448",
+            "szKBytes": "198",
+            "pagina_inicial": "65208",
+            "pagina_final": "65208",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40280.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40280",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40280"
+          },
+          {
+           "identificador": "BOE-B-2026-40281",
+           "titulo": "Anuncio de la Comunidad de Regantes Sant Jaume de La Torre de l'Espanyol sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202416",
+            "szKBytes": "198",
+            "pagina_inicial": "65209",
+            "pagina_final": "65209",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40281.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40281",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40281"
+          },
+          {
+           "identificador": "BOE-B-2026-40282",
+           "titulo": "Anuncio de la Comunidad general de usuarios del Alto Vinalopó sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "203480",
+            "szKBytes": "199",
+            "pagina_inicial": "65210",
+            "pagina_final": "65210",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40282.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40282",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40282"
+          },
+          {
+           "identificador": "BOE-B-2026-40283",
+           "titulo": "Anuncio de la Comunidad de Regantes de Vallmanya sobre convocatoria de Asamblea General Ordinaria.",
+           "url_pdf": {
+            "szBytes": "202302",
+            "szKBytes": "198",
+            "pagina_inicial": "65211",
+            "pagina_final": "65211",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40283.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40283",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40283"
+          },
+          {
+           "identificador": "BOE-B-2026-40284",
+           "titulo": "Anuncio de la Junta Central de Usuarios de Aguas del Valle del Almanzora sobre convocatoria de Asamblea General Ordinaria.",
+           "url_pdf": {
+            "szBytes": "201822",
+            "szKBytes": "197",
+            "pagina_inicial": "65212",
+            "pagina_final": "65212",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40284.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40284",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40284"
+          },
+          {
+           "identificador": "BOE-B-2026-40285",
+           "titulo": "Anuncio de la Comunidad de Regantes del Canal Imperial de Aragón sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202092",
+            "szKBytes": "197",
+            "pagina_inicial": "65213",
+            "pagina_final": "65213",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40285.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40285",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40285"
+          },
+          {
+           "identificador": "BOE-B-2026-40286",
+           "titulo": "Anuncio de la Comunidad de Regantes San Félix, Villarnera y Santibáñez sobre convocatoria de Junta.",
+           "url_pdf": {
+            "szBytes": "202074",
+            "szKBytes": "197",
+            "pagina_inicial": "65214",
+            "pagina_final": "65214",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40286.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40286",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40286"
+          },
+          {
+           "identificador": "BOE-B-2026-40287",
+           "titulo": "Anuncio de la Comunidad de Usuarios de Santa Cruz de Cumiar sobre convocatoria de Asamblea General Ordinaria.",
+           "url_pdf": {
+            "szBytes": "202507",
+            "szKBytes": "198",
+            "pagina_inicial": "65215",
+            "pagina_final": "65215",
+            "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40287.pdf"
+           },
+           "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40287",
+           "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40287"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "5C",
+       "nombre": "V. Anuncios. - C. Anuncios particulares",
+       "departamento": {
+        "codigo": "9202",
+        "nombre": "ANUNCIOS PARTICULARES",
+        "texto": {
+         "item": {
+          "identificador": "BOE-B-2026-40288",
+          "titulo": "FUNDACIÓN ALICIA KOPLOWITZ.",
+          "url_pdf": {
+           "szBytes": "199062",
+           "szKBytes": "194",
+           "pagina_inicial": "65216",
+           "pagina_final": "65216",
+           "texto": "https://www.boe.es/boe/dias/2026/12/05/pdfs/BOE-B-2026-40288.pdf"
+          },
+          "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40288",
+          "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-40288"
+         }
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
