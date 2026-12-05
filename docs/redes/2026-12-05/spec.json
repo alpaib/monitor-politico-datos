@@ -1,0 +1,90 @@
+{
+ "fecha": "Semana del 30 de noviembre al 5 de diciembre",
+ "variante": "oscuro",
+ "portada": {
+  "titular": "¿Cuándo habrá nuevo Gobierno? La semana después de las elecciones",
+  "sub": "Lo más importante de la semana en política, con fuentes.",
+  "grafico": {
+   "tipo": "cifra",
+   "valor": "184",
+   "unidad": "diputados de 350",
+   "texto": "suman PP y Vox en el recuento provisional"
+  }
+ },
+ "claves": [
+  {
+   "icono": "congreso",
+   "etq": "Elecciones",
+   "titular": "PP y Vox suman 184 de 350 diputados",
+   "txt": "El PP ganó el 29 de noviembre. Con Vox pasa de la mitad del Congreso en el recuento provisional. El oficial, con el voto desde el extranjero, acaba el lunes 7.",
+   "fuente": "El Constitucional y agencias"
+  },
+  {
+   "icono": "gobierno",
+   "etq": "Formar Gobierno",
+   "titular": "Feijóo y Abascal ya negocian",
+   "txt": "Se reunieron el miércoles y quieren cerrar un acuerdo en diciembre. La votación de investidura sería, previsiblemente, en enero.",
+   "fuente": "Qué! y Hoy Aragón"
+  },
+  {
+   "icono": "instituciones",
+   "etq": "PSOE y Podemos",
+   "titular": "Sánchez y Belarra dejan de liderar sus partidos",
+   "txt": "Sánchez sigue como presidente en funciones. Hoy el PSOE nombra una gestora presidida por Francina Armengol. Podemos elegirá nueva dirección en marzo.",
+   "fuente": "EFE y Canal Sur"
+  },
+  {
+   "icono": "trabajo",
+   "etq": "Paro",
+   "titular": "Menos paro, pero más jóvenes parados",
+   "txt": "En noviembre hubo 2.418.399 parados, la cifra más baja en ese mes desde 2007. Entre los menores de 25 años hay 14.395 más que hace un año.",
+   "fuente": "Ministerio de Trabajo"
+  },
+  {
+   "icono": "justicia",
+   "etq": "Investigaciones",
+   "titular": "UCO, Fiscalía y Tribunal de Cuentas",
+   "txt": "La UCO pidió seguir investigando a Sánchez en el caso Leire Díez; la Fiscalía no lo pide por ahora. El Tribunal de Cuentas no ha podido validar las cuentas de Vox.",
+   "fuente": "El Folio y Europa Press"
+  }
+ ],
+ "cierre": {
+  "titular": "Todo, con sus fuentes, en la web",
+  "txt": "Cada noticia enlaza al BOE, al Congreso o al medio de donde sale. Síguenos para entenderlo cada día.",
+  "web": "Enlace en la biografía",
+  "aviso": "Lo redacta una inteligencia artificial cada mañana a partir de fuentes públicas. Si ves un error, dínoslo."
+ },
+ "duraciones": [
+  3.2,
+  3.8,
+  3.8,
+  3.8,
+  3.8,
+  3.8,
+  2.8
+ ],
+ "video": {
+  "busqueda": "cuándo habrá nuevo Gobierno",
+  "gancho": "¿Cuándo habrá nuevo Gobierno? La semana después de las elecciones",
+  "sub": "Qué ha pasado y qué viene, con fuentes.",
+  "claves": "todas",
+  "breve": true,
+  "compartir": "Mándaselo a quien todavía no sabe qué pasa ahora"
+ },
+ "instagram": {
+  "texto": "¿Cuándo habrá nuevo Gobierno? PP y Vox suman 184 de los 350 diputados y ya negocian: quieren un acuerdo en diciembre, y la votación de investidura sería, previsiblemente, en enero. Hasta entonces, el Gobierno de Pedro Sánchez sigue en funciones.\n\nAdemás, esta semana: Sánchez deja la dirección del PSOE, que hoy nombra una gestora presidida por Francina Armengol; Ione Belarra deja la de Podemos; el paro de noviembre es el más bajo para ese mes desde 2007, pero hay más jóvenes parados que hace un año; y novedades de la UCO, la Fiscalía y el Tribunal de Cuentas.\n\nFuentes y más detalle en la web (enlace en la biografía).\n\nContenido elaborado con IA a partir de fuentes públicas.\n\n#investidura #elecciones #NuevoGobierno #política #España",
+  "alt": [
+   "Portada, fondo oscuro: ¿Cuándo habrá nuevo Gobierno? La semana después de las elecciones. Semana del 30 de noviembre al 5 de diciembre. Debajo, una cifra grande: 184 diputados de 350, los que suman PP y Vox en el recuento provisional.",
+   "Elecciones: PP y Vox suman 184 de 350 diputados. El PP ganó el 29 de noviembre y con Vox pasa de la mitad del Congreso en el recuento provisional. El oficial acaba el lunes 7.",
+   "Formar Gobierno: Feijóo y Abascal se reunieron el miércoles y quieren cerrar un acuerdo en diciembre. La investidura sería, previsiblemente, en enero.",
+   "PSOE y Podemos: Sánchez y Belarra dejan de liderar sus partidos. Sánchez sigue como presidente en funciones. El PSOE nombra hoy una gestora presidida por Francina Armengol y Podemos elegirá dirección en marzo.",
+   "Paro: en noviembre hubo 2.418.399 parados, la cifra más baja en ese mes desde 2007, pero entre los menores de 25 años hay 14.395 más que hace un año.",
+   "Investigaciones: la UCO pidió seguir investigando a Sánchez en el caso Leire Díez y la Fiscalía no lo pide por ahora. El Tribunal de Cuentas no ha podido validar las cuentas de Vox.",
+   "Todo, con sus fuentes, en la web. Enlace en la biografía."
+  ]
+ },
+ "tiktok": {
+  "titulo": "Cuándo habrá nuevo Gobierno: la semana después de las elecciones",
+  "texto": "Cuándo habrá nuevo Gobierno: PP y Vox suman 184 de 350 diputados y negocian. Quieren acuerdo en diciembre; la investidura sería, previsiblemente, en enero. Fuentes y lo demás de hoy en la web (enlace en la biografía). #investidura #elecciones #NuevoGobierno"
+ }
+}
