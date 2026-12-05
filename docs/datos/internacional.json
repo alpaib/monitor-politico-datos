@@ -1,44 +1,44 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "nota": "Solo recoge lo que pasa fuera de España cuando tiene efecto aquí: en lo que pagamos, en el empleo, en la seguridad o en las decisiones que se toman en Bruselas.",
  "indicadores": [
   {
    "id": "gasolina",
    "n": "Gasolina 95",
-   "valor": "1,474",
+   "valor": "1,471",
    "u": "€ por litro",
    "fecha": "2026-12-03",
-   "cambio": "0,1 céntimos más que el día antes: primera subida tras varias semanas de bajadas",
-   "tend": "sube",
+   "cambio": "Un 2,4% menos que una semana antes y un 14,4% menos que hace un mes: lo más bajo desde junio",
+   "tend": "baja",
    "fuente": {
-    "t": "Autopista, con datos de dieselogasolina.com",
-    "url": "https://www.autopista.es/noticias-motor/gasolina-diesel-vuelven-subir-justo-antes-puente-llenar-deposito-ya-es-mas-caro_337191_102.html"
+    "t": "Ministerio para la Transición Ecológica, vía Infobae",
+    "url": "https://www.infobae.com/espana/2026/12/04/la-gasolina-se-desploma-en-la-operacion-salida-del-puente-de-diciembre-llenar-el-deposito-cuesta-casi-20-euros-menos-que-hace-un-mes/"
    }
   },
   {
    "id": "diesel",
    "n": "Diésel",
-   "valor": "1,708",
+   "valor": "1,703",
    "u": "€ por litro",
    "fecha": "2026-12-03",
-   "cambio": "0,1 céntimos más que el día antes: primera subida tras varias semanas de bajadas",
-   "tend": "sube",
+   "cambio": "Un 2,1% menos que una semana antes y un 10,1% menos que hace un mes: lo más bajo desde julio",
+   "tend": "baja",
    "fuente": {
-    "t": "Autopista, con datos de dieselogasolina.com",
-    "url": "https://www.autopista.es/noticias-motor/gasolina-diesel-vuelven-subir-justo-antes-puente-llenar-deposito-ya-es-mas-caro_337191_102.html"
+    "t": "Ministerio para la Transición Ecológica, vía Infobae",
+    "url": "https://www.infobae.com/espana/2026/12/04/la-gasolina-se-desploma-en-la-operacion-salida-del-puente-de-diciembre-llenar-el-deposito-cuesta-casi-20-euros-menos-que-hace-un-mes/"
    }
   },
   {
    "id": "brent",
    "n": "Petróleo Brent",
-   "valor": "92,94",
+   "valor": "91,63",
    "u": "dólares por barril",
-   "fecha": "2026-12-03",
-   "cambio": "Un 2,5% menos en un día: suben las reservas de crudo de Estados Unidos",
+   "fecha": "2026-12-04",
+   "cambio": "Un 1,41% menos que el día antes: se espera más oferta y China compra menos",
    "tend": "baja",
    "fuente": {
     "t": "EFE (Infobae)",
-    "url": "https://www.infobae.com/america/agencias/2026/12/03/el-crudo-brent-cae-251-hasta-9294-dolares-entre-perspectivas-de-superavit-de-oferta/"
+    "url": "https://www.infobae.com/america/agencias/2026/12/04/el-barril-de-brent-cae-un-141-y-cierra-la-semana-en-9163-dolares/"
    }
   },
   {
@@ -263,10 +263,6 @@
   }
  ],
  "vigilar": [
-  {
-   "fecha": "2026-12-04",
-   "txt": "Reunión organizada por Francia y Reino Unido para coordinar las acciones contra la «flota fantasma» rusa."
-  },
   {
    "fecha": "2026-12-31",
    "txt": "Acaba la rebaja de 20 céntimos por litro en los carburantes, salvo que se prorrogue."
