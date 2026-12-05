@@ -70,6 +70,18 @@
  ],
  "noticias": [
   {
+   "id": "ocde-previsiones-dic-2026",
+   "fecha": "2026-12-04",
+   "region": "Mundo",
+   "tema": "otros",
+   "titular": "La OCDE prevé que España crezca un 2,6% este año, pero con precios más altos",
+   "txt": "La OCDE, la organización de los países más ricos, publicó el viernes sus previsiones. Para España calcula un crecimiento del 2,6% en 2026, del 1,9% en 2027 y del 1,8% en 2028. La inflación media subiría al 3,8% en 2026 por el encarecimiento de la energía, y bajaría al 3,6% en 2027 y al 2,6% en 2028.",
+   "claro": "Cómo afecta a España: la economía sigue creciendo gracias al consumo, al empleo y a la llegada de inmigrantes, pero los precios suben más que los últimos años. La OCDE avisa de que el gasto público crece más de lo pactado con la UE en 2026 y 2027, y prevé que la deuda baje poco a poco hasta el 95% del PIB.",
+   "src": "Infobae",
+   "url": "https://www.infobae.com/espana/2026/12/04/la-ocde-eleva-su-prevision-del-crecimiento-espanol-al-26-pero-alerta-sobre-una-inflacion-que-escala-al-38-en-2026/",
+   "tipo": "prensa"
+  },
+  {
    "id": "rey-ceuta-regiones",
    "fecha": "2026-12-03",
    "region": "Unión Europea",
