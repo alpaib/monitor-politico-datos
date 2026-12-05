@@ -1,5 +1,85 @@
 [
  {
+  "fecha": "2026-12-05",
+  "titulo": "¿Cuánta gente sigue en Ceuta tras la entrada de julio, y por qué nadie da una cifra clara?",
+  "entradilla": "Según el Gobierno, desde agosto han vuelto a Marruecos 17.016 de las personas que entraron en Ceuta este verano. El presidente de la ciudad calcula que aún quedan entre 14.000 y 15.000. Explicamos qué se cuenta, qué no y por qué importa tener un dato fiable.",
+  "temas": [
+   "migracion",
+   "instituciones"
+  ],
+  "secciones": [
+   {
+    "h": "Qué dicen los datos",
+    "p": [
+     "Desde el 30 de julio entraron en Ceuta desde Marruecos decenas de miles de personas. El Gobierno llegó a hablar de 80.000 y dijo que la mayoría volvió en uno o dos días. A mediados de septiembre seguían en la ciudad unas 13.000, de ellas 2.100 menores.",
+     "Desde entonces, las salidas se han ido sumando. A principios de noviembre, la portavoz del Gobierno, Elma Saiz, hablaba de unas 13.000 personas retornadas. El 1 de diciembre la cifra oficial era de 17.016: 16.167 volvieron por su cuenta, 326 fueron expulsadas y 523 devueltas tras rechazarse su petición de asilo. Solo entre el lunes y el miércoles de esta semana salieron 1.222, según datos oficiales publicados por El Faro de Ceuta.",
+     "Ese mismo 1 de diciembre había 3.835 menores en el sistema de acogida de la ciudad. Otros 398 habían salido hacia la Península: 182 para reunirse con su familia y 216 trasladados a otras comunidades."
+    ]
+   },
+   {
+    "h": "Por qué no hay una cifra única",
+    "p": [
+     "Cada administración cuenta una cosa distinta. El Estado cuenta a quien vuelve a Marruecos y a quien está en sus campamentos: según El Español, el ministro Ángel Víctor Torres habla de unas 3.500 personas en ellos. La ciudad cuenta a los menores que tutela. Pero quien duerme en la calle, en un monte o en casa de alguien no está en ningún registro.",
+     "Ahí está el hueco. En noviembre, el Gobierno de Ceuta calculaba que entre 3.000 y 4.000 personas dormían en la calle. Ahora su presidente, Juan Jesús Vivas, eleva el total a entre 14.000 y 15.000, y lo apoya en un indicio indirecto: el consumo de agua de noviembre fue un 18% mayor que un año antes. Es una pista, no un recuento: el consumo puede cambiar por muchas razones.",
+     "Tampoco sabemos por qué las salidas se han acelerado esta semana. No hay una explicación oficial. Algunos migrantes citados por la prensa lo relacionan con el resultado de las elecciones, pero eso no se puede comprobar."
+    ]
+   },
+   {
+    "h": "El mejor argumento de quien piensa distinto",
+    "p": [
+     "Vivas y el Gobierno de la ciudad sostienen que Ceuta, con 83.595 habitantes según el INE, no puede absorber a miles de personas más sin que se resientan sus servicios, que el Estado da cifras incompletas y que la normalidad solo llegará cuando vuelvan a Marruecos quienes entraron de forma irregular. Por eso pide que Frontex, la agencia europea de fronteras, se implique.",
+     "Tiene razón en dos cosas importantes: una ciudad de ese tamaño necesita ayuda de España y de la UE, y sin datos claros es imposible planificar plazas, colegios o sanidad. Pero los datos que sí existen dicen que la gran mayoría de los retornos son voluntarios, y que con los menores la ley obliga a decidir según su interés y con garantías, no por la presión del momento."
+    ]
+   },
+   {
+    "h": "Nuestra lectura",
+    "p": [
+     "Lo primero que falta es transparencia. El Gobierno debería publicar con regularidad un recuento completo y oficial: cuántas personas hay en los campamentos, cuántos menores, cuántas peticiones de asilo, cuántos retornos y una estimación de quienes están fuera del sistema. Interior ya publica cada quince días las llegadas irregulares a España; algo parecido para Ceuta evitaría que el debate se haga con cifras que nadie puede comprobar.",
+     "Lo segundo es proteger a quien más lo necesita. Según contó The Objective esta semana, los trámites de muchos menores estaban parados por falta de abogados. Ningún niño debería quedarse meses sin saber qué será de él. Y el reparto de menores entre comunidades, previsto en la ley, es la forma justa de que Ceuta no cargue sola con una responsabilidad que es de todo el país.",
+     "Por último, el lenguaje importa. Detrás de cada cifra hay personas, la mayoría jóvenes, y una ciudad que tiene que convivir con ellas. Pedir firmeza en la frontera y respeto a los derechos no es contradictorio: es lo que exige la ley, y es la mejor garantía de convivencia."
+    ]
+   }
+  ],
+  "fuentes": [
+   {
+    "t": "El Español: salidas de Ceuta esta semana y retornos desde agosto",
+    "url": "https://www.elespanol.com/reportajes/20261204/efecto-feijoo-frontera-ceuta-marroquies-regresan-exulsados-pais-ultimas-horas/1003744483606_0.html"
+   },
+   {
+    "t": "Euronews: entrevista a Juan Jesús Vivas",
+    "url": "https://es.euronews.com/2026/12/04/vivas-presidente-ceuta-entrevista-euronews-marruecos-frontex-ue-ayuda"
+   },
+   {
+    "t": "Ceuta TV: 17.016 retornos y menores en acogida (1 de diciembre)",
+    "url": "https://www.ceutatv.com/sociedad/ceuta-registra-17016-retornos-marruecos-mantiene-4900-adultos-recursos-acogida/20261201130053262768.html"
+   },
+   {
+    "t": "Ara: la ciudad calcula entre 3.000 y 4.000 personas en la calle (noviembre)",
+    "url": "https://en.ara.cat/society/the-state-wants-to-reduce-the-places-to-accommodate-migrants-in-ceuta-even-though-there-are-still-thousands-of-them-the-street_1_5897968.html"
+   },
+   {
+    "t": "Demócrata: Elma Saiz y las plazas temporales de acogida",
+    "url": "https://www.democrata.es/politica/elma-saiz-avanza-que-el-gobierno-prepara-el-cierre-gradual-de-plazas-temporales-para-inmigrantes-en-ceuta/"
+   },
+   {
+    "t": "Euronews: 13.000 personas seguían en Ceuta en septiembre",
+    "url": "https://es.euronews.com/2026/09/12/2100-inmigrantes-menores-y-practicamente-11000-adultos-siguen-en-ceuta"
+   },
+   {
+    "t": "Euronews: el Gobierno eleva a 80.000 las entradas",
+    "url": "https://es.euronews.com/my-europe/2026/08/10/el-gobierno-eleva-a-80000-los-inmigrantes-que-llegaron-a-ceuta-durante-la-entrada-masiva-d"
+   },
+   {
+    "t": "The Objective: abogados para los menores de Ceuta",
+    "url": "https://theobjective.com/espana/2026-12-04/ceuta-adjudica-dos-millones-abogados-menores-migrantes/"
+   },
+   {
+    "t": "INE: cifras oficiales de población (Padrón)",
+    "url": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177011&menu=resultados&idp=1254734710990"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-04",
   "titulo": "¿Quién vigila las cuentas de los partidos, y por qué el examen llega cuatro años tarde?",
   "entradilla": "El Tribunal de Cuentas no ha podido dar por buenas las cuentas de Vox de 2021 y 2022, y solo 7 de los 25 partidos revisados pasan sin ningún reparo. Explicamos quién vigila el dinero de los partidos, qué pasa cuando algo falla y por qué el examen llega años después de lo que marca la ley.",
